@@ -1211,7 +1211,7 @@ ${adSlot(lang, 'mid')}`;
         return null;
       };
       const ph = posFor(sideId('home')), pa = posFor(sideId('away'));
-      const tableHtml = (ph || pa) ? `<section class="block"><h2>${esc(lang === 'ar' ? 'في الترتيب' : 'In the table')}</h2><table class="facts"><thead><tr><th>${esc(lang === 'ar' ? 'الفريق' : 'Team')}</th><th>${esc(lang === 'ar' ? 'المركز' : 'Pos')}</th><th>${esc(lang === 'ar' ? 'لعب' : 'Pld')}</th><th>${esc(lang === 'ar' ? 'النقاط' : 'Pts')}</th></tr></thead><tbody>${
+      const tableHtml = (ph || pa) ? `<section class="block"><h2>${esc(t(lang, 'inTable'))}</h2><table class="facts"><thead><tr><th>${esc(t(lang, 'team'))}</th><th>${esc(t(lang, 'pos'))}</th><th>${esc(t(lang, 'played'))}</th><th>${esc(t(lang, 'pts'))}</th></tr></thead><tbody>${
         [[homeDisp, ph], [awayDisp, pa]].filter(([, v]) => v).map(([n2, v]) => `<tr><th>${esc(n2)}</th><td>${esc(v.rank)}</td><td>${esc(v.played || '')}</td><td>${esc(v.points || '')}</td></tr>`).join('')
       }</tbody></table></section>` : '';
 
