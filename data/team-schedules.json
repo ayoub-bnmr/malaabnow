@@ -13255,6 +13255,133 @@
     }
    ]
   },
+  "2994": {
+   "name": "Braga",
+   "league": "por.1",
+   "fetchedAt": "2026-12-22T21:18:05.679Z",
+   "matches": [
+    {
+     "date": "2026-12-22T18:45Z",
+     "opponent": "Académico de Viseu",
+     "home": true,
+     "gf": 3,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-14T20:15Z",
+     "opponent": "Benfica",
+     "home": false,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-05T20:30Z",
+     "opponent": "Arouca",
+     "home": true,
+     "gf": 3,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-30T20:15Z",
+     "opponent": "Casa Pia",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-08T20:30Z",
+     "opponent": "Rio Ave",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-01T20:30Z",
+     "opponent": "FC Famalicao",
+     "home": true,
+     "gf": 3,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-25T18:00Z",
+     "opponent": "C.D. Nacional",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-19T19:15Z",
+     "opponent": "Gil Vicente",
+     "home": true,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-09T19:15Z",
+     "opponent": "Sporting CP",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-20T17:00Z",
+     "opponent": "Santa Clara",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-14T19:45Z",
+     "opponent": "Estoril",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-10T19:15Z",
+     "opponent": "Estrela",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-05T17:00Z",
+     "opponent": "Alverca",
+     "home": false,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-31T19:15Z",
+     "opponent": "Vitória de Guimaraes",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-09T19:30Z",
+     "opponent": "Moreirense",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    }
+   ]
+  },
   "3263": {
    "name": "Genoa",
    "league": "ita.1",
@@ -20102,6 +20229,133 @@
     }
    ]
   },
+  "21607": {
+   "name": "Académico de Viseu",
+   "league": "por.1",
+   "fetchedAt": "2026-12-22T21:18:06.100Z",
+   "matches": [
+    {
+     "date": "2026-12-22T18:45Z",
+     "opponent": "Braga",
+     "home": false,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-11T20:15Z",
+     "opponent": "Arouca",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-06T20:30Z",
+     "opponent": "FC Famalicao",
+     "home": false,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-28T18:00Z",
+     "opponent": "Alverca",
+     "home": true,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-08T15:30Z",
+     "opponent": "C.D. Nacional",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-01T18:00Z",
+     "opponent": "Rio Ave",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-25T20:30Z",
+     "opponent": "Sporting CP",
+     "home": false,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-10T19:30Z",
+     "opponent": "Estoril",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-20T14:30Z",
+     "opponent": "Estrela",
+     "home": false,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-12T19:30Z",
+     "opponent": "Vitória de Guimaraes",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-06T19:30Z",
+     "opponent": "Gil Vicente",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-29T17:00Z",
+     "opponent": "FC Porto",
+     "home": true,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-22T14:30Z",
+     "opponent": "Maritimo",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-15T17:00Z",
+     "opponent": "Santa Clara",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-09T19:30Z",
+     "opponent": "Benfica",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    }
+   ]
+  },
   "21610": {
    "name": "Estrela",
    "league": "por.1",
@@ -21864,5 +22118,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-22T21:11:36.964Z"
+ "updatedAt": "2026-12-22T21:18:06.451Z"
 }
