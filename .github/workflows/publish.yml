@@ -2,6 +2,12 @@ name: publish
 on:
   schedule:
     - cron: '*/10 * * * *'
+  # A reliable manual trigger: pushing any commit to the `publish` branch runs the same
+  # job at once. GitHub's cron can be delayed by several minutes (and a force-push to
+  # main re-registers the schedule), so this branch is the nudge the watchdog uses when
+  # the scheduled run has not happened.
+  push:
+    branches: [publish]
   workflow_dispatch:
 concurrency:
   group: publish
