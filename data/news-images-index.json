@@ -105,7 +105,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-22T21:09:09.263Z",
+  "date": "2026-12-22T21:11:46.813Z",
   "images": {},
   "pin": false
  },
@@ -113,7 +113,7 @@
   "id": "rmc-fr-dVJqH7RVE2mXJSVs",
   "title": "DIRECT. Inter Milan-Lazio Rome: les Romains prennent les devants, suivez la Supercoupe d'Italie en live",
   "source": "RMC Sport",
-  "date": "2026-12-22T21:07:48.000Z",
+  "date": "2026-12-22T21:10:17.000Z",
   "images": {},
   "pin": false
  },
@@ -374,10 +374,26 @@
   "pin": false
  },
  {
+  "id": "bbc-rugby-XP7jH10Nt_NBm8Cw",
+  "title": "Ravouvou signs new Bristol contract",
+  "source": "BBC Sport",
+  "date": "2026-12-22T19:00:22.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "guardian-XF-E0cgbzfjc4qy-",
   "title": "Miles better? The running data that could help Premier League teams go the distance",
   "source": "The Guardian",
   "date": "2026-12-22T19:00:11.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-fftoVXnOEFt3Npu6",
+  "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+  "source": "The Guardian",
+  "date": "2026-12-22T19:00:10.000Z",
   "images": {},
   "pin": false
  },
@@ -434,6 +450,14 @@
   "title": "Pote deixa recado a jogadores e adeptos do Sporting: \"É bom que ganhem por ele\"",
   "source": "Maisfutebol",
   "date": "2026-12-22T18:46:48.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-boxing-qh_glnUcz4G8thUR",
+  "title": "Brook to come out of retirement to face Eubank in Manchester",
+  "source": "BBC Sport",
+  "date": "2026-12-22T18:46:10.000Z",
   "images": {},
   "pin": false
  },
@@ -662,6 +686,14 @@
   "pin": false
  },
  {
+  "id": "bbc-rugby-gQRDTcqy0OcdwU05",
+  "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+  "source": "BBC Sport",
+  "date": "2026-12-22T17:44:23.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-K7-nUWfGOnlw-yMH",
   "title": "Sin rebajas por Araujo",
   "source": "Marca",
@@ -830,6 +862,14 @@
   "pin": false
  },
  {
+  "id": "jazeera-sport-VEWQi6uvDOXPP1Vx",
+  "title": "هاتفك يسرق انتباهك حتى وهو صامت.. كيف تعيد المقاطع القصيرة تشكيل أدمغتنا؟",
+  "source": "الجزيرة",
+  "date": "2026-12-22T17:03:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "md-es-qwbXcForpWrqfS_2",
   "title": "Reacciones tras el juicio por la muerte de Maradona: \"Lo mataron\"",
   "source": "Mundo Deportivo",
@@ -855,7 +895,7 @@
  },
  {
   "id": "sofoot-fr-SnvAi74tSlPxjb_O",
-  "title": "Bernard Bosquier, ancien défenseur de Marseille et Saint-Etienne est décédé",
+  "title": "Bernard Bosquier, ancien défenseur de Marseille et Saint-Étienne, est décédé",
   "source": "So Foot",
   "date": "2026-12-22T17:00:17.000Z",
   "images": {},
@@ -914,6 +954,14 @@
   "title": "El detallazo del 'Papa Noel Raphinha' y Taia con su ciudad natal",
   "source": "Mundo Deportivo",
   "date": "2026-12-22T16:51:56.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "jazeera-sport-DNo5I5TRT1FEZYzl",
+  "title": "إغراءات مالية وتنازلات غير تقليدية.. الجزائر تغري جارديم لتدريب منتخبها",
+  "source": "الجزيرة",
+  "date": "2026-12-22T16:50:00.000Z",
   "images": {},
   "pin": false
  },
@@ -1082,6 +1130,14 @@
   "title": "La APA carga contra Muñoz: “El Málaga se nos muere”",
   "source": "Marca",
   "date": "2026-12-22T16:20:23.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "jazeera-sport-bMt3KJ6di_A5zJ2k",
+  "title": "بصوت عذب وتلاوة خاشعة.. نجم منتخب الأردن يؤم زملاءه في الرجاء المغربي (فيديو)",
+  "source": "الجزيرة",
+  "date": "2026-12-22T16:20:00.000Z",
   "images": {},
   "pin": false
  },
@@ -4503,7 +4559,7 @@
  },
  {
   "id": "bbc-cricket-6NWFC-8DsjVkivT4",
-  "title": "India v Sri Lanka - first T20 scorecard",
+  "title": "India race to victory against Sri Lanka - first T20 scorecard",
   "source": "BBC Sport",
   "date": "2026-12-22T00:00:00.000Z",
   "images": {},
@@ -7242,62 +7298,6 @@
   "title": "Premier: l'Arsenal vince 3-2 nel testa-coda, Manchester United sempre più ultimo",
   "source": "ANSA",
   "date": "2026-12-20T18:42:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-pyH1XQRNtGHJ6JQQ",
-  "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas",
-  "source": "Sky Sports",
-  "date": "2026-12-20T18:30:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-09LZllRB-J-bgxHI",
-  "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-  "source": "BBC Sport",
-  "date": "2026-12-20T18:28:51.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-uceQvAU4Wy3tNv1y",
-  "title": "Spurs make WSL strides as Man Utd seek forward power",
-  "source": "BBC Sport",
-  "date": "2026-12-20T18:12:52.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-lnvy_9J-h5q6T0yj",
-  "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-  "source": "BBC Sport",
-  "date": "2026-12-20T18:08:06.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-ECnGlVGuGVOx-Ows",
-  "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-  "source": "BBC Sport",
-  "date": "2026-12-20T18:05:58.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "cnn-arabic-sport-HN959jK5iJHfRSoL",
-  "title": "إليك موعد وملعب نهائي كأس السوبر السعودي بين النصر والأهلي",
-  "source": "CNN عربية",
-  "date": "2026-12-20T18:03:57.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-avnXNniDISen_wAs",
-  "title": "'Things are just not going our way' - Frank on Sunderland draw",
-  "source": "BBC Sport",
-  "date": "2026-12-20T18:00:04.000Z",
   "images": {},
   "pin": false
  },
