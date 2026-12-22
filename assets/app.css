@@ -255,3 +255,9 @@ img,iframe,video{max-width:100%}
 .reel h3{margin:2px 0 0;font-size:15px;line-height:1.45}
 .reel h3 a{color:inherit;text-decoration:none}
 .reel p{margin:0}
+
+/* a long video sits above the short reels, at 16:9 and full width */
+.longvids{display:grid;gap:22px}
+.longvid video{width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
+.longvid h2{margin:10px 0 4px;font-size:19px}
+.longvid p{margin:0}

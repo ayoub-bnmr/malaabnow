@@ -294,7 +294,19 @@ ${body}
 // is at least one reel with a real file, because an empty page tells a visitor we are
 // broken.
 let HAS_REELS = false;
-function reelsPage(lang, reels) {
+function longVideoCard(lang, v) {
+  const L = (o) => (o && (o[lang] || o.en || o.ar)) || '';
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  return `<article class="longvid" id="${esc(v.id)}">
+  <video controls preload="metadata" playsinline poster="${BASE}/${esc(v.poster)}">
+    <source src="${BASE}/${esc(v.video)}" type="video/mp4">
+  </video>
+  <h2>${esc(L(v.title))}</h2>
+  <p class="muted small">${esc(fmt(v.seconds))}${v.date ? ` · ${esc(fmtDate(v.date, lang))}` : ''}</p>
+  ${L(v.summary) ? `<p class="small">${esc(L(v.summary))}</p>` : ''}
+</article>`;
+}
+function reelsPage(lang, reels, videos = []) {
   const L = (o) => (o && (o[lang] || o.en || o.ar)) || '';
   const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   const cards = reels.map((r) => `<article class="reel">
@@ -309,6 +321,7 @@ function reelsPage(lang, reels) {
   return `<section class="hero"><h1>${esc(t(lang, 'reels'))}</h1>
 <p class="muted">${esc(t(lang, 'reelsIntro'))}</p></section>
 ${adSlot(lang, 'top')}
+${videos.length ? `<section class="block"><div class="longvids">${videos.map((v) => longVideoCard(lang, v)).join('')}</div></section>` : ''}
 <section class="block"><div class="reels">${cards}</div></section>
 ${adSlot(lang, 'mid')}
 <p class="muted small">${esc(t(lang, 'legalNote'))}</p>`;
@@ -993,7 +1006,10 @@ async function main() {
   let REELS = [];
   try { REELS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).reels || []); } catch {}
   REELS = REELS.filter((r) => r && r.id && r.video && fs.existsSync(path.join(ROOT, r.video)));
-  if (REELS.length) HAS_REELS = true;
+  let VIDEOS = [];
+  try { VIDEOS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).videos || []); } catch {}
+  VIDEOS = VIDEOS.filter((v) => v && v.id && v.video && fs.existsSync(path.join(ROOT, v.video)));
+  if (REELS.length || VIDEOS.length) HAS_REELS = true;
 
   // ---- pages ----
   for (const L of LANGS) {
@@ -1622,12 +1638,12 @@ ${embedBlock(SPORTS, yt)}`;
     }));
 
     // REELS — our own vertical videos, hosted in media/
-    if (REELS.length) {
+    if (REELS.length || VIDEOS.length) {
       for (const L3 of LANGS) {
         const lang = L3.code;
         write(`${lang}/reels/index.html`, layout({
           lang, title: `${t(lang, 'reels')} · ${BRAND}`, desc: t(lang, 'reelsIntro').slice(0, 155),
-          canonical: u.reels(lang), altFor: (l) => u.reels(l), active: 'reels', body: reelsPage(lang, REELS),
+          canonical: u.reels(lang), altFor: (l) => u.reels(l), active: 'reels', body: reelsPage(lang, REELS, VIDEOS),
           jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'reels'), inLanguage: lang, url: SITE + u.reels(lang),
             hasPart: REELS.map((r) => ({ '@type': 'VideoObject', name: (r.title && (r.title[lang] || r.title.en)) || r.id, duration: `PT${r.seconds}S`, uploadDate: r.date, thumbnailUrl: SITE + BASE + '/' + r.poster, contentUrl: SITE + BASE + '/' + r.video })) }],
         }));

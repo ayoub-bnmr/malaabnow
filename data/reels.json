@@ -80,5 +80,29 @@
     "en": ""
    }
   }
+ ],
+ "videos": [
+  {
+   "id": "afcon-2027-english",
+   "video": "media/afcon-2027-english.mp4",
+   "poster": "media/afcon-2027-english.jpg",
+   "seconds": 370,
+   "date": "2026-12-22",
+   "vertical": false,
+   "title": {
+    "ar": "كان 2027: تلاتة ديال البلدان، بطولة وحدة (بالإنجليزية)",
+    "en": "AFCON 2027: three countries, one tournament",
+    "fr": "CAN 2027 : trois pays, un tournoi",
+    "es": "AFCON 2027: tres países, un torneo",
+    "pt": "CAN 2027: três países, um torneio",
+    "de": "AFCON 2027: drei Länder, ein Turnier",
+    "it": "AFCON 2027: tre paesi, un torneo",
+    "tr": "AFCON 2027: üç ülke, tek turnuva"
+   },
+   "summary": {
+    "ar": "شرح كامل بالإنجليزية: التواريخ المؤكدة، السبع ملاعب، التصفيات، وشنو مازال ما تأكدش. كل رقم بمصدره.",
+    "en": "The confirmed dates, the seven stadiums, the qualifying path, and what is still unconfirmed. Every fact with its source."
+   }
+  }
  ]
 }
