@@ -68,11 +68,15 @@ jobs:
           git commit -qm "MalaabNow build $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main
           echo "pushed $(find . -name '*.html' | wc -l) pages"
+      # Saving the news store back to the source branch is housekeeping, not publishing:
+      # if the branch has moved on under us the site still goes out, and the next run
+      # picks the data up again. A failed save must never mark the publish as failed.
       - name: keep the news store on the source branch
         working-directory: src
+        continue-on-error: true
         run: |
           git add -A data
-          if git diff --cached --quiet; then echo "no data change"; else
-            git commit -qm "data $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push -q origin HEAD:src
-          fi
+          if git diff --cached --quiet; then echo "no data change"; exit 0; fi
+          git commit -qm "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash -q origin src || true
+          git push -q origin HEAD:src || echo "data save skipped: the source branch moved on" 
