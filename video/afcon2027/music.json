@@ -7,5 +7,23 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "role": "music bed under the narration, ducked"
+ },
+ {
+  "file": "music/the-epic-2.ogg",
+  "title": "The Epic 2",
+  "artist": "Rafael Krux",
+  "source": "https://commons.wikimedia.org/wiki/File:Rafael_Krux_-_The_Epic_2.ogg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "role": "second bed, not used yet"
+ },
+ {
+  "file": "music/march-final-battle.ogg",
+  "title": "The March Of The Final Battle",
+  "artist": "MusicLFiles",
+  "source": "https://commons.wikimedia.org/wiki/File:The_March_Of_The_Final_Battle_by_MusicLFiles.ogg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "role": "third bed, not used yet"
  }
 ]

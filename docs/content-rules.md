@@ -55,3 +55,25 @@ story; the music is the floor it stands on.
   the page the piece appears on. A track with no recorded licence does not go in.
 - No music we cannot licence for commercial use. No "free download" from a random host,
   no YouTube rip, no track whose licence is only "for personal use".
+
+## 5. Production path for anything we author (rule, 22 Dec, from the owner)
+This is the path for the pieces we write ourselves - the long video, the reels, and the page
+copy around them. It does **not** apply to the news pages the site publishes from feeds:
+those are machine-built and carry canonical, hreflang, JSON-LD and the news sitemap, and
+hand-feeding six hundred of them a day through a tool would stop the site. Every report
+says which kind a piece is.
+
+1. **Script** -> the rewrite tool. It humanises the script and produces a strong hook. The
+   voice is recorded only after the rewrite. Until the tool is in hand, scripts stay as they
+   are and the step is named as missing, never quietly done by hand.
+2. **Voice** -> recorded from the rewritten script.
+3. **Music** -> a licensed bed, ducked under the voice (section 4).
+4. **Thumbnail** -> title in, thumbnail out, through the tool. No hand-built design as the
+   default path. (The site's own OG cards already work this way: tools/og.py takes the title
+   and returns the card.)
+5. **SEO** -> title, description, keywords and hashtags go through the SEO tool before the
+   piece is published and before the copy reaches the owner. Not after.
+6. **Publish** -> page, player, credits, and the licence record for every photo and track.
+
+A piece that has not passed 1, 4 and 5 is not published. If a tool is missing, the piece
+waits and the report says which tool it is waiting on.
