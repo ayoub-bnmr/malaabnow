@@ -988,6 +988,13 @@ async function main() {
   TEAM_SLUGS_UI = TEAM_SLUGS;
   TEAM_PAGE_SET_UI = TEAM_PAGE_SET;
 
+  // The reels are read here, before any page renders, because the navigation has to
+  // know whether the page exists at all.
+  let REELS = [];
+  try { REELS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).reels || []); } catch {}
+  REELS = REELS.filter((r) => r && r.id && r.video && fs.existsSync(path.join(ROOT, r.video)));
+  if (REELS.length) HAS_REELS = true;
+
   // ---- pages ----
   for (const L of LANGS) {
     const lang = L.code;
@@ -1615,11 +1622,7 @@ ${embedBlock(SPORTS, yt)}`;
     }));
 
     // REELS — our own vertical videos, hosted in media/
-    let REELS = [];
-    try { REELS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).reels || []); } catch {}
-    REELS = REELS.filter((r) => r && r.id && r.video && fs.existsSync(path.join(ROOT, r.video)));
     if (REELS.length) {
-      HAS_REELS = true;
       for (const L3 of LANGS) {
         const lang = L3.code;
         write(`${lang}/reels/index.html`, layout({
