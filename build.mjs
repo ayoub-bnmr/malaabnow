@@ -306,7 +306,7 @@ function longVideoCard(lang, v) {
   ${L(v.summary) ? `<p class="small">${esc(L(v.summary))}</p>` : ''}
 </article>`;
 }
-function reelsPage(lang, reels, videos = []) {
+function reelsPage(lang, reels, videos = [], credits = []) {
   const L = (o) => (o && (o[lang] || o.en || o.ar)) || '';
   const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   const cards = reels.map((r) => `<article class="reel">
@@ -321,7 +321,8 @@ function reelsPage(lang, reels, videos = []) {
   return `<section class="hero"><h1>${esc(t(lang, 'reels'))}</h1>
 <p class="muted">${esc(t(lang, 'reelsIntro'))}</p></section>
 ${adSlot(lang, 'top')}
-${videos.length ? `<section class="block"><div class="longvids">${videos.map((v) => longVideoCard(lang, v)).join('')}</div></section>` : ''}
+${videos.length ? `<section class="block"><div class="longvids">${videos.map((v) => longVideoCard(lang, v)).join('')}</div></section>
+${credits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'مصادر الصور ورخصها' : 'Photo credits and licences')}</h2><ul class="credits">${credits.map((c) => `<li class="small">${esc(c.title)} — ${esc(c.artist || (lang === 'ar' ? 'مجهول' : 'unknown'))} — ${esc(c.license)} — Wikimedia Commons</li>`).join('')}</ul></section>` : ''}` : ''}
 <section class="block"><div class="reels">${cards}</div></section>
 ${adSlot(lang, 'mid')}
 <p class="muted small">${esc(t(lang, 'legalNote'))}</p>`;
@@ -1009,6 +1010,8 @@ async function main() {
   let VIDEOS = [];
   try { VIDEOS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).videos || []); } catch {}
   VIDEOS = VIDEOS.filter((v) => v && v.id && v.video && fs.existsSync(path.join(ROOT, v.video)));
+  let CREDITS = [];
+  try { CREDITS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).credits || []); } catch {}
   if (REELS.length || VIDEOS.length) HAS_REELS = true;
 
   // ---- pages ----
@@ -1643,7 +1646,7 @@ ${embedBlock(SPORTS, yt)}`;
         const lang = L3.code;
         write(`${lang}/reels/index.html`, layout({
           lang, title: `${t(lang, 'reels')} · ${BRAND}`, desc: t(lang, 'reelsIntro').slice(0, 155),
-          canonical: u.reels(lang), altFor: (l) => u.reels(l), active: 'reels', body: reelsPage(lang, REELS, VIDEOS),
+          canonical: u.reels(lang), altFor: (l) => u.reels(l), active: 'reels', body: reelsPage(lang, REELS, VIDEOS, CREDITS),
           jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'reels'), inLanguage: lang, url: SITE + u.reels(lang),
             hasPart: REELS.map((r) => ({ '@type': 'VideoObject', name: (r.title && (r.title[lang] || r.title.en)) || r.id, duration: `PT${r.seconds}S`, uploadDate: r.date, thumbnailUrl: SITE + BASE + '/' + r.poster, contentUrl: SITE + BASE + '/' + r.video })) }],
         }));
