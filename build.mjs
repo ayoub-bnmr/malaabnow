@@ -652,7 +652,7 @@ async function main() {
   for (const [k, n] of [...byId]) if (!n.nativeLang && !isFootballItem(n)) byId.delete(k);
   // Arabic-desk items already in the store are held to the same rule as new ones: a
   // headline with no sport word in it leaves, even if an earlier build let it in.
-  for (const [k, n] of [...byId]) if (n.arNative && !isSportyAr(n.title || '')) byId.delete(k);
+  for (const [k, n] of [...byId]) if (n.arNative && !n.arOwnSport && !isSportyAr(n.title || '')) byId.delete(k);
   // the same rule for the other editions' desks: an item already in the store that names
   // another sport leaves, even if an earlier build let it in
   for (const [k, n] of [...byId]) {
