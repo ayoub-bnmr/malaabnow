@@ -777,6 +777,9 @@ async function main() {
       link: n.link, desc: n.desc, date: n.date,
       tr: n.tr || {}, trDesc: n.trDesc || {},
       sport: n.sport || null, arNative: n.arNative || false, nativeLang: n.nativeLang || null,
+      // kept in the store: a sport-section Arabic desk is exempt from the keyword gate,
+      // and without the flag on the stored item the next build deletes its headlines
+      arOwnSport: n.arOwnSport || false,
       kind: n.kind || null, status: n.status || null,
     }));
     fs.writeFileSync(NEWS_STORE, JSON.stringify(keep));
