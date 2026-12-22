@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://kooranow.surge.sh/sitemap.xml
-Sitemap: https://kooranow.surge.sh/news-sitemap.xml
