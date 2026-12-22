@@ -234,3 +234,8 @@ img,iframe,video{max-width:100%}
 
 /* the score sits beside its own team: in RTL a shared "1 : 0" can read backwards */
 .tscore{display:block;margin-top:4px;font-size:26px;font-weight:800;line-height:1}
+
+/* A team's crest and name on a match page link to that team's page: the link must not
+   look like body text, and the crest and name stack the way they did before. */
+.tlink{display:inline-flex;flex-direction:column;align-items:center;gap:4px;color:inherit;text-decoration:none}
+.tlink:hover span,.tlink:focus span{text-decoration:underline}

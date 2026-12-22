@@ -353,6 +353,20 @@ function statusBadge(lang, n) {
   return `<span class="sbadge" style="display:inline-block;padding:1px 7px;border-radius:999px;background:${STATUS_COLOR[st]};color:#fff;font-size:11px;font-weight:700;vertical-align:middle;margin-inline-end:6px">${esc(label)}</span>`;
 }
 
+// A team's crest and name on a match page are the way a visitor reaches that team's
+// page: the page exists for every team in our tables, so the link is opened only when
+// it really does, never as a link to nothing.
+let TEAM_SLUGS_UI = new Map();
+let TEAM_PAGE_SET_UI = new Set();
+function teamOpen(lang, name) {
+  const slug = TEAM_SLUGS_UI.get(name);
+  return TEAM_PAGE_SET_UI.has(name) && slug ? `<a class="tlink" href="${u.team(lang, slug)}">` : '<span class="tlink">';
+}
+function teamClose(lang, name) {
+  const slug = TEAM_SLUGS_UI.get(name);
+  return TEAM_PAGE_SET_UI.has(name) && slug ? '</a>' : '</span>';
+}
+
 function newsList(lang, items, limit = 8) {
   return items.slice(0, limit).map((n) => `<article class="nrow">
   ${statusBadge(lang, n)}<a href="${u.article(lang, n.id)}"><h3>${esc(n.titleTr || n.title)}</h3></a>
@@ -940,6 +954,10 @@ async function main() {
     if (t.table || t.results.length || t.upcoming.length || hasWiki) TEAM_PAGE_SET.add(nm);
   }
   console.log('teams indexed:', teamIndex.size, '| pages to write:', TEAM_PAGE_SET.size);
+  // the page renderers below are module-level functions, so the two lookup tables are
+  // handed to them here
+  TEAM_SLUGS_UI = TEAM_SLUGS;
+  TEAM_PAGE_SET_UI = TEAM_PAGE_SET;
 
   // ---- pages ----
   for (const L of LANGS) {
@@ -1174,10 +1192,10 @@ ${adSlot(lang, 'mid')}`;
       const factRow = (label, value) => (value ? `<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>` : '');
       const factsHtml = (seasonName || venueName || attendance || officials)
         ? `<section class="block"><h2>${esc(t(lang, 'matchFacts'))}</h2><table class="facts"><tbody>${
-          factRow(lang === 'ar' ? 'البطولة' : 'Competition', seasonName)
-        }${factRow(lang === 'ar' ? 'الدور' : 'Round', roundNote)
-        }${factRow(lang === 'ar' ? 'الملعب' : 'Venue', venueName)
-        }${factRow(lang === 'ar' ? 'الحضور' : 'Attendance', attendance)
+          factRow(t(lang, 'competition'), seasonName)
+        }${factRow(t(lang, 'round'), roundNote)
+        }${factRow(t(lang, 'venue'), venueName)
+        }${factRow(t(lang, 'attendance'), attendance)
         }${factRow(lang === 'ar' ? 'الحكم' : 'Referee', officials)}</tbody></table></section>`
         : '';
 
@@ -1225,13 +1243,13 @@ ${adSlot(lang, 'mid')}`;
 <section class="score" data-match-page="${m.id}" data-league="${esc(m.leagueSlug || 'all')}">
   <h1 class="vh">${esc(homeDisp)} ${m.state === 'pre' ? (lang === 'ar' ? 'ضد' : 'vs') : `${esc(m.home.score ?? '')}-${esc(m.away.score ?? '')}`} ${esc(awayDisp)}</h1>
   <div class="scoreline">
-    <div class="side team"><img src="${esc(m.home.logo)}" alt="${esc(homeDisp)}" width="56" height="56"><span>${esc(homeDisp)}</span>${m.state === 'pre' ? '' : `<b class="tscore" data-role="hs">${esc(m.home.score ?? '-')}</b>`}</div>
+    <div class="side team">${teamOpen(lang, m.home.name)}<img src="${esc(m.home.logo)}" alt="${esc(homeDisp)}" width="56" height="56"><span>${esc(homeDisp)}</span>${teamClose(lang, m.home.name)}${m.state === 'pre' ? '' : `<b class="tscore" data-role="hs">${esc(m.home.score ?? '-')}</b>`}</div>
     <div class="mid">
       ${m.state === 'pre' ? `<div class="sc vs">${lang === 'ar' ? 'ضد' : 'vs'}</div>` : ''}
       <div class="status ${m.state === 'in' ? 'live' : ''}" data-role="status">${esc(m.state === 'in' ? (m.clock || t(lang, 'live')) : m.completed ? t(lang, 'fullTime') : '')}</div>
       <div class="kick"><time datetime="${esc(m.date)}" data-role="kick">${fmtTime(m.date)}</time></div>
     </div>
-    <div class="side team"><img src="${esc(m.away.logo)}" alt="${esc(awayDisp)}" width="56" height="56"><span>${esc(awayDisp)}</span>${m.state === 'pre' ? '' : `<b class="tscore" data-role="as">${esc(m.away.score ?? '-')}</b>`}</div>
+    <div class="side team">${teamOpen(lang, m.away.name)}<img src="${esc(m.away.logo)}" alt="${esc(awayDisp)}" width="56" height="56"><span>${esc(awayDisp)}</span>${teamClose(lang, m.away.name)}${m.state === 'pre' ? '' : `<b class="tscore" data-role="as">${esc(m.away.score ?? '-')}</b>`}</div>
   </div>
   <p class="muted small center">${esc(m.venue || '')}${m.city ? ' · ' + esc(m.city) : ''}</p>
   <p class="muted small center tznote">${esc(t(lang, 'allTimesNote'))}</p>
