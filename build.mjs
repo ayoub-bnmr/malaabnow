@@ -1190,6 +1190,38 @@ ${adSlot(lang, 'mid')}`;
         }
         return /[A-Za-z]{3,}/.test(r) ? '' : r;
       })();
+      // Head to head, from the matches we already hold: never from an outside claim.
+      // Two meetings is the floor, because one result is not a head-to-head.
+      const pairMeets = Object.values(ARCHIVE.matches).filter((f) => {
+        const h = f.home && f.home.name; const a = f.away && f.away.name;
+        return h && a && ((h === m.home.name && a === m.away.name) || (h === m.away.name && a === m.home.name));
+      }).sort((x, y) => new Date(y.date) - new Date(x.date)).slice(0, 5);
+      const h2hHtml = pairMeets.length >= 2 ? `<section class="block"><h2>${esc(t(lang, 'headToHead'))}</h2>${
+        pairMeets.map((f) => {
+          const hs = f.score && f.score.h != null ? f.score.h : '';
+          const as = f.score && f.score.a != null ? f.score.a : '';
+          const inner = `<span class="mday">${esc(fmtDate(f.date, lang))}</span><span class="mteam">${esc(tn(lang, f.home.name))} - ${esc(tn(lang, f.away.name))}</span><b class="mscore">${esc(hs)}-${esc(as)}</b>`;
+          return f.id && MATCH_PAGE_IDS.has(String(f.id)) ? `<a class="mrow" href="${u.match(lang, f.id)}">${inner}</a>` : `<div class="mrow">${inner}</div>`;
+        }).join('')
+      }</section>` : '';
+      // The standings around both teams: the rows a visitor opens the page to see, not a
+      // full twenty-team table they have to hunt through.
+      const tblGroups = tables[m.leagueSlug] || [];
+      const grp = tblGroups.find((g) => g.entries.some((e) => e.team === m.home.name || e.team === m.away.name));
+      let aroundHtml = '';
+      if (grp) {
+        const rows = grp.entries;
+        const picks = new Set();
+        for (const nm of [m.home.name, m.away.name]) {
+          const i = rows.findIndex((e) => e.team === nm);
+          if (i >= 0) for (let k = Math.max(0, i - 2); k <= Math.min(rows.length - 1, i + 2); k++) picks.add(k);
+        }
+        const list = [...picks].sort((a2, b2) => a2 - b2).map((i) => rows[i]);
+        if (list.length) aroundHtml = `<section class="block"><h2>${esc(t(lang, 'standings'))}</h2><table class="stand"><thead><tr><th>${esc(t(lang, 'pos'))}</th><th>${esc(t(lang, 'team'))}</th><th>${esc(t(lang, 'played'))}</th><th>${esc(t(lang, 'gd'))}</th><th>${esc(t(lang, 'pts'))}</th></tr></thead><tbody>${
+          list.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${TEAM_PAGE_SET.has(e.team) ? `<a href="${u.team(lang, TEAM_SLUGS.get(e.team))}">${esc(tn(lang, e.team))}</a>` : esc(tn(lang, e.team))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('')
+        }</tbody></table></section>`;
+      }
+
       const factRow = (label, value) => (value ? `<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>` : '');
       const factsHtml = (seasonName || venueName || attendance || officials)
         ? `<section class="block"><h2>${esc(t(lang, 'matchFacts'))}</h2><table class="facts"><tbody>${
@@ -1257,6 +1289,8 @@ ${adSlot(lang, 'mid')}`;
 </section>
 ${adSlot(lang, 'top')}
 ${factsHtml}
+${h2hHtml}
+${aroundHtml}
 <section class="block comm-block${hasLines ? '' : ' slim'}">
   <h2>${esc(t(lang, 'commentary'))}</h2>
   <ol class="comm" data-comm data-home="${esc(homeName)}" data-away="${esc(awayName)}" data-ar="${esc(JSON.stringify({ [homeName]: homeDisp, [awayName]: awayDisp }))}">${commHtml || `<li class="muted">${esc(m.completed ? resultLine(lang, homeDisp, m.home.score, m.away.score, awayDisp) : t(lang, 'noCommentary'))}</li>`}</ol>
