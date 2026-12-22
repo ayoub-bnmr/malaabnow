@@ -256,7 +256,7 @@
   var h = document.createElement('h2');
   h.textContent = label;
   var a = document.createElement('a');
-  a.className = 'mrow';
+  a.className = 'pinrow';
   a.href = base + pin.slug + '/';
   a.textContent = pin.name || pin.slug;
   sec.appendChild(h);
