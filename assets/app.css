@@ -239,3 +239,8 @@ img,iframe,video{max-width:100%}
    look like body text, and the crest and name stack the way they did before. */
 .tlink{display:inline-flex;flex-direction:column;align-items:center;gap:4px;color:inherit;text-decoration:none}
 .tlink:hover span,.tlink:focus span{text-decoration:underline}
+
+/* the pinned-team button on a club page and the block it fills on the home page */
+.pinbtn{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid #2b3a55;background:#111a2b;color:#dfe7f5;cursor:pointer}
+.pinbtn[aria-pressed="true"]{background:#1a7f37;border-color:#1a7f37;color:#fff}
+.pinnedteam .mrow{font-weight:600}

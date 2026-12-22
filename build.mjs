@@ -975,6 +975,7 @@ async function main() {
 
     // HOME
     const homeBody = `
+<div data-pinned-slot data-team-base="${BASE}/${lang}/team/" data-label="${esc(t(lang, 'myTeam'))}"></div>
 <section class="hero">
   <h1>${esc(t(lang, 'metaHome', todayList.length))}</h1>
   ${/* the headline already carries the site's description: repeating it as a line
@@ -1401,7 +1402,7 @@ ${fixtures.length ? matchesByLeague(lang, fixtures) : `<p class="muted">${esc(t(
       }).filter(Boolean);
       const formColor = { W: '#1a7f37', D: '#8a6d1a', L: '#a12626' };
       const formHtml = form.length ? `<p class="muted small">${esc(t(lang, 'lastFive'))}: ${form.map((f) => `<span style="display:inline-block;min-width:18px;text-align:center;padding:1px 5px;margin-inline-start:4px;border-radius:4px;background:${formColor[f]};color:#fff;font-size:11px;font-weight:700">${f}</span>`).join('')}</p>` : '';
-      const posHtml = T.table ? `<p><b>${esc(lang === 'ar' ? 'المركز' : 'Position')} ${esc(T.table.rank)}</b> · ${esc(T.table.played)} ${esc(t(lang, 'played'))} · ${esc(T.table.pts)} ${esc(t(lang, 'pts'))}${T.table.slug ? ` · <a href="${u.league(lang, T.table.slug)}">${esc(leagueName(lang, T.table.slug))}</a>` : ''}</p>` : '';
+      const posHtml = T.table ? `<p><b>${esc(t(lang, 'position'))} ${esc(T.table.rank)}</b> · ${esc(T.table.played)} ${esc(t(lang, 'played'))} · ${esc(T.table.pts)} ${esc(t(lang, 'pts'))}${T.table.slug ? ` · <a href="${u.league(lang, T.table.slug)}">${esc(leagueName(lang, T.table.slug))}</a>` : ''}</p>` : '';
       const line = (r, withScore) => {
         const gf = Number(r.gf), ga = Number(r.ga);
         const known = r.gf !== undefined && r.gf !== null && r.ga !== undefined && r.ga !== null && !Number.isNaN(gf) && !Number.isNaN(ga);
@@ -1414,16 +1415,18 @@ ${fixtures.length ? matchesByLeague(lang, fixtures) : `<p class="muted">${esc(t(
         return has ? `<a class="mrow" href="${u.match(lang, r.id)}">${inner}</a>` : `<div class="mrow">${inner}</div>`;
       };
       const resultsHtml = results.length
-        ? `<section class="block"><h2>${esc(lang === 'ar' ? 'آخر النتائج' : 'Recent results')}</h2>${formHtml}${results.map((r) => line(r, true)).join('')}</section>`
+        ? `<section class="block"><h2>${esc(t(lang, 'recentResults'))}</h2>${formHtml}${results.map((r) => line(r, true)).join('')}</section>`
         : '';
       const upcomingHtml = upcoming.length
-        ? `<section class="block"><h2>${esc(lang === 'ar' ? 'المباريات القادمة' : 'Next matches')}</h2>${upcoming.map((r) => line(r, false)).join('')}</section>`
+        ? `<section class="block"><h2>${esc(t(lang, 'nextMatches'))}</h2>${upcoming.map((r) => line(r, false)).join('')}</section>`
         : '';
       const relNews = hasNews(lang) ? feed.filter((n) => (n.title || '').includes(nm) || (n.title || '').includes(name)).slice(0, 4) : [];
       const body = `
 <section class="hero">
   <h1>${T.logo ? `<img src="${esc(T.logo)}" alt="" width="40" height="40" loading="lazy" style="vertical-align:middle;margin-inline-end:10px">` : ''}${esc(name)}</h1>
   ${comps.length ? `<p class="muted">${comps.map((c) => `<a href="${u.league(lang, c.slug)}">${esc(c.name)}</a>`).join(' · ')}</p>` : ''}
+  <p><button class="pinbtn" type="button" data-pin-slug="${esc(slug)}" data-pin-name="${esc(name)}"
+     data-label-pin="${esc(t(lang, 'pinTeam'))}" data-label-pinned="${esc(t(lang, 'unpin'))}">${esc(t(lang, 'pinTeam'))}</button></p>
 </section>
 ${adSlot(lang, 'top')}
 ${posHtml ? `<section class="block">${posHtml}</section>` : ''}
@@ -1807,6 +1810,7 @@ ${archAll.length ? '' : `<p class="muted">${esc(lang === 'ar' ? 'الأرشيف 
     // NEWS: only an edition with news of its own writes these pages
     if (hasNews(lang)) {
     const newsBody = `<section class="hero"><h1>${esc(t(lang, 'latestNews'))}</h1><p class="muted">${esc(t(lang, 'tagline'))}</p></section>
+<div data-pinned-slot data-team-base="${BASE}/${lang}/team/" data-label="${esc(t(lang, 'myTeam'))}"></div>
 ${adSlot(lang, 'top')}
 <section class="block">${feed.length ? `<div class="news">${newsList(lang, feed, 200)}</div>` : `<p class="muted">${esc(NO_NEWS[lang] || NO_NEWS.fr)}</p>`}</section>`;
     write(`${lang}/news/index.html`, layout({

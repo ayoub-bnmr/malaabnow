@@ -209,3 +209,57 @@
     try { on.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) { /* older engines */ }
   }
 })();
+
+// ---- pinned team ----
+// A visitor picks one club and the home page shows it at the top from then on. Stored in
+// this browser only (localStorage): no account, no cookie, nothing sent anywhere. The
+// page it links to is built from the edition's own team base, so the pin follows the
+// language the visitor is reading rather than the one they pinned in.
+(function () {
+  var KEY = 'mn_pin_team';
+  function read() {
+    try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; }
+  }
+  function save(v) {
+    try {
+      if (v) localStorage.setItem(KEY, JSON.stringify(v));
+      else localStorage.removeItem(KEY);
+    } catch (e) { /* private mode: the button simply does nothing */ }
+  }
+
+  var btn = document.querySelector('[data-pin-slug]');
+  if (btn) {
+    var slug = btn.getAttribute('data-pin-slug');
+    var name = btn.getAttribute('data-pin-name') || '';
+    var labelPin = btn.getAttribute('data-label-pin') || btn.textContent;
+    var labelPinned = btn.getAttribute('data-label-pinned') || labelPin;
+    var cur = read();
+    var on = !!(cur && cur.slug === slug);
+    btn.textContent = on ? labelPinned : labelPin;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.addEventListener('click', function () {
+      var now = read();
+      var isOn = !!(now && now.slug === slug);
+      save(isOn ? null : { slug: slug, name: name });
+      btn.textContent = isOn ? labelPin : labelPinned;
+      btn.setAttribute('aria-pressed', isOn ? 'false' : 'true');
+    });
+  }
+
+  var slot = document.querySelector('[data-pinned-slot]');
+  var pin = read();
+  if (!slot || !pin || !pin.slug) return;
+  var base = slot.getAttribute('data-team-base') || '';
+  var label = slot.getAttribute('data-label') || '';
+  var sec = document.createElement('section');
+  sec.className = 'block pinnedteam';
+  var h = document.createElement('h2');
+  h.textContent = label;
+  var a = document.createElement('a');
+  a.className = 'mrow';
+  a.href = base + pin.slug + '/';
+  a.textContent = pin.name || pin.slug;
+  sec.appendChild(h);
+  sec.appendChild(a);
+  slot.appendChild(sec);
+})();
