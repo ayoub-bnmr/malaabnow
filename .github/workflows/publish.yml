@@ -30,6 +30,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install --quiet pillow
+      - name: git identity for the data commit
+        run: |
+          git config --global user.email "ayoubbnmrtech@gmail.com"
+          git config --global user.name "Ayoub Bnmr"
       - name: build site
         working-directory: src
         env:
