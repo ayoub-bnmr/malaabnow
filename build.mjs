@@ -166,6 +166,7 @@ const u = {
   news: (l) => `${BASE}/${l}/news/`,
   article: (l, id) => `${BASE}/${l}/news/${id}/`,
   team: (l, slug) => `${BASE}/${l}/team/${slug}/`,
+  reels: (l) => `${BASE}/${l}/reels/`,
   sports: (l) => `${BASE}/${l}/sports/`,
   live: (l) => `${BASE}/${l}/live/`,
   sportLive: (l, id) => `${BASE}/${l}/${id}/live/`,
@@ -264,6 +265,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       <a href="${u.live(lang)}" class="${active === 'live' ? 'on' : ''}">${esc(t(lang, 'live'))}</a>
       ${hasNews(lang) ? `<a href="${u.news(lang)}" class="${active === 'news' ? 'on' : ''}">${esc(t(lang, 'news'))}</a>` : ''}
       <a href="${u.league(lang, 'eng.1')}" class="${active === 'leagues' ? 'on' : ''}">${esc(t(lang, 'leagues'))}</a>
+      ${HAS_REELS ? `<a href="${u.reels(lang)}" class="${active === 'reels' ? 'on' : ''}">${esc(t(lang, 'reels'))}</a>` : ''}
       ${COURSE_LANGS.includes(lang) ? `<a href="${P(`/${lang}/courses/`)}" class="${active === 'courses' ? 'on' : ''}">${esc(COURSE_STR[lang].nav)}</a>` : ''}
     </nav>
   </div>
@@ -283,6 +285,33 @@ ${body}
 <script src="${BASE}/assets/live.js${ASSET_V}" defer></script>
 </body>
 </html>`;
+}
+
+
+// ---------------- reels ----------------
+// Short vertical videos we host ourselves: an HTML5 player in the page, never an
+// outside embed, so the visitor stays on the site. The page is written only when there
+// is at least one reel with a real file, because an empty page tells a visitor we are
+// broken.
+let HAS_REELS = false;
+function reelsPage(lang, reels) {
+  const L = (o) => (o && (o[lang] || o.en || o.ar)) || '';
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  const cards = reels.map((r) => `<article class="reel">
+  <video controls preload="metadata" playsinline poster="${BASE}/${esc(r.poster)}" width="360" height="640">
+    <source src="${BASE}/${esc(r.video)}" type="video/mp4">
+  </video>
+  <h3><a href="${u.reels(lang)}#${esc(r.id)}">${esc(L(r.title))}</a></h3>
+  <p class="muted small">${esc(fmt(r.seconds))}${r.date ? ` · ${esc(fmtDate(r.date, lang))}` : ''}</p>
+  ${L(r.summary) ? `<p class="small">${esc(L(r.summary))}</p>` : ''}
+  ${L(r.ageNote) ? `<p class="muted small">${esc(L(r.ageNote))}</p>` : ''}
+</article>`).join('');
+  return `<section class="hero"><h1>${esc(t(lang, 'reels'))}</h1>
+<p class="muted">${esc(t(lang, 'reelsIntro'))}</p></section>
+${adSlot(lang, 'top')}
+<section class="block"><div class="reels">${cards}</div></section>
+${adSlot(lang, 'mid')}
+<p class="muted small">${esc(t(lang, 'legalNote'))}</p>`;
 }
 
 // ---------------- components ----------------
@@ -1585,6 +1614,24 @@ ${embedBlock(SPORTS, yt)}`;
       jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'live'), inLanguage: lang, url: SITE + u.live(lang) }],
     }));
 
+    // REELS — our own vertical videos, hosted in media/
+    let REELS = [];
+    try { REELS = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reels.json'), 'utf8')).reels || []); } catch {}
+    REELS = REELS.filter((r) => r && r.id && r.video && fs.existsSync(path.join(ROOT, r.video)));
+    if (REELS.length) {
+      HAS_REELS = true;
+      for (const L3 of LANGS) {
+        const lang = L3.code;
+        write(`${lang}/reels/index.html`, layout({
+          lang, title: `${t(lang, 'reels')} · ${BRAND}`, desc: t(lang, 'reelsIntro').slice(0, 155),
+          canonical: u.reels(lang), altFor: (l) => u.reels(l), active: 'reels', body: reelsPage(lang, REELS),
+          jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'reels'), inLanguage: lang, url: SITE + u.reels(lang),
+            hasPart: REELS.map((r) => ({ '@type': 'VideoObject', name: (r.title && (r.title[lang] || r.title.en)) || r.id, duration: `PT${r.seconds}S`, uploadDate: r.date, thumbnailUrl: SITE + BASE + '/' + r.poster, contentUrl: SITE + BASE + '/' + r.video })) }],
+        }));
+      }
+      console.log('reels: pages written for', REELS.length, 'reels');
+    }
+
     // per sport
     for (const sp of SPORTS) {
       const evs = sportLiveEvents(sp);
@@ -2156,6 +2203,14 @@ ${chunks.map((_, n) => `<sitemap><loc>${SITE}${BASE}/sitemap-${n + 1}.xml</loc><
     fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(DIST, 'assets', f));
   }
   fs.copyFileSync(path.join(ROOT, 'assets/og.png'), path.join(DIST, 'assets/og.png'));
+  // our own videos and their posters
+  const MEDIA = path.join(ROOT, 'media');
+  if (fs.existsSync(MEDIA)) {
+    fs.mkdirSync(path.join(DIST, 'media'), { recursive: true });
+    for (const f of fs.readdirSync(MEDIA)) {
+      fs.copyFileSync(path.join(MEDIA, f), path.join(DIST, 'media', f));
+    }
+  }
   const cdict = Object.fromEntries(LANGS.map((L) => [L.code, commentary(L.code)]));
   fs.writeFileSync(path.join(DIST, 'assets/commentary.json'), JSON.stringify(cdict));
 

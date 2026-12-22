@@ -247,3 +247,11 @@ img,iframe,video{max-width:100%}
 .pinnedteam h2{font-size:13px;margin:0 0 6px;color:#9fb0c9;font-weight:600;letter-spacing:.02em}
 .pinnedteam a.pinrow{display:inline-block;font-size:17px;font-weight:700;color:inherit;text-decoration:none;border-bottom:1px solid #2b3a55;padding-bottom:2px;white-space:nowrap}
 .pinnedteam a.pinrow:hover{border-bottom-color:#4f7bd6}
+
+/* reels: a vertical player grid, the video plays in the page */
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.reel{background:#0e1626;border:1px solid #1e2b42;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.reel video{width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:#000;object-fit:cover}
+.reel h3{margin:2px 0 0;font-size:15px;line-height:1.45}
+.reel h3 a{color:inherit;text-decoration:none}
+.reel p{margin:0}
