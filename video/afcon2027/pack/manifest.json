@@ -1,0 +1,71 @@
+{
+  "video": "/downloads/kooranow/media/afcon-2027-english.mp4",
+  "bytes": 14163207,
+  "duration": 370.24,
+  "size": "1920x1080",
+  "is_short": false,
+  "title": "AFCON 2027 host country: three nations, seven stadiums",
+  "title_chars": 54,
+  "description_bytes": 734,
+  "tags_chars": 195,
+  "chapters": [
+    [
+      "0:00",
+      "Cold open"
+    ],
+    [
+      "0:19",
+      "The hosts"
+    ],
+    [
+      "0:39",
+      "The dates"
+    ],
+    [
+      "1:08",
+      "Three openings"
+    ],
+    [
+      "1:23",
+      "The stadiums"
+    ],
+    [
+      "2:03",
+      "The road there"
+    ],
+    [
+      "2:43",
+      "What is not confirmed"
+    ],
+    [
+      "3:09",
+      "Why it matters"
+    ],
+    [
+      "3:34",
+      "Six cities, three capitals"
+    ],
+    [
+      "4:11",
+      "Why three hosts"
+    ],
+    [
+      "4:43",
+      "The calendar for supporters"
+    ],
+    [
+      "5:09",
+      "How we report it"
+    ],
+    [
+      "5:45",
+      "Close"
+    ]
+  ],
+  "category_id": 17,
+  "captions": null,
+  "warnings": [],
+  "notes": [
+    "No transcript given: no captions.srt. Run transcribe.py on the final video."
+  ]
+}
