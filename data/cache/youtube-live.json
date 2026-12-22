@@ -1,14 +1,15 @@
 {
  "UCpcTrCXblq78GZrTUTLWeBw": {
-  "at": 1797977199152,
-  "state": "off"
+  "at": 1797979201851,
+  "state": "error",
+  "code": 429
  },
  "UC61AhoFr12rhaz4D_XjDYjQ": {
   "at": 1797977908269,
   "state": "off"
  },
  "UCTl3QQTvqHFjurroKxexy2Q": {
-  "at": 1797978416491,
+  "at": 1797979201851,
   "state": "error",
   "code": 429
  },
@@ -17,12 +18,12 @@
   "state": "off"
  },
  "UCNMg6XDhRZI2QzL4pWOvP_w": {
-  "at": 1797977908269,
+  "at": 1797979201851,
   "state": "error",
   "code": 429
  },
  "__quota": {
   "day": "2026-12-22",
-  "units": 2600
+  "units": 2900
  }
 }
