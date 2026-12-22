@@ -1173,7 +1173,7 @@ ${adSlot(lang, 'mid')}`;
       })();
       const factRow = (label, value) => (value ? `<tr><th>${esc(label)}</th><td>${esc(value)}</td></tr>` : '');
       const factsHtml = (seasonName || venueName || attendance || officials)
-        ? `<section class="block"><h2>${esc(lang === 'ar' ? 'بطاقة المباراة' : 'Match facts')}</h2><table class="facts"><tbody>${
+        ? `<section class="block"><h2>${esc(t(lang, 'matchFacts'))}</h2><table class="facts"><tbody>${
           factRow(lang === 'ar' ? 'البطولة' : 'Competition', seasonName)
         }${factRow(lang === 'ar' ? 'الدور' : 'Round', roundNote)
         }${factRow(lang === 'ar' ? 'الملعب' : 'Venue', venueName)
@@ -1189,7 +1189,7 @@ ${adSlot(lang, 'mid')}`;
         const at = e.atVs === '@' ? (lang === 'ar' ? 'خارج' : 'away') : (lang === 'ar' ? 'داخل' : 'home');
         return `<span title="${esc(at + ' ' + (e.score || ''))}" style="display:inline-block;min-width:20px;text-align:center;padding:2px 6px;border-radius:6px;background:${bg};color:#fff;font-weight:700;font-size:12px;margin-inline-end:4px">${esc(lbl)}</span>`;
       };
-      const formHtml = lf.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'آخر خمس مباريات' : 'Last five')}</h2>${
+      const formHtml = lf.length ? `<section class="block"><h2>${esc(t(lang, 'lastFive'))}</h2>${
         lf.map((t2) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)"><span>${esc(tn(lang, (t2.team && t2.team.displayName) || ''))}</span><span>${(t2.events || []).slice(0, 5).map(formChip).join('')}</span></div>`).join('')
       }</section>` : '';
 
@@ -1382,7 +1382,7 @@ ${fixtures.length ? matchesByLeague(lang, fixtures) : `<p class="muted">${esc(t(
         return gf > ga ? 'W' : gf < ga ? 'L' : 'D';
       }).filter(Boolean);
       const formColor = { W: '#1a7f37', D: '#8a6d1a', L: '#a12626' };
-      const formHtml = form.length ? `<p class="muted small">${esc(lang === 'ar' ? 'آخر خمس نتائج' : 'Last five')}: ${form.map((f) => `<span style="display:inline-block;min-width:18px;text-align:center;padding:1px 5px;margin-inline-start:4px;border-radius:4px;background:${formColor[f]};color:#fff;font-size:11px;font-weight:700">${f}</span>`).join('')}</p>` : '';
+      const formHtml = form.length ? `<p class="muted small">${esc(t(lang, 'lastFive'))}: ${form.map((f) => `<span style="display:inline-block;min-width:18px;text-align:center;padding:1px 5px;margin-inline-start:4px;border-radius:4px;background:${formColor[f]};color:#fff;font-size:11px;font-weight:700">${f}</span>`).join('')}</p>` : '';
       const posHtml = T.table ? `<p><b>${esc(lang === 'ar' ? 'المركز' : 'Position')} ${esc(T.table.rank)}</b> · ${esc(T.table.played)} ${esc(t(lang, 'played'))} · ${esc(T.table.pts)} ${esc(t(lang, 'pts'))}${T.table.slug ? ` · <a href="${u.league(lang, T.table.slug)}">${esc(leagueName(lang, T.table.slug))}</a>` : ''}</p>` : '';
       const line = (r, withScore) => {
         const gf = Number(r.gf), ga = Number(r.ga);
