@@ -1106,12 +1106,24 @@ ${hasNews(lang) ? `<section class="block two">
       const label = DAY_KEYS[key] === 'today' ? `${t(lang, 'today')} · ${fmtDate(d.toISOString(), lang)}` : fmtDate(d.toISOString(), lang);
       const prev = isoDay(new Date(d.getTime() - 864e5));
       const next = isoDay(new Date(d.getTime() + 864e5));
+      // The day's stories belong on the day page: a visitor who lands on a date wants
+      // what happened that day, and until now an article that fell off the front page
+      // was reachable from no page at all - 259 of them had zero inbound links when I
+      // measured the built site. This is the honest internal link, not a link farm: the
+      // day's own articles, newest first, capped so the page stays a page.
+      const dayNews = newsFor(lang, news)
+        .filter((n) => n && n.id && isoDay(new Date(n.date)) === key)
+        .slice(0, 300);
+      const dayNewsBlock = dayNews.length ? `
+<section class="block"><div class="blockhead"><h2>${esc(t(lang, 'news'))}</h2><a class="more" href="${u.home(lang)}">${esc(t(lang, 'home'))} →</a></div>
+<ul class="leagues">${dayNews.map((n) => `<li><a href="${u.article(lang, n.id)}">${esc(n.titleTr || n.title)}</a></li>`).join('')}</ul></section>` : '';
       const body = `
 <section class="hero"><h1>${esc(label)}</h1>
 <p class="muted">${list.length} ${esc(t(lang, 'matches'))} · ${esc(t(lang, 'allTimesNote'))}</p></section>
 <nav class="days"><a href="${u.date(lang, prev)}">← ${esc(t(lang, 'yesterday'))}</a><a href="${u.home(lang)}">${esc(t(lang, 'home'))}</a><a href="${u.date(lang, next)}">${esc(t(lang, 'tomorrow'))} →</a></nav>
 ${adSlot(lang, 'top')}
 <section class="block">${list.length ? matchesByLeague(lang, list) : `<p class="muted">${esc(t(lang, 'noMatches'))}</p>`}</section>
+${dayNewsBlock}
 ${adSlot(lang, 'mid')}`;
       write(`${lang}/date/${key}/index.html`, layout({
         lang, title: `${label} · ${fmtDate(d.toISOString(), lang)} — ${BRAND}`,
@@ -1955,7 +1967,13 @@ ${adSlot(lang, 'top')}
       }));
     }
 
+    // A story in a sport this edition has no section for gets an article page that
+    // nothing on the site can link to: golf was the case, 189 such pages sat with zero
+    // inbound links. No section, no page.
+    const SECTION_SPORTS = new Set(SPORTS_WITH_DATA.map((s2) => s2.id));
     for (const n of feed) {
+      const sp0 = n.sport || 'football';
+      if (sp0 !== 'football' && sp0 !== 'general' && !SECTION_SPORTS.has(sp0)) continue;
       const title = n.local ? n.title : (n.tr?.[lang] || n.title);
       const artDesc = n.local ? (n.desc || '')
         : (n.trDesc?.[lang] || (lang === 'en' ? (n.desc || '') : `${title} · ${n.source}`));
