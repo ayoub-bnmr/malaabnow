@@ -1,0 +1,35 @@
+{"at":"2026-12-18T13:25:00+00:00","action":"ads_on_requested","reason":"owner instruction relayed by main: ads back on, halal rule enforced by monitoring instead of category blocking"}
+{"at": "2026-12-18T13:27:08+00:00", "action": "policy_change", "reason": "owner instruction: never remove ads myself; daily check reports only, changes wait for his decision"}
+{"at": "2026-12-18T13:28:13+00:00", "page": "/ar/", "slot": "top", "brand": "Free Wi-Fi offer ('You always use public Wi-Fi? Check this out!')", "verdict": "clean"}
+{"at": "2026-12-18T13:28:13+00:00", "page": "/en/match/401884700/", "slot": "top", "brand": "MELBET — 'Exclusive bonus 100 EUR on first deposit, crypto friendly'", "verdict": "FLAG: betting"}
+{"at": "2026-12-18T13:28:13+00:00", "page": "/en/match/401884700/", "slot": "mid", "brand": "MELBET — 'Exclusive bonus 100 EUR on first deposit, crypto friendly'", "verdict": "FLAG: betting"}
+{"at": "2026-12-18T13:28:13+00:00", "page": "/ar/league/ksa.1/", "slot": "top", "brand": "MELBET — 'Exclusive bonus 100 EUR on first deposit, crypto friendly'", "verdict": "FLAG: betting"}
+{"at": "2026-12-18T13:28:13+00:00", "page": "/ar/league/ksa.1/", "slot": "side", "brand": "not filled at capture", "verdict": "clean"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/", "slot": "bottom", "brand": "native widget: 'She's online right now… tap to reply 💕' with a woman's photo, beside 'Scary Movie 6: Full Movie Online' and '100% Free football straming'", "verdict": "FLAG: dating creative plus piracy-flavoured offers"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/en/", "slot": "bottom", "brand": "native widget: 'Spin it for FREE. Win REAL $$$', 'Casino With 300% Deposit Bonus', 'Scream VI: Watch now'", "verdict": "FLAG: betting/casino (owner-accepted category)"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/match/401879203/", "slot": "top", "brand": "Wi-Fi app — 'You always use public Wi-Fi? Check this out! LEARN MORE'", "verdict": "clean"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/match/401879203/", "slot": "mid", "brand": "MELBET — 'GET BONUS'", "verdict": "FLAG: betting"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/league/esp.1/", "slot": "top", "brand": "'This is the FUTURE of gaming? CLICK HERE'", "verdict": "clean"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/date/2026-12-19/", "slot": "top", "brand": "MELBET — 'EXCLUSIVE BONUS 100 EUR on first deposit, crypto friendly'", "verdict": "FLAG: betting"}
+{"at": "2026-12-19T10:05:29+00:00", "page": "/ar/news/", "slot": "top", "brand": "MELBET — 'EXCLUSIVE BONUS on first deposit $100' with a woman in a bikini top", "verdict": "FLAG: betting with sexualised imagery"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/", "slot": "top", "brand": "'This is the FUTURE of gaming? CLICK HERE' (gaming, cartoon art)", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/en/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi \u2014 SEE MORE'", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/match/401878739/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi \u2014 SEE MORE'", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/match/401878739/", "slot": "mid", "brand": "'The Dangers of Using Public Wi-Fi (and How To Stay Safe) \u2014 LEARN MORE'", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/league/eng.1/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! \u2014 LEARN MORE'", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/date/2026-12-20/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi \u2014 SEE MORE'", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/news/bbc-0BIqrYujepQB3nzl/", "slot": "top", "brand": "'This is the FUTURE of gaming? CLICK HERE' (gaming, cartoon art)", "verdict": "clean"}
+{"at": "2026-12-20T10:28:00+00:00", "page": "/ar/news/bbc-0BIqrYujepQB3nzl/", "slot": "mid", "brand": "'The Dangers of Using Public Wi-Fi (and How To Stay Safe) \u2014 LEARN MORE'", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi — SEE MORE' (FREE WIFI ZONE)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/en/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/match/401879202/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi — SEE MORE' (FREE WIFI ZONE)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/match/401879202/", "slot": "mid", "brand": "'NO MORE ANNOYING CHROME NOTIFICATIONS! — CLICK TO LEARN MORE' (browser-notification scare ad)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/league/eng.1/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/date/2026-12-21/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-21T10:34:16+00:00", "page": "/ar/news/ed-bayern-werder-2026-12-18/", "slot": "mid", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/ar/", "slot": "top", "brand": "'This is the FUTURE of gaming? — CLICK HERE' (gaming)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/en/", "slot": "top", "brand": "'This is the FUTURE of gaming? — CLICK HERE' (gaming)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/ar/match/401885363/", "slot": "top", "brand": "'This is why you NEVER need to use public wi-fi — SEE MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/ar/league/eng.1/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/ar/date/2026-12-22/", "slot": "top", "brand": "'You always use public Wi-Fi? Check this out! — LEARN MORE' (FREE WI-FI)", "verdict": "clean"}
+{"at": "2026-12-22T09:17:14+00:00", "page": "/ar/news/ed-bayern-werder-2026-12-18/", "slot": "mid", "brand": "'This is the FUTURE of gaming? — CLICK HERE' (gaming)", "verdict": "clean"}

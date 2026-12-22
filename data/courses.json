@@ -1,0 +1,17 @@
+{
+  "checkout": {
+    "enabled": true,
+    "paypalMe": "aybben07",
+    "url": "https://paypal.me/aybben07",
+    "mode": "paypalme",
+    "note": "paypal.me link confirmed by the user via main 18 Dec 17:03 UTC. Amount and currency come from the price the visitor was shown."
+  },
+  "marketplaces": [
+    {
+      "name": "Payhip",
+      "url": "https://payhip.com/AyoubBnmr"
+    }
+  ],
+  "pricesChecked": "2026-12-18",
+  "payhip": {}
+}

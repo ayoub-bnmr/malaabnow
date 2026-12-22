@@ -1,0 +1,68 @@
+name: publish
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: src
+          path: src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+      - name: build site
+        working-directory: src
+        env:
+          BASE_PATH: /malaabnow
+          SITE_ORIGIN: https://ayoub-bnmr.github.io
+          BRAND: MalaabNow
+        run: |
+          set -e
+          node tools/team-schedules.mjs --spread || echo "team schedules: skipped"
+          node tools/season-archive.mjs || echo "season archive: skipped"
+          node tools/standings-snapshot.mjs || echo "standings snapshot: skipped"
+          node tools/report-cache.mjs || echo "report cache: skipped"
+          node build.mjs
+          COUNT=$(find dist -name '*.html' | wc -l)
+          echo "pages built: $COUNT"
+          if [ "$COUNT" -lt 500 ]; then echo "ABORT: only $COUNT pages"; exit 1; fi
+          node tools/news-cards.mjs || echo "news images: skipped"
+          node tools/pwa/pwa-build.mjs dist /malaabnow
+          python3 tools/og.py --manifest dist/og-manifest.json --out dist/assets/og || echo "og cards skipped"
+          node tools/pwa-check.mjs local
+      - name: publish to main
+        working-directory: src
+        run: |
+          set -e
+          mkdir -p dist/.github/workflows
+          cp .github/workflows/publish.yml dist/.github/workflows/publish.yml
+          cd dist
+          git init -q
+          git config user.email "ayoubbnmrtech@gmail.com"
+          git config user.name "Ayoub Bnmr"
+          git add -A
+          git commit -qm "MalaabNow build $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main
+          echo "pushed $(find . -name '*.html' | wc -l) pages"
+      - name: keep the news store on the source branch
+        working-directory: src
+        run: |
+          git add -A data
+          if git diff --cached --quiet; then echo "no data change"; else
+            git commit -qm "data $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:src
+          fi

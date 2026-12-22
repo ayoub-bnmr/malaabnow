@@ -1,0 +1,494 @@
+{
+ "at": "2026-12-22T14:38:56.703Z",
+ "ok": 90,
+ "bad": 11,
+ "matches": {
+  "401874777": {
+   "ok": true,
+   "problems": []
+  },
+  "401874785": {
+   "ok": true,
+   "problems": []
+  },
+  "401874813": {
+   "ok": true,
+   "problems": []
+  },
+  "401874836": {
+   "ok": true,
+   "problems": []
+  },
+  "401874973": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Emanuele Valeri appears for Parma and Sassuolo"
+    },
+    {
+     "rule": 2,
+     "detail": "Adrián Bernabé yellow at 72' after going off at 59'"
+    },
+    {
+     "rule": 5,
+     "detail": "Emanuele Valeri not in the Sassuolo squad"
+    }
+   ]
+  },
+  "401874996": {
+   "ok": true,
+   "problems": []
+  },
+  "401875016": {
+   "ok": true,
+   "problems": []
+  },
+  "401875044": {
+   "ok": true,
+   "problems": []
+  },
+  "401875045": {
+   "ok": true,
+   "problems": []
+  },
+  "401875118": {
+   "ok": true,
+   "problems": []
+  },
+  "401875503": {
+   "ok": true,
+   "problems": []
+  },
+  "401875504": {
+   "ok": true,
+   "problems": []
+  },
+  "401875505": {
+   "ok": true,
+   "problems": []
+  },
+  "401875506": {
+   "ok": true,
+   "problems": []
+  },
+  "401875507": {
+   "ok": true,
+   "problems": []
+  },
+  "401875508": {
+   "ok": true,
+   "problems": []
+  },
+  "401875509": {
+   "ok": true,
+   "problems": []
+  },
+  "401875510": {
+   "ok": true,
+   "problems": []
+  },
+  "401875511": {
+   "ok": true,
+   "problems": []
+  },
+  "401878303": {
+   "ok": true,
+   "problems": []
+  },
+  "401878304": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Malachi Walcott appears for Rangers and Heart of Midlothian"
+    },
+    {
+     "rule": 5,
+     "detail": "Malachi Walcott not in the Rangers squad"
+    }
+   ]
+  },
+  "401878305": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Owen Goodman not in the Motherwell squad"
+    }
+   ]
+  },
+  "401878306": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Grant Hanley appears for St Johnstone and Hibernian"
+    },
+    {
+     "rule": 5,
+     "detail": "Grant Hanley not in the St Johnstone squad"
+    }
+   ]
+  },
+  "401878307": {
+   "ok": true,
+   "problems": []
+  },
+  "401878308": {
+   "ok": true,
+   "problems": []
+  },
+  "401878738": {
+   "ok": true,
+   "problems": []
+  },
+  "401878739": {
+   "ok": true,
+   "problems": []
+  },
+  "401878740": {
+   "ok": true,
+   "problems": []
+  },
+  "401878907": {
+   "ok": true,
+   "problems": []
+  },
+  "401878908": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Massiré Sylla not in the Club Brugge squad"
+    }
+   ]
+  },
+  "401878909": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Axel Drouhin not in the Sint-Truidense squad"
+    }
+   ]
+  },
+  "401878910": {
+   "ok": true,
+   "problems": []
+  },
+  "401878911": {
+   "ok": true,
+   "problems": []
+  },
+  "401878912": {
+   "ok": true,
+   "problems": []
+  },
+  "401878913": {
+   "ok": true,
+   "problems": []
+  },
+  "401878914": {
+   "ok": true,
+   "problems": []
+  },
+  "401878915": {
+   "ok": true,
+   "problems": []
+  },
+  "401879198": {
+   "ok": true,
+   "problems": []
+  },
+  "401879199": {
+   "ok": true,
+   "problems": []
+  },
+  "401879200": {
+   "ok": true,
+   "problems": []
+  },
+  "401879201": {
+   "ok": true,
+   "problems": []
+  },
+  "401879202": {
+   "ok": true,
+   "problems": []
+  },
+  "401879203": {
+   "ok": true,
+   "problems": []
+  },
+  "401879204": {
+   "ok": true,
+   "problems": []
+  },
+  "401882757": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Copete appears for Espanyol and Valencia"
+    },
+    {
+     "rule": 5,
+     "detail": "Copete not in the Espanyol squad"
+    }
+   ]
+  },
+  "401882758": {
+   "ok": true,
+   "problems": []
+  },
+  "401882759": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Alfonso Herrero not in the Rayo Vallecano squad"
+    }
+   ]
+  },
+  "401882760": {
+   "ok": true,
+   "problems": []
+  },
+  "401882761": {
+   "ok": true,
+   "problems": []
+  },
+  "401882762": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 6,
+     "detail": "Barcelona made 6 substitutions, limit is 5"
+    },
+    {
+     "rule": 6,
+     "detail": "Real Sociedad made 6 substitutions, limit is 5"
+    }
+   ]
+  },
+  "401882763": {
+   "ok": true,
+   "problems": []
+  },
+  "401882764": {
+   "ok": true,
+   "problems": []
+  },
+  "401882765": {
+   "ok": true,
+   "problems": []
+  },
+  "401882766": {
+   "ok": true,
+   "problems": []
+  },
+  "401884692": {
+   "ok": true,
+   "problems": []
+  },
+  "401884693": {
+   "ok": true,
+   "problems": []
+  },
+  "401884694": {
+   "ok": true,
+   "problems": []
+  },
+  "401884695": {
+   "ok": true,
+   "problems": []
+  },
+  "401884696": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 2,
+     "detail": "Stefano Marino red at 85' after going off at 62'"
+    },
+    {
+     "rule": 5,
+     "detail": "Jano Ter Horst not in the FC Augsburg squad"
+    }
+   ]
+  },
+  "401884697": {
+   "ok": true,
+   "problems": []
+  },
+  "401884698": {
+   "ok": true,
+   "problems": []
+  },
+  "401884699": {
+   "ok": true,
+   "problems": []
+  },
+  "401884700": {
+   "ok": true,
+   "problems": []
+  },
+  "401885359": {
+   "ok": true,
+   "problems": []
+  },
+  "401885360": {
+   "ok": true,
+   "problems": []
+  },
+  "401885361": {
+   "ok": true,
+   "problems": []
+  },
+  "401885362": {
+   "ok": true,
+   "problems": []
+  },
+  "401885364": {
+   "ok": true,
+   "problems": []
+  },
+  "401885365": {
+   "ok": true,
+   "problems": []
+  },
+  "401885366": {
+   "ok": true,
+   "problems": []
+  },
+  "401888214": {
+   "ok": true,
+   "problems": []
+  },
+  "401888215": {
+   "ok": true,
+   "problems": []
+  },
+  "401888216": {
+   "ok": true,
+   "problems": []
+  },
+  "401888217": {
+   "ok": true,
+   "problems": []
+  },
+  "401888218": {
+   "ok": true,
+   "problems": []
+  },
+  "401888219": {
+   "ok": true,
+   "problems": []
+  },
+  "401888220": {
+   "ok": true,
+   "problems": []
+  },
+  "401888362": {
+   "ok": true,
+   "problems": []
+  },
+  "401888363": {
+   "ok": true,
+   "problems": []
+  },
+  "401896704": {
+   "ok": true,
+   "problems": []
+  },
+  "401896705": {
+   "ok": true,
+   "problems": []
+  },
+  "401896706": {
+   "ok": true,
+   "problems": []
+  },
+  "401896707": {
+   "ok": true,
+   "problems": []
+  },
+  "401896708": {
+   "ok": true,
+   "problems": []
+  },
+  "401896801": {
+   "ok": true,
+   "problems": []
+  },
+  "401896802": {
+   "ok": true,
+   "problems": []
+  },
+  "401900846": {
+   "ok": true,
+   "problems": []
+  },
+  "401900848": {
+   "ok": true,
+   "problems": []
+  },
+  "401900849": {
+   "ok": true,
+   "problems": []
+  },
+  "401900850": {
+   "ok": true,
+   "problems": []
+  },
+  "401900900": {
+   "ok": true,
+   "problems": []
+  },
+  "401900903": {
+   "ok": true,
+   "problems": []
+  },
+  "401932134": {
+   "ok": true,
+   "problems": []
+  },
+  "401932149": {
+   "ok": true,
+   "problems": []
+  },
+  "401932150": {
+   "ok": true,
+   "problems": []
+  },
+  "401932151": {
+   "ok": true,
+   "problems": []
+  },
+  "401932152": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 2,
+     "detail": "Mohamed Shehata yellow at 68' after going off at 65'"
+    }
+   ]
+  },
+  "401932153": {
+   "ok": true,
+   "problems": []
+  },
+  "401932154": {
+   "ok": true,
+   "problems": []
+  },
+  "401932155": {
+   "ok": true,
+   "problems": []
+  },
+  "401938809": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}
