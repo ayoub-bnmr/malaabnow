@@ -50,6 +50,17 @@ jobs:
           COUNT=$(find dist -name '*.html' | wc -l)
           echo "pages built: $COUNT"
           if [ "$COUNT" -lt 500 ]; then echo "ABORT: only $COUNT pages"; exit 1; fi
+          # The ad slots come from ads.json at the project root. A build that loses that
+          # file still succeeds and publishes a site with no revenue on it, which is how
+          # the slots went missing once. If ads are switched on, the build must prove it
+          # wrote them before anything is published.
+          if grep -q '"enabled": *true' ads.json 2>/dev/null; then
+            ADS=$(grep -rl 'class="ad"' dist --include='*.html' | wc -l)
+            echo "pages carrying an ad slot: $ADS"
+            if [ "$ADS" -lt 100 ]; then echo "ABORT: ads.json is enabled but the build wrote $ADS ad slots"; exit 1; fi
+          else
+            echo "ads.json missing or disabled in this build"
+          fi
           node tools/news-cards.mjs || echo "news images: skipped"
           node tools/pwa/pwa-build.mjs dist /malaabnow
           python3 tools/og.py --manifest dist/og-manifest.json --out dist/assets/og || echo "og cards skipped"

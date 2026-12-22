@@ -1,0 +1,18 @@
+{
+ "enabled": true,
+ "network": "Adsterra (publisher ayoubbnmr, site kooranow.surge.sh). In-page banner and native only; popunder, social bar, smartlink and adult off at unit level.",
+ "policy": "No category blocking exists on this network. The owner's rule is enforced by monitoring: a daily creative review loads the pages, records what served, and pulls any placement that shows betting, gambling, alcohol, dating or adult creative.",
+ "review_log": "data/ad-review.jsonl",
+ "slots": {
+  "top": [
+   "<div class=\"adw ad-728\"><script>atOptions={'key':'e25493321866f3f0c086620e9fa2ad7f','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/e25493321866f3f0c086620e9fa2ad7f\"></script></div>",
+   "<div class=\"adw ad-320\"><script>atOptions={'key':'8ba9616b44d00f80026ad479157ffbb0','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/8ba9616b44d00f80026ad479157ffbb0\"></script></div>"
+  ],
+  "mid": [
+   "<script>atOptions={'key':'061b74af15270c59687527583be12292','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/061b74af15270c59687527583be12292\"></script>"
+  ],
+  "side": [
+   "<script async fetchpriority='high' data-cfasync='false' src='https://bauval.org/21/e30ed9065fbb63caf538231759857cad'></script><div id='container-e30ed9065fbb63caf538231759857cad'></div>"
+  ]
+ }
+}
