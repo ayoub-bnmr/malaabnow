@@ -322,7 +322,7 @@ function reelsPage(lang, reels, videos = [], credits = []) {
 <p class="muted">${esc(t(lang, 'reelsIntro'))}</p></section>
 ${adSlot(lang, 'top')}
 ${videos.length ? `<section class="block"><div class="longvids">${videos.map((v) => longVideoCard(lang, v)).join('')}</div></section>
-${credits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'مصادر الصور ورخصها' : 'Photo credits and licences')}</h2><ul class="credits">${credits.map((c) => `<li class="small">${esc(c.title)} — ${esc(c.artist || (lang === 'ar' ? 'مجهول' : 'unknown'))} — ${esc(c.license)} — Wikimedia Commons</li>`).join('')}</ul></section>` : ''}` : ''}
+${credits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'مصادر الصور والموسيقى ورخصها' : 'Photo and music credits')}</h2><ul class="credits">${credits.map((c) => `<li class="small">${esc(c.title)} — ${esc(c.artist || (lang === 'ar' ? 'مجهول' : 'unknown'))} — ${esc(c.license)} — Wikimedia Commons</li>`).join('')}</ul></section>` : ''}` : ''}
 ${reels.length ? `<section class="block"><div class="reels">${cards}</div></section>` : ''}
 ${adSlot(lang, 'mid')}
 <p class="muted small">${esc(t(lang, 'legalNote'))}</p>`;

@@ -38,3 +38,20 @@ A different piece of content gets a different palette; nothing else about the bu
   credits block on `/reels/`).
 - Nothing published on a claim we cannot source: unconfirmed facts are written as
   unconfirmed.
+
+## 4. Music (rule change, 22 Dec, from the owner)
+Football content carries music: epic, motivational, fitting the moment of the story. It
+sits **under** the narrator's voice - never over it, never fighting it. The voice is the
+story; the music is the floor it stands on.
+
+- Applies to MalaabNow's own page content (the long video and any reel built here), not
+  only to the films on the other line.
+- Choose the track for the beat of the story, not for its genre label. A quiet piece gets
+  a quiet bed; a last-minute winner gets something that lifts.
+- Mix: music ducked under the voice. The voice must stay intelligible on a phone speaker
+  at half volume; if a word is lost, the music is too loud.
+- Every track is licensed and logged the same way as the photos: title, artist, source
+  URL, licence name and licence URL, in the credits file for that piece, and credited on
+  the page the piece appears on. A track with no recorded licence does not go in.
+- No music we cannot licence for commercial use. No "free download" from a random host,
+  no YouTube rip, no track whose licence is only "for personal use".
