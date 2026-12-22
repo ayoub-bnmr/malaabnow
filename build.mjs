@@ -447,8 +447,14 @@ function newsFor(lang, all) {
   // Arabic-desk items are written in Arabic: they belong to the Arabic edition and
   // never to another edition, where their headline would be unreadable.
   if (lang === 'en') return all.filter((n) => !n.arNative && !n.nativeLang).map((n) => ({ ...n, titleTr: n.title }));
-  if (lang === 'ar') return all.filter((n) => (n.arNative ? true : trOk(lang, n.title, n.tr?.ar)))
-    .map((n) => ({ ...n, titleTr: n.arNative ? n.title : n.tr.ar }));
+  if (lang === 'ar') {
+    // The owner's decision, 22 Dec: a reader on /ar/ sees Arabic headlines first and
+    // translated English and Spanish copy after it. Two groups, each newest first.
+    const keep = all.filter((n) => (n.arNative ? true : trOk(lang, n.title, n.tr?.ar)))
+      .map((n) => ({ ...n, titleTr: n.arNative ? n.title : n.tr.ar }));
+    return keep.sort((a, b) => (b.arNative ? 1 : 0) - (a.arNative ? 1 : 0)
+      || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+  }
   if (!NATIVE_NEWS_LANGS.has(lang)) {
     // the edition's own desks wrote these; they are never translated
     return all.filter((n) => n.nativeLang === lang).map((n) => ({ ...n, titleTr: n.title }));
@@ -1026,9 +1032,17 @@ async function main() {
     // Newest first, always. Editorial previews used to be concatenated ahead of the
     // feed, so the home page listed week-old previews above stories from this hour and
     // a visitor saw Friday's headline as the latest news. Merge, then sort by time.
+    // The Arabic edition leads with Arabic written by Arabic desks: his own editorial
+    // previews keep their place at the top, then the native Arabic items, then the
+    // translated copy, each group newest first. Every other edition is by time alone.
+    const edIds = new Set(edList.map((n) => n && n.id).filter(Boolean));
+    const arabicFirst = lang === 'ar'
+      ? (n) => ((n.arNative || edIds.has(n.id)) ? 1 : 0)
+      : () => 0;
     const feed = [...edList, ...newsFor(lang, news)]
       .filter((n) => n && n.id)
-      .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+      .sort((a, b) => (arabicFirst(b) - arabicFirst(a))
+        || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
     const liveList = todayList.filter((m) => m.state === 'in');
 
     // HOME
