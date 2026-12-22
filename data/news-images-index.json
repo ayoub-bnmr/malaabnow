@@ -105,7 +105,23 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-22T22:17:56.950Z",
+  "date": "2026-12-22T22:26:24.836Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-MoknkN9-YUeNBhNL",
+  "title": "Supercoppa: Isaksen, 'sono emozionato, alla Lazio giochiamo con gioia'",
+  "source": "ANSA",
+  "date": "2026-12-22T22:20:48.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-U8WQs8ALds081652",
+  "title": "Supercoppa: Gattuso, 'immensa gioia, ora ce la godiamo ma ancora strada da fare'",
+  "source": "ANSA",
+  "date": "2026-12-22T22:18:42.000Z",
   "images": {},
   "pin": false
  },
@@ -114,6 +130,14 @@
   "title": "Man Utd handed golden opportunity to sign prolific striker ‘open’ to January switch",
   "source": "Football365",
   "date": "2026-12-22T22:11:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-343Voq6vimbWQuA3",
+  "title": "تطورات مثيرة تحيط بمستقبل غويري في مارسيليا",
+  "source": "النهار",
+  "date": "2026-12-22T22:06:00.000Z",
   "images": {},
   "pin": false
  },
@@ -967,7 +991,7 @@
  },
  {
   "id": "corrieresport-it-EdWD8yPJ4qucamsD",
-  "title": "Inter-Lazio diretta Supercoppa Italiana: segui il big match a San Siro tra Chivu e Gattuso LIVE",
+  "title": "Lazio, sei una meraviglia: la Supercoppa italiana è tua!",
   "source": "Corriere dello Sport",
   "date": "2026-12-22T18:01:08.000Z",
   "images": {},
@@ -7278,30 +7302,6 @@
   "pin": false
  },
  {
-  "id": "corrieresport-it-mraDFmQwYBniTax3",
-  "title": "Juve, il bene nato dalla vergogna",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-21T08:42:27.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "f365-CHqE3-HEH3Y-DOk9",
-  "title": "Revelling in Man Utd’s relegation fight as Arteta is told to drop Arsenal duo",
-  "source": "Football365",
-  "date": "2026-12-21T08:31:48.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ansa-it-EOeoYLtOCxD44G_v",
-  "title": "Bergomi: \"Ruolo in Figc? Nessun contatto con Galliani\"",
-  "source": "ANSA",
-  "date": "2026-12-21T08:20:46.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-IfD_ZftHbUPT9byQ",
   "title": "Jake Fraser-McGurk smashes BBL record with 32-ball century as Renegades beat Sixers",
   "source": "The Guardian",
@@ -9799,7 +9799,7 @@
  },
  {
   "id": "almountakhab-_4AAXfMDoBdda5uH",
-  "title": "إلياس بلمختار يرفع قيمته التسويقية إلى 3 ملايين يورو بعد انطلاقته الواعدة",
+  "title": "إلياس بلمختار يرفع قيمته التسويقية إلى 3 ملايين أورو بعد انطلاقته الواعدة",
   "source": "المنتخب",
   "date": "2026-12-22T19:05:09.000Z",
   "images": {},
@@ -9810,14 +9810,6 @@
   "title": "صفقة حمزة الدرعي تثير نقاشاً داخل المغرب التطواني.. 300 مليون سنتيم في صلب تساؤلات إدارية ومالية",
   "source": "المنتخب",
   "date": "2026-12-22T18:59:46.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-sWFBdsQwZeViTBTT",
-  "title": "عبد الله وزان يتوج بجائزة أفضل موهبة في البطولة الهولندية",
-  "source": "المنتخب",
-  "date": "2026-12-22T18:16:55.000Z",
   "images": {},
   "pin": false
  },
@@ -10038,10 +10030,18 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-BzTekCjuQmo-W1Ys",
-  "title": "محرز يقود تشكيلة الشهر في قطر",
-  "source": "النهار",
-  "date": "2026-12-22T11:33:06.000Z",
+  "id": "hespress-sport-IMBrr1gnFS6YVG3f",
+  "title": "مدرب مارسيليا يرغب في بقاء نايف أكرد",
+  "source": "هسبريس",
+  "date": "2026-12-22T11:22:26.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-vAFSnydErN5vLxhR",
+  "title": "بوتشيتينو يحول مزراوي مرة أخرى إلى قلب دفاع ثالث",
+  "source": "المنتخب",
+  "date": "2026-12-22T11:11:20.000Z",
   "images": {},
   "pin": false
  },

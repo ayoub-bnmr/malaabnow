@@ -8,8 +8,9 @@
   "state": "off"
  },
  "UCTl3QQTvqHFjurroKxexy2Q": {
-  "at": 1797976812694,
-  "state": "off"
+  "at": 1797978416491,
+  "state": "error",
+  "code": 429
  },
  "UCtInrnU3QbWqFGsdKT1GZtg": {
   "at": 1797977908269,
@@ -22,6 +23,6 @@
  },
  "__quota": {
   "day": "2026-12-22",
-  "units": 2500
+  "units": 2600
  }
 }
