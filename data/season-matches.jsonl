@@ -1745,3 +1745,4 @@
 {"key":"2026-12-22|Sporting CP|Estoril","date":"2026-12-22T20:45Z","home":"Sporting CP","away":"Estoril","hs":"3","as":"1","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-22T23:00:07.384Z","id":"401885358"}
 {"key":"2026-12-23|América|Monterrey","date":"2026-12-23T02:00Z","home":"América","away":"Monterrey","hs":"3","as":"3","competition":"","source":"match-archive","fetchedAt":"2026-12-23T04:14:35.283Z","id":"401944636"}
 {"key":"2026-12-23|Uberlândia|URT","date":"2026-12-23T05:00Z","home":"Uberlândia","away":"URT","hs":"1","as":"1","competition":"","source":"match-archive","fetchedAt":"2026-12-23T02:02:49.745Z","id":"401939382"}
+{"key":"2026-12-23|Maringá|Gremio Prudente","date":"2026-12-23T13:00Z","home":"Maringá","away":"Gremio Prudente","hs":"2","as":"0","competition":"","source":"match-archive","fetchedAt":"2026-12-23T17:27:53.593Z","id":"401945375"}
