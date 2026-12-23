@@ -1,5 +1,20 @@
 {
- "reels": [],
+ "reels": [
+  {
+   "id": "oneil-ipswich",
+   "video": "media/reel-oneil-ipswich.mp4",
+   "poster": "media/reel-oneil-ipswich.jpg",
+   "seconds": 57,
+   "date": "2026-12-20",
+   "vertical": true,
+   "title": {
+    "en": "Ipswich Sack Gary O'Neil After Six Months and No Win in Ten"
+   },
+   "summary": {
+    "en": "Ipswich Town sacked Gary O'Neil after six months: the 4-0 defeat at Brighton, a fourth consecutive league defeat, no win in ten Premier League matches, and 19th place. Stills only, no match footage. Photos: Gary O'Neil by COYB123 (CC BY 4.0); Portman Road aerial by John Fielding (CC BY 2.0), via Wikimedia Commons."
+   }
+  }
+ ],
  "videos": [
   {
    "id": "afcon-2027-english",
