@@ -124,6 +124,16 @@ const STANDINGS_HISTORY = loadSnapshots(path.join(ROOT, 'data/standings-history.
 let TEAM_SCHEDULES = { clubs: {} };
 try { TEAM_SCHEDULES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/team-schedules.json'), 'utf8')); } catch {}
 
+// Botola Pro: ESPN does not carry mar.1 and the federation site blocks servers, so
+// tools/botola.mjs takes the league table from the season article on Wikipedia
+// (CC BY-SA) and writes it here. If the file is missing or old the page falls back
+// to the honest "no live data yet" text rather than inventing a table.
+let BOTOLA = null;
+try {
+  const b = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/botola.json'), 'utf8'));
+  if (Array.isArray(b.entries) && b.entries.length >= 16) BOTOLA = b;
+} catch {}
+
 let ADS = { enabled: false, slots: {} };
 try { ADS = JSON.parse(fs.readFileSync(path.join(ROOT, 'ads.json'), 'utf8')); } catch {}
 // One switch that turns every ad slot off in code, so the hourly deploy cannot
@@ -1424,6 +1434,43 @@ ${related.length ? `<section class="block"><h2>${esc(t(lang, 'relatedNews'))}</h
     for (const NS of NO_SOURCE_LEAGUES) {
       const name = lang === 'ar' ? NS.ar : NS.en;
       const country = lang === 'ar' ? NS.countryAr : NS.country;
+      // The Moroccan league has a table, from the one source that publishes it.
+      if (NS.slug === 'mar.1' && BOTOLA) {
+        const rowsHtml = BOTOLA.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${esc(e.team)}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td>${esc(e.gf ?? '')}</td><td>${esc(e.ga ?? '')}</td><td dir="ltr">${esc(e.gd > 0 ? '+' + e.gd : e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('');
+        const tableBody = `<section class="hero"><h1>${esc(name)}</h1>
+<p class="muted">${esc(country)} · ${esc(lang === 'ar' ? 'الموسم 2026-27' : '2026-27 season')} · ${esc(t(lang, 'table'))}</p></section>
+${adSlot(lang, 'top')}
+<section class="block"><table class="stand"><thead><tr><th>${esc(t(lang, 'pos'))}</th><th>${esc(t(lang, 'team'))}</th><th>${esc(t(lang, 'played'))}</th><th>${esc(t(lang, 'won'))}</th><th>${esc(t(lang, 'drawn'))}</th><th>${esc(t(lang, 'lost'))}</th><th>GF</th><th>GA</th><th>${esc(t(lang, 'gd'))}</th><th>${esc(t(lang, 'pts'))}</th></tr></thead><tbody>${rowsHtml}</tbody></table>
+<p class="muted small">${esc(lang === 'ar' ? 'الترتيب حسب آخر تحديث للمصدر' : 'Table as of the source\'s last update')}: ${esc(BOTOLA.pageUpdated || BOTOLA.fetchedAt.slice(0, 10))} · ${esc(lang === 'ar' ? 'المصدر' : 'Source')}: <a href="${esc(BOTOLA.sourceUrl)}" rel="nofollow noopener">${esc(BOTOLA.source)}</a> · ${esc(lang === 'ar' ? 'سحب' : 'Fetched')}: ${esc(BOTOLA.fetchedAt.slice(0, 10))}</p>
+<p class="muted small">${esc(lang === 'ar'
+  ? 'لا نوفر بعد مواعيد هذه البطولة ولا نتائجها: لا مصدر حر يعطيها بالتواريخ، وما نعرضش أرقام غير مؤكدة.'
+  : 'Fixtures and results for this league are not carried yet: no free source gives them with dates, and we will not show unconfirmed numbers.')}</p>
+</section>
+${adSlot(lang, 'mid')}
+<section class="block"><h2>${esc(lang === 'ar' ? 'ما نغطيه الآن' : 'What we do cover')}</h2><ul class="leagues">
+<li><a href="${u.league(lang, 'caf.nations')}">${esc(leagueName(lang, 'caf.nations'))}</a></li>
+<li><a href="${u.league(lang, 'caf.champions')}">${esc(leagueName(lang, 'caf.champions'))}</a></li>
+<li><a href="${u.league(lang, 'fifa.world')}">${esc(leagueName(lang, 'fifa.world'))}</a></li>
+<li><a href="${u.league(lang, 'ksa.1')}">${esc(leagueName(lang, 'ksa.1'))}</a></li>
+${hasNews(lang) ? `<li><a href="${u.news(lang)}">${esc(t(lang, 'news'))}</a></li>` : ''}
+</ul></section>`;
+        write(`${lang}/league/${NS.slug}/index.html`, layout({
+          lang,
+          title: `${name} — ${t(lang, 'standings')} · ${BRAND}`,
+          desc: (lang === 'ar'
+            ? `${name}: الترتيب الكامل للموسم 2026-27، ${BOTOLA.entries.length} فريقاً، آخر تحديث ${BOTOLA.pageUpdated || BOTOLA.fetchedAt.slice(0, 10)}، مع المصدر.`
+            : `${name}: the full 2026-27 table, ${BOTOLA.entries.length} teams, as of ${BOTOLA.pageUpdated || BOTOLA.fetchedAt.slice(0, 10)}, with its source.`).slice(0, 155),
+          canonical: u.league(lang, NS.slug), altFor: (l) => u.league(l, NS.slug), active: 'leagues', body: tableBody,
+          jsonld: [
+            { '@context': 'https://schema.org', '@type': 'SportsOrganization', name, sport: 'Soccer', url: SITE + u.league(lang, NS.slug) },
+            { '@context': 'https://schema.org', '@type': 'ItemList', name: `${name} — ${t(lang, 'standings')}`,
+              itemListOrder: 'https://schema.org/ItemListOrderAscending',
+              numberOfItems: BOTOLA.entries.length,
+              itemListElement: BOTOLA.entries.map((e) => ({ '@type': 'ListItem', position: e.rank, name: e.team })) },
+          ],
+        }));
+        continue;
+      }
       const body = `<section class="hero"><h1>${esc(name)}</h1>
 <p class="muted">${esc(country)}${lang === 'ar' ? ' · ' : ' · '}${esc(lang === 'ar' ? 'الموسم 2026-27' : '2026-27 season')}</p></section>
 ${adSlot(lang, 'top')}

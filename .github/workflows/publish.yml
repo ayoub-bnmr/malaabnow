@@ -46,6 +46,7 @@ jobs:
           node tools/season-archive.mjs || echo "season archive: skipped"
           node tools/standings-snapshot.mjs || echo "standings snapshot: skipped"
           node tools/report-cache.mjs || echo "report cache: skipped"
+          node tools/botola.mjs || echo "botola: skipped (keeping the last table)"
           node build.mjs
           COUNT=$(find dist -name '*.html' | wc -l)
           echo "pages built: $COUNT"
