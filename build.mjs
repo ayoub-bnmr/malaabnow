@@ -1084,7 +1084,7 @@ ${adSlot(lang, 'mid')}
 ${hasNews(lang) ? `<section class="block two">
   <div>
     <div class="blockhead"><h2>${esc(t(lang, 'latestNews'))}</h2><a class="more" href="${u.news(lang)}">${esc(t(lang, 'allNews'))} →</a></div>
-    <div class="news">${newsList(lang, feed, 8)}</div>
+    <div class="news">${newsList(lang, feed, 14)}</div>
   </div>
   <aside class="side">
     <h3>${esc(t(lang, 'topLeagues'))}</h3>
