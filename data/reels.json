@@ -9,20 +9,40 @@
    "date": "2026-12-22",
    "vertical": false,
    "title": {
-    "ar": "كان 2027: تلاتة ديال البلدان، بطولة وحدة (بالإنجليزية)",
+    "ar": "كأس أمم أفريقيا 2027: ثلاثة بلدان وسبعة ملاعب",
     "en": "AFCON 2027 host country: three nations, seven stadiums",
-    "fr": "CAN 2027 : trois pays, un tournoi",
-    "es": "AFCON 2027: tres países, un torneo",
-    "pt": "CAN 2027: três países, um torneio",
-    "de": "AFCON 2027: drei Länder, ein Turnier",
-    "it": "AFCON 2027: tre paesi, un torneo",
-    "tr": "AFCON 2027: üç ülke, tek turnuva"
+    "fr": "CAN 2027 pays organisateur : trois pays, sept stades",
+    "es": "Copa África 2027: tres países, siete estadios",
+    "pt": "AFCON 2027 host country: three nations, seven stadiums",
+    "de": "Afrika Cup 2027: drei Gastgeber, sieben Stadien",
+    "it": "Coppa d'Africa 2027: tre paesi, sette stadi",
+    "tr": "AFCON 2027 host country: three nations, seven stadiums"
    },
    "summary": {
-    "ar": "شرح كامل بالإنجليزية: التواريخ المؤكدة، السبع ملاعب، التصفيات، وشنو مازال ما تأكدش. كل رقم بمصدره.",
-    "en": "AFCON 2027 host country: Kenya, Uganda and Tanzania share the tournament, with seven stadiums and three opening matches. This is the confirmed picture, with every fact sourced and the unconfirmed parts said plainly."
+    "ar": "كأس أمم أفريقيا 2027: كينيا وأوغندا وتنزانيا يتقاسمون البطولة، بسبعة ملاعب وثلاث مباريات افتتاحية. هذه هي الصورة المؤكدة، كل رقم بمصدره، وما لم يتأكد بعد.",
+    "en": "AFCON 2027 host country: Kenya, Uganda and Tanzania share the tournament, with seven stadiums and three opening matches. This is the confirmed picture, with every fact sourced and the unconfirmed parts said plainly.",
+    "fr": "CAN 2027 pays organisateur : le Kenya, l'Ouganda et la Tanzanie partagent le tournoi, avec sept stades et trois matchs d'ouverture. Voici ce qui est confirmé, chaque fait sourcé, et ce qui ne l'est pas encore.",
+    "es": "Copa África 2027: Kenia, Uganda y Tanzania comparten el torneo, con siete estadios y tres partidos inaugurales. Esta es la foto confirmada, con cada dato con su fuente y lo que aún no está confirmado.",
+    "de": "Afrika Cup 2027: Kenia, Uganda und Tansania teilen das Turnier, mit sieben Stadien und drei Eröffnungsspielen. Das ist der bestätigte Stand, jede Angabe mit Quelle, und was noch offen ist.",
+    "it": "Coppa d'Africa 2027: Kenya, Uganda e Tanzania condividono il torneo, con sette stadi e tre partite inaugurale. Questa è la situazione confermata, ogni dato con la sua fonte, e ciò che resta da confermare.",
+    "pt": "AFCON 2027 host country: Kenya, Uganda and Tanzania share the tournament, with seven stadiums and three opening matches. This is the confirmed picture, with every fact sourced and the unconfirmed parts said plainly.",
+    "tr": "AFCON 2027 host country: Kenya, Uganda and Tanzania share the tournament, with seven stadiums and three opening matches. This is the confirmed picture, with every fact sourced and the unconfirmed parts said plainly."
    },
-   "thumb": "media/afcon-2027-english.jpg"
+   "thumb": "media/afcon-2027-english.jpg",
+   "gate": {
+    "thumbnail": "passed",
+    "seo": {
+     "en": "passed",
+     "fr": "passed",
+     "es": "passed",
+     "de": "passed",
+     "it": "passed",
+     "ar": "passed",
+     "pt": "english-fallback",
+     "tr": "english-fallback"
+    },
+    "script": "not run (pre-rule film)"
+   }
   }
  ],
  "credits": [
