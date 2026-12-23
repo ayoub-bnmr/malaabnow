@@ -938,6 +938,29 @@ async function main() {
   });
   console.log('transfers page langs:', transferLangs.join(',') || 'none');
 
+  // PLAYERS: a page for a player we actually have coverage of, not one per name on a
+  // squad list. The squad facts (club, position, number, nationality, birth date) come
+  // from ESPN's roster through tools/players.mjs, the news comes from our own store,
+  // and a name with neither is not a page. That keeps the count honest: a few dozen
+  // pages with real content instead of thousands of stubs Google will never index.
+  let PLAYER_DATA = { players: {} };
+  try { PLAYER_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/players.json'), 'utf8')); } catch {}
+  const deaccent = (x) => (x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const playerSlug = (pl) => `${deaccent(pl.name).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${pl.id}`;
+  const PLAYER_PAGES = [];
+  const PLAYERS_BY_TEAM = {};
+  for (const pl of Object.values(PLAYER_DATA.players || {})) {
+    const nm = deaccent(pl.name);
+    if (nm.length < 7) continue;
+    const hits = news.filter((n) => deaccent(n.title || '').includes(nm));
+    const moroccan = (pl.citizenship || '').toLowerCase() === 'morocco';
+    if (hits.length < 2 && !(moroccan && hits.length >= 1)) continue;
+    const rec = { p: pl, slug: playerSlug(pl), hits };
+    PLAYER_PAGES.push(rec);
+    (PLAYERS_BY_TEAM[pl.teamSlug] ||= []).push(rec);
+  }
+  console.log('player pages:', PLAYER_PAGES.length);
+
   // ---- team index: every team that appears in our tables or our matches ----
   // The team page used to exist only where an encyclopaedia paragraph existed, which
   // left 179 pages for 611 teams and six editions with none at all. The page is built
@@ -1604,6 +1627,7 @@ ${paras.length ? `<section class="block prose">${paras.map((x) => `<p>${esc(x)}<
 ${upcomingHtml}
 ${adSlot(lang, 'mid')}
 ${resultsHtml}
+${(() => { const list = (PLAYERS_BY_TEAM[slug] || []).slice(0, 40); return list.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'لاعبون' : 'Players')}</h2><ul class="leagues">${list.map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a></li>`).join('')}</ul></section>` : ''; })()}
 ${relNews.length ? `<section class="block"><div class="blockhead"><h2>${esc(t(lang, 'relatedNews'))}</h2><a class="more" href="${u.news(lang)}">${esc(t(lang, 'allNews'))} →</a></div>
 <div class="news">${newsList(lang, relNews.map((n) => ({ ...n, titleTr: n.local ? n.title : (n.tr?.[lang] || n.title) })), 4)}</div></section>` : ''}
 <p class="muted small">${esc(t(lang, 'legalNote'))}</p>`;
@@ -2025,6 +2049,51 @@ ${adSlot(lang, 'top')}
       write(`${lang}/news/transfers/index.html`, trPage(`/${lang}/transfers/`));
     }
 
+    // PLAYER PAGES: what we hold about the player, and every story of ours that names
+    // them. The squad line is labelled with its source so a reader can see where a
+    // number or a nationality came from.
+    if (PLAYER_PAGES.length) {
+      for (const r of PLAYER_PAGES) {
+        const pl = r.p;
+        const club = TEAM_PAGE_SET.has(pl.team) ? `<a href="${u.team(lang, pl.teamSlug)}">${esc(pl.team)}</a>` : esc(pl.team);
+        const facts = [
+          [lang === 'ar' ? 'النادي' : 'Club', club],
+          [lang === 'ar' ? 'المركز' : 'Position', esc(pl.position || '—')],
+          [lang === 'ar' ? 'الرقم' : 'Number', esc(pl.jersey || '—')],
+          [lang === 'ar' ? 'الجنسية' : 'Nationality', esc(pl.citizenship || '—')],
+          [lang === 'ar' ? 'تاريخ الميلاد' : 'Date of birth', esc(pl.dob || '—')],
+        ];
+        const plBody = `<section class="hero"><h1>${esc(pl.name)}</h1>
+<p class="muted">${esc(pl.team)}${pl.position ? ' · ' + esc(pl.position) : ''}</p></section>
+${adSlot(lang, 'top')}
+<section class="block"><table class="stand"><tbody>${facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${v}</td></tr>`).join('')}</tbody></table>
+<p class="muted small">${esc(lang === 'ar' ? 'بيانات اللاعب من تشكيلة ESPN' : 'Squad data from the ESPN roster')} · ${esc((PLAYER_DATA.updatedAt || '').slice(0, 10))}</p></section>
+<section class="block"><h2>${esc(lang === 'ar' ? 'أخباره عندنا' : 'Our stories about him')}</h2>
+<div class="news">${newsList(lang, r.hits.map((n) => ({ ...n, titleTr: n.local ? n.title : (n.tr?.[lang] || n.title) })), 30)}</div></section>`;
+        write(`${lang}/player/${r.slug}/index.html`, layout({
+          lang,
+          title: `${pl.name} — ${esc(pl.team)} · ${BRAND}`,
+          desc: (lang === 'ar'
+            ? `${pl.name}، ${pl.position || ''} في ${pl.team}: كل أخباره عند ملعب ناو.`
+            : `${pl.name}, ${pl.position || ''} at ${pl.team}: every story we carry about him.`).slice(0, 155),
+          canonical: P(`/${lang}/player/${r.slug}/`), altFor: (l) => P(`/${l}/player/${r.slug}/`), active: 'news', body: plBody,
+          jsonld: [{ '@context': 'https://schema.org', '@type': 'Person', name: pl.name, jobTitle: pl.position || undefined,
+            affiliation: { '@type': 'SportsTeam', name: pl.team }, url: SITE + P(`/${lang}/player/${r.slug}/`) }],
+        }));
+      }
+      // An index so the pages are not orphans: every one of them is reachable from here.
+      const idx = `<section class="hero"><h1>${esc(lang === 'ar' ? 'اللاعبون' : 'Players')}</h1>
+<p class="muted">${esc(lang === 'ar' ? 'كل لاعب عندنا أخبار عليه، مع ناديه ومركزه.' : 'Every player we carry stories about, with his club and position.')}</p></section>
+${adSlot(lang, 'top')}
+<section class="block"><ul class="leagues">${PLAYER_PAGES.slice().sort((a, b) => a.p.name.localeCompare(b.p.name)).map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a> <span class="muted">${esc(r.p.team)}</span></li>`).join('')}</ul></section>`;
+      write(`${lang}/players/index.html`, layout({
+        lang, title: `${esc(lang === 'ar' ? 'اللاعبون' : 'Players')} · ${BRAND}`,
+        desc: (lang === 'ar' ? 'اللاعبون الذين عندنا أخبار عليهم، مع النادي والمركز.' : 'The players we carry stories about, with club and position.').slice(0, 155),
+        canonical: P(`/${lang}/players/`), altFor: (l) => P(`/${l}/players/`), active: 'news', body: idx,
+        jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: lang === 'ar' ? 'اللاعبون' : 'Players', inLanguage: lang, url: SITE + P(`/${lang}/players/`) }],
+      }));
+    }
+
     // A story in a sport this edition has no section for gets an article page that
     // nothing on the site can link to: golf was the case, 189 such pages sat with zero
     // inbound links. No section, no page.
@@ -2056,6 +2125,10 @@ ${adSlot(lang, 'mid')}
 ${(() => {
   const hits = TEAMS.filter((t2) => t2.wiki?.[lang]?.extract && (title.includes(t2.name) || title.includes(tn(lang, t2.name)))).slice(0, 4);
   return hits.length ? `<section class="block"><h2>${esc(t(lang, 'teamsInNews'))}</h2><ul class="leagues">${hits.map((t2) => `<li><a href="${u.team(lang, t2.slug)}">${esc(t2.wiki[lang].title || tn(lang, t2.name))}</a></li>`).join('')}</ul></section>` : '';
+})()}
+${(() => {
+  const hits = PLAYER_PAGES.filter((r) => deaccent(title).includes(deaccent(r.p.name))).slice(0, 6);
+  return hits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'اللاعبون في الخبر' : 'Players in this story')}</h2><ul class="leagues">${hits.map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a></li>`).join('')}</ul></section>` : '';
 })()}
 ${(() => {
   const rel = feed.filter((x) => x.id !== n.id).map((x) => {
