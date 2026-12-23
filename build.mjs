@@ -928,12 +928,13 @@ async function main() {
   console.log('archive matches:', Object.keys(ARCHIVE.matches).length);
 
 
-  // A transfers page only exists in a language that has enough stories to fill it.
-  // A page with four lines on it is worse than no page, and the hreflang must never
-  // point at a page that was not written.
+  // A transfers page only exists in a language that has stories to fill it. The bar is
+  // three real deals rather than ten: the ticker is meant to start empty and fill as
+  // the window moves, and a short honest list beats a 404 while the window is quiet.
+  // The hreflang must never point at a page that was not written.
   const transferLangs = LANGS.map((L) => L.code).filter((code) => {
     const items = newsFor(code, news).filter((n) => (code === 'ar' ? isTransferAr(n.title || '') : n.kind === 'transfer'));
-    return items.length >= 10;
+    return items.length >= 3;
   });
   console.log('transfers page langs:', transferLangs.join(',') || 'none');
 
@@ -1439,7 +1440,7 @@ ${related.length ? `<section class="block"><h2>${esc(t(lang, 'relatedNews'))}</h
         // The Arabic name comes from the club's own article on the Arabic Wikipedia,
         // resolved through its interlanguage link by tools/botola.mjs. A club without
         // one keeps its Latin name rather than a name we invented.
-        const clubName = (e) => (lang === 'ar' && e.teamAr ? e.teamAr.replace(/^نادي\s+/, '') : e.team);
+        const clubName = (e) => (lang === 'ar' && e.teamAr ? e.teamAr.replace(/^نادي\s+/, '').replace(/\s*\([^)]*\)\s*$/, '') : e.team);
         const rowsHtml = BOTOLA.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${esc(clubName(e))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td>${esc(e.gf ?? '')}</td><td>${esc(e.ga ?? '')}</td><td dir="ltr">${esc(e.gd > 0 ? '+' + e.gd : e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('');
         const tableBody = `<section class="hero"><h1>${esc(name)}</h1>
 <p class="muted">${esc(country)} · ${esc(lang === 'ar' ? 'الموسم 2026-27' : '2026-27 season')} · ${esc(t(lang, 'table'))}</p></section>
@@ -1995,6 +1996,7 @@ ${archAll.length ? '' : `<p class="muted">${esc(lang === 'ar' ? 'الأرشيف 
     const newsBody = `<section class="hero"><h1>${esc(t(lang, 'latestNews'))}</h1><p class="muted">${esc(t(lang, 'tagline'))}</p></section>
 <div data-pinned-slot data-team-base="${BASE}/${lang}/team/" data-label="${esc(t(lang, 'myTeam'))}"></div>
 ${adSlot(lang, 'top')}
+${transferLangs.includes(lang) ? `<p class="muted" style="margin:0 0 14px"><a class="btn" href="${P(`/${lang}/transfers/`)}">${esc(lang === 'ar' ? 'تيكر الانتقالات — كل صفقة بوقتها' : 'Transfer ticker — every deal in time order')} →</a></p>` : ''}
 <section class="block">${feed.length ? `<div class="news">${newsList(lang, feed, 200)}</div>` : `<p class="muted">${esc(NO_NEWS[lang] || NO_NEWS.fr)}</p>`}</section>`;
     write(`${lang}/news/index.html`, layout({
       lang, title: `${t(lang, 'latestNews')} · ${BRAND}`, desc: t(lang, 'tagline'),
@@ -2010,12 +2012,17 @@ ${adSlot(lang, 'top')}
 <p class="muted">${esc(lang === 'ar' ? 'كل صفقة كما نشرها مصدرها، وحالتها: منجزة أو متفق عليها أو شائعة.' : 'Every deal as its source reported it, with its status: done, agreed or rumour.')}</p></section>
 ${adSlot(lang, 'top')}
 <section class="block">${trItems.length ? `<div class="news">${newsList(lang, trItems, 120)}</div>` : `<p class="muted">${esc(lang === 'ar' ? 'لا توجد صفقات منشورة الآن. ننشرها عندما يعلنها المصدر.' : 'No transfer stories published right now. We publish them when a source reports them.')}</p>`}</section>`;
-      write(`${lang}/news/transfers/index.html`, layout({
+      const trPage = (canonicalPath) => layout({
         lang, title: `${lang === 'ar' ? 'الانتقالات' : 'Transfers'} · ${BRAND}`,
         desc: (lang === 'ar' ? 'انتقالات كرة القدم كما نشرها مصدرها، مع حالة كل صفقة.' : 'Football transfers as their sources reported them, each with its status.').slice(0, 155),
-        canonical: P(`/${lang}/news/transfers/`), altFor: (l) => P(`/${l}/news/transfers/`), altCodes: transferLangs, active: 'news', body: trBody,
-        jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: lang === 'ar' ? 'الانتقالات' : 'Transfers', inLanguage: lang, url: SITE + P(`/${lang}/news/transfers/`) }],
-      }));
+        canonical: P(canonicalPath), altFor: (l) => P(`/${l}${canonicalPath.replace(/^\/[a-z]{2}/, '')}`), altCodes: transferLangs, active: 'news', body: trBody,
+        jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: lang === 'ar' ? 'الانتقالات' : 'Transfers', inLanguage: lang, url: SITE + P(canonicalPath) }],
+      });
+      // The ticker lives at /transfers/. The old /news/transfers/ address keeps
+      // answering, with its canonical pointing at the new one, so a link already out
+      // there does not break and Google folds the two together.
+      write(`${lang}/transfers/index.html`, trPage(`/${lang}/transfers/`));
+      write(`${lang}/news/transfers/index.html`, trPage(`/${lang}/transfers/`));
     }
 
     // A story in a sport this edition has no section for gets an article page that
