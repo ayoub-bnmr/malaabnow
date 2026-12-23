@@ -47,7 +47,9 @@ jobs:
           node tools/standings-snapshot.mjs || echo "standings snapshot: skipped"
           node tools/report-cache.mjs || echo "report cache: skipped"
           node tools/botola.mjs || echo "botola: skipped (keeping the last table)"
-          node tools/players.mjs || echo "players: skipped (keeping the cached rosters)"
+          # 15 clubs a build: the roster cache fills within a day, and the step stays
+          # short enough that the ten-minute publish clock keeps its rhythm.
+          PLAYERS_BATCH=15 node tools/players.mjs || echo "players: skipped (keeping the cached rosters)"
           node build.mjs
           COUNT=$(find dist -name '*.html' | wc -l)
           echo "pages built: $COUNT"
