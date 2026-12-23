@@ -105,7 +105,39 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-23T18:48:47.042Z",
+  "date": "2026-12-23T18:58:55.546Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-R12svf1kLk8XjfT7",
+  "title": "Portugal : Afonso Figueiredo, ancien joueur du Stade rennais et entraîneur adjoint du FC Foz, a été placé dans le coma après un arrêt cardiaque survenu lors de l’entraînement de son équipe",
+  "source": "So Foot",
+  "date": "2026-12-23T18:57:34.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-RQAv6-N57zd3Yk4Q",
+  "title": "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
+  "source": "Marca",
+  "date": "2026-12-23T18:56:28.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-HDWs9jYe-FVhTioi",
+  "title": "Messi sends Christmas holiday greetings to \"his\" fans... Eldense's",
+  "source": "Marca",
+  "date": "2026-12-23T18:48:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-FakCI7NCdxiQwuhw",
+  "title": "اللقب الـ38 له.. رونالدو يقود النصر للتتويج بالسوبر السعودي",
+  "source": "النهار",
+  "date": "2026-12-23T18:46:39.000Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +153,7 @@
   "id": "maisfutebol-pt-ummOp9z2bRmJbidu",
   "title": "Supertaça saudita é o 36.º título conquistado por Ronaldo na carreira",
   "source": "Maisfutebol",
-  "date": "2026-12-23T18:40:08.000Z",
+  "date": "2026-12-23T18:41:00.000Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +161,7 @@
   "id": "maisfutebol-pt-y1xaFF5D0BdfDeiL",
   "title": "ÚLTIMA HORA! Fábio Veríssimo arbitra o Benfica-Sporting",
   "source": "Maisfutebol",
-  "date": "2026-12-23T18:39:45.000Z",
+  "date": "2026-12-23T18:39:00.000Z",
   "images": {},
   "pin": false
  },
@@ -217,7 +249,7 @@
   "id": "maisfutebol-pt-9lNdGekHRyREp8U2",
   "title": "Queiroz lembra repto a Ronaldo: \"Podes ser o Michael Jordan do futebol\"",
   "source": "Maisfutebol",
-  "date": "2026-12-23T18:13:17.000Z",
+  "date": "2026-12-23T18:14:00.000Z",
   "images": {},
   "pin": false
  },
@@ -7270,38 +7302,6 @@
   "pin": false
  },
  {
-  "id": "marca-es-cnR1G4k6oRbLVZ6n",
-  "title": "Un inesperado borrón para cerrar un exitoso año natural en el Betis",
-  "source": "Marca",
-  "date": "2026-12-22T12:02:06.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-MAejYAMi_SsUYsc3",
-  "title": "تجهيزات ترفع جاهزية ملعب مراكش الكبير لاحتضان \"مونديال 2030\"",
-  "source": "هسبريس",
-  "date": "2026-12-22T12:00:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-XJrHrUGyBebXn3YS",
-  "title": "Laurent Blanc revient sur son carton rouge en demi-finales du Mondial 1998 face à la Croatie et n’en veut plus à Slaven Bilić",
-  "source": "So Foot",
-  "date": "2026-12-22T12:00:36.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-se8iKQn9A7r83p_C",
-  "title": "Mourinho consigue lo que parecía imposible",
-  "source": "Marca",
-  "date": "2026-12-22T12:00:35.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-boxing-38pV3fHzXjAG4kZN",
   "title": "Doumbe charges Paul at chaotic weigh-in",
   "source": "BBC Sport",
@@ -9726,8 +9726,16 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-FakCI7NCdxiQwuhw",
-  "title": "اللقب الـ38 له.. رونالدو يقود النصر للتتويج بالسوبر السعودي",
+  "id": "ennahar-sport-lQIsnd_ZVbjcaoLs",
+  "title": "حاج موسى يشعل صراع الميركاتو",
+  "source": "النهار",
+  "date": "2026-12-23T18:56:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-0_nUAeoBjccmnRpG",
+  "title": "اللقب الـ38.. رونالدو يقود النصر للتتويج بالسوبر السعودي",
   "source": "النهار",
   "date": "2026-12-23T18:46:39.000Z",
   "images": {},
@@ -9954,14 +9962,6 @@
   "title": "الرباط تحتضن حسم آخر ثلاث بطاقات مؤهلة إلى \"مونديال السيدات 2027\"",
   "source": "هسبريس",
   "date": "2026-12-23T12:30:52.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-K6_9jMImE3vc8Fx1",
-  "title": "مازة: “الجزائريون شغوفون في حب بلدهم ومنتخبهم”",
-  "source": "النهار",
-  "date": "2026-12-23T12:18:06.000Z",
   "images": {},
   "pin": false
  },
