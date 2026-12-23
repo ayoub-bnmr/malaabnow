@@ -122,3 +122,26 @@ Any betting advertising that appears in a frame is replaced before the piece goe
 on shirts, boards, sleeves, or ads in the background - all of it. His income stays halal, and a bookmaker logo
 in a frame is the one thing he does not want on his channels. This is part of the pre-delivery frame check,
 next to the thumbnail and SEO gates, and it is checked by looking at frames, not by assuming.
+
+## 6. Ad units: one host, one set of units (23 Dec)
+
+Adsterra registers a **host**, not a URL. Adding `ayoub-bnmr.github.io/malaabnow` is refused
+("The host ... is invalid: it contains invalid characters"), and a website entry allows **one unit per
+format and size** - the host entry already carries native, 300x250, 728x90 and 320x50.
+
+On GitHub Pages a user site has no subdomain, so every project under `ayoub-bnmr.github.io` shares that
+host's units. **Two sites currently share one entry**: the tech site at the domain root and MalaabNow at
+`/malaabnow/`. Their statistics merge under the one entry. That is accepted because both sites are his
+and both pay into the same account.
+
+The real fix is a domain per site. That costs money, so it waits for the owner's decision - do not buy
+anything.
+
+What the site serves: the host's own four units - native `60859f9eec4a3b94f187f1e2bfb1e061`,
+300x250 `ddde3016dc3adc570a036c7e71e20496`, 728x90 `12f88a0e06facee5999c736a1d1bcb18`,
+320x50 `4305c3892e32d455a0583b0ced22617d`. Until 23 Dec it carried the four units of
+`kooranow.surge.sh`, copied from the surge build on 18 Dec: same account, wrong site.
+
+A unit registered to a site that shows no ad code is money left on the floor. As of 23 Dec three surge
+sites in the account (`ayoub-promptvault`, `ayoub-salat`, `ayoub-techkit`) are live, return 200, and carry
+no ad code at all. Those are other lanes' sites.
