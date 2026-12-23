@@ -116,3 +116,9 @@ A correctness rule, not a style choice.
   limit, then re-diff every number against the source on the cut version. The number check is always the last
   thing that touches a caption.
 - Join instruction and text on one line: the editor silently keeps only the last line of a multi-line paste.
+
+### 5e. Betting advertising in frames (owner's rule, 23 Dec)
+Any betting advertising that appears in a frame is replaced before the piece goes anywhere: bookmaker logos
+on shirts, boards, sleeves, or ads in the background - all of it. His income stays halal, and a bookmaker logo
+in a frame is the one thing he does not want on his channels. This is part of the pre-delivery frame check,
+next to the thumbnail and SEO gates, and it is checked by looking at frames, not by assuming.
