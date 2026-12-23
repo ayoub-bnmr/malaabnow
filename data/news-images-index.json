@@ -105,7 +105,39 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-23T07:16:40.348Z",
+  "date": "2026-12-23T07:26:46.599Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-Vuivbr00NlWrA_YM",
+  "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
+  "source": "Football365",
+  "date": "2026-12-23T07:23:42.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-Z4SiReLsk_6U61Xc",
+  "title": "Mercato: la Juventus a deux joueurs de l'OM dans le viseur",
+  "source": "RMC Sport",
+  "date": "2026-12-23T07:20:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-Kxow9B1lbVnos9MR",
+  "title": "El 'Gol de Amor' de Raphinha y Taia por Navidad al ritmo de Rosalía",
+  "source": "Marca",
+  "date": "2026-12-23T07:18:37.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-UhSlLGOKDACuCUDN",
+  "title": "Il discorso nella notte di Gattuso, i figli commossi e Zaccagni che dorme con la coppa e Chiara Nasti: tutti i retroscena Lazio dopo il trionfo in Supercoppa",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-23T07:13:16.000Z",
   "images": {},
   "pin": false
  },
@@ -2350,6 +2382,14 @@
   "pin": false
  },
  {
+  "id": "spiegel-de-LItEjq8FnanXh3VG",
+  "title": "Diego Maradona: Gericht verhängt lange Haftstrafen gegen Ärzteteam",
+  "source": "Der Spiegel",
+  "date": "2026-12-22T16:05:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "sofoot-fr-GPnIvFzpoBqtWC4Y",
   "title": "Le PSG pense au gardien du Borussia Dortmund Gregor Kobel pour remplacer Lucas Chevalier",
   "source": "So Foot",
@@ -2503,7 +2543,7 @@
  },
  {
   "id": "spiegel-de-ES6LAXcJpSmlXwyT",
-  "title": "Jürgen Klopp rät zur Zahnpflege – »dann wirken sie nicht so groß«",
+  "title": "Jürgen Klopp: Bundestrainer rät zur Zahnpflege – »dann wirken sie nicht so groß«",
   "source": "Der Spiegel",
   "date": "2026-12-22T15:44:00.000Z",
   "images": {},
@@ -7262,46 +7302,6 @@
   "pin": false
  },
  {
-  "id": "sky-f_OfLJZkCwvXVTIq",
-  "title": "Indian football chief 'fully supports' British players wanting call-up",
-  "source": "Sky Sports",
-  "date": "2026-12-21T15:05:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "f365-wleF25ybJoFFRTzr",
-  "title": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
-  "source": "Football365",
-  "date": "2026-12-21T15:02:31.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-cMQX24QLPR7Qz430",
-  "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
-  "source": "Sky Sports",
-  "date": "2026-12-21T15:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-sGwfww-Dt_Gtp5mM",
-  "title": "Coupe de France : Des supporters havrais pris à partie après la victoire contre le Racing Club de France",
-  "source": "So Foot",
-  "date": "2026-12-21T14:59:50.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-f8GFIxJh3SbyyB4M",
-  "title": "Ligue 1 : PSG large leader devant Lyon, des promus honorables… les meilleures équipes de 2026",
-  "source": "RMC Sport",
-  "date": "2026-12-21T14:56:48.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-boxing-V-M4Dz2OAv5-7Dtu",
   "title": "Julian Clary, Lena Dunham, Bez, Sandra Oh and more! The best Guardian portraits of 2026 – in pictures",
   "source": "The Guardian",
@@ -7951,7 +7951,7 @@
  },
  {
   "id": "bbc-basketball-J5RdqdAgHoNVzwzM",
-  "title": "NBA approves new franchise in Las Vegas worth a reported $13bn",
+  "title": "NBA approves new Las Vegas franchise worth reported $13bn",
   "source": "BBC Sport",
   "date": "2026-12-22T23:50:17.000Z",
   "images": {},
