@@ -90,3 +90,19 @@ Applies to every script, caption text and narrated copy in this lane, not only v
   figure is a failed rewrite however good the prose reads.
 - Nothing narrated, captioned or scripted by this lane is published or sent onward until it
   has passed both passes and the diff.
+
+### 5b. The gate's verbatim instructions (final toolkit, 23 Dec)
+English narration and English page copy, run twice with the box cleared to an empty value before each pass,
+instruction and text joined on one line:
+- Pass 1: "Rewrite this English YouTube narration in natural, human, spoken English: short sentences, no
+  clichés, no filler, and add a strong two-line hook at the start. Keep every number and date exactly as it is.
+  Give me only the final version:"
+- Pass 2: "Rewrite every sentence completely, not just reorganise it. Same meaning, same facts, no numbers
+  added or changed. Plain spoken English, short sentences, no clichés, no fancy words. Give me only the final
+  version:"
+Darija keeps the two instructions in section 4 of the toolkit file. Numbers and dates are diffed after pass 2.
+
+### 5c. Arabic type, correctness
+Any vocalised Arabic line (with tashkeel) drawn in Python uses `noto-naskh` or `cairo`, never `amiri`: amiri
+under PIL/khatt floats the marks in a detached row above the letters, so the harakat land in the wrong places.
+A correctness rule, not a style choice.
