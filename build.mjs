@@ -2214,6 +2214,33 @@ ${chunks.map((_, n) => `<sitemap><loc>${SITE}${BASE}/sitemap-${n + 1}.xml</loc><
 </sitemapindex>`;
   write('sitemap.xml', sitemap);
   console.log('sitemap: index of', chunks.length, 'files for', urls.length, 'urls');
+
+  // A small, stable sitemap for the pages that have to be found first. The full
+  // index is 25 files that are rewritten on every build (every 10 minutes), and
+  // Search Console has reported "Impossible de recuperer le sitemap" on it since
+  // 20 Dec while every one of those files answers 200 application/xml to a
+  // Googlebot request from outside. A short list in a single file is a fetch Google
+  // can finish, and its bytes change only when one of these pages changes, so a
+  // crawler that comes back gets a 304 instead of a new document.
+  {
+    const corePaths = [];
+    for (const L of LANGS) {
+      const c = L.code;
+      corePaths.push(u.home(c), u.news(c), u.live(c), u.reels(c), u.about(c), u.privacy(c));
+      corePaths.push(`${BASE}/${c}/league/`);
+      for (const LG of LEAGUES.slice(0, 8)) corePaths.push(u.league(c, LG.slug));
+      if (TEAM_LANGS.has(c)) corePaths.push(`${BASE}/${c}/teams/`);
+      if (pageExists(`/${c}/world-cup-2030/`)) corePaths.push(u.worldCup(c));
+      if (pageExists(`/${c}/afcon-2027/`)) corePaths.push(u.afcon(c));
+    }
+    const core = [...new Set(corePaths)].filter((p) => pageExists(p.replace(BASE, '')));
+    const coreBody = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${core.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD.get(`${p.replace(/^\//, '')}index.html`) || now.toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
+</urlset>`;
+    write('sitemap-core.xml', coreBody);
+    console.log('core sitemap:', core.length, 'urls');
+  }
   if (GSC_TOKEN) write(`google${GSC_TOKEN}.html`, `google-site-verification: google${GSC_TOKEN}.html`);
   // ownership-verification files for ad networks and search consoles
   try {
@@ -2226,7 +2253,7 @@ ${chunks.map((_, n) => `<sitemap><loc>${SITE}${BASE}/sitemap-${n + 1}.xml</loc><
   } catch { /* no key configured */ }
   // Both sitemaps are declared: the index for the whole site, and the news one that
   // Google News reads for the last two days.
-  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}${BASE}/sitemap.xml\nSitemap: ${SITE}${BASE}/news-sitemap.xml\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}${BASE}/sitemap-core.xml\nSitemap: ${SITE}${BASE}/sitemap.xml\nSitemap: ${SITE}${BASE}/news-sitemap.xml\n`);
   write('.nojekyll', '');
 
   // share-card manifest for tools/og.py
