@@ -106,3 +106,13 @@ Darija keeps the two instructions in section 4 of the toolkit file. Numbers and 
 Any vocalised Arabic line (with tashkeel) drawn in Python uses `noto-naskh` or `cairo`, never `amiri`: amiri
 under PIL/khatt floats the marks in a detached row above the letters, so the harakat land in the wrong places.
 A correctness rule, not a style choice.
+
+### 5d. Order-dependent traps in the gate (final toolkit, 23 Dec)
+- **Fresh chat per pass.** The prompt box does not reliably clear: an empty fill can report success and leave
+  the old text in place, so the instruction lands twice and the model answers the wrong thing. Open a new chat
+  (Nouvelle discussion) for each pass instead of trying to clear.
+- **The gate grows copy.** A caption that went in at 268 characters came back at 472. On anything with a hard
+  limit - caption, title, meta description - the gate cannot be the last step. Order: gate the draft, cut to the
+  limit, then re-diff every number against the source on the cut version. The number check is always the last
+  thing that touches a caption.
+- Join instruction and text on one line: the editor silently keeps only the last line of a multi-line paste.
