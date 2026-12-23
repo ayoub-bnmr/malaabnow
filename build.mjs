@@ -949,10 +949,19 @@ async function main() {
   const playerSlug = (pl) => `${deaccent(pl.name).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${pl.id}`;
   const PLAYER_PAGES = [];
   const PLAYERS_BY_TEAM = {};
-  for (const pl of Object.values(PLAYER_DATA.players || {})) {
+  // Matching a name needs care: a plain substring match put a Hoffenheim defender
+  // called Bernardo on a page full of Bernardo Silva stories. So: whole words only,
+  // and a one-word name is used only when no other player in the set starts with it.
+  const ALL_PLAYERS = Object.values(PLAYER_DATA.players || {});
+  const FIRST_TOKENS = new Set(ALL_PLAYERS.map((x) => deaccent(x.name).split(' ')[0]).filter(Boolean));
+  const wordRe = (nm) => new RegExp(`(^|[^a-z0-9])${nm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z0-9]|$)`, 'i');
+  for (const pl of ALL_PLAYERS) {
     const nm = deaccent(pl.name);
-    if (nm.length < 7) continue;
-    const hits = news.filter((n) => deaccent(n.title || '').includes(nm));
+    if (nm.length < 6) continue;
+    const oneWord = !nm.includes(' ');
+    if (oneWord && FIRST_TOKENS.has(nm)) continue;
+    const re = wordRe(nm);
+    const hits = news.filter((n) => re.test(deaccent(n.title || '')));
     const moroccan = (pl.citizenship || '').toLowerCase() === 'morocco';
     if (hits.length < 2 && !(moroccan && hits.length >= 1)) continue;
     const rec = { p: pl, slug: playerSlug(pl), hits };
@@ -2127,7 +2136,7 @@ ${(() => {
   return hits.length ? `<section class="block"><h2>${esc(t(lang, 'teamsInNews'))}</h2><ul class="leagues">${hits.map((t2) => `<li><a href="${u.team(lang, t2.slug)}">${esc(t2.wiki[lang].title || tn(lang, t2.name))}</a></li>`).join('')}</ul></section>` : '';
 })()}
 ${(() => {
-  const hits = PLAYER_PAGES.filter((r) => deaccent(title).includes(deaccent(r.p.name))).slice(0, 6);
+  const hits = PLAYER_PAGES.filter((r) => wordRe(deaccent(r.p.name)).test(deaccent(title))).slice(0, 6);
   return hits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'اللاعبون في الخبر' : 'Players in this story')}</h2><ul class="leagues">${hits.map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a></li>`).join('')}</ul></section>` : '';
 })()}
 ${(() => {
