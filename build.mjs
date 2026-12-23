@@ -1302,7 +1302,7 @@ ${adSlot(lang, 'mid')}`;
         }
         const list = [...picks].sort((a2, b2) => a2 - b2).map((i) => rows[i]);
         if (list.length) aroundHtml = `<section class="block"><h2>${esc(t(lang, 'standings'))}</h2><table class="stand"><thead><tr><th>${esc(t(lang, 'pos'))}</th><th>${esc(t(lang, 'team'))}</th><th>${esc(t(lang, 'played'))}</th><th>${esc(t(lang, 'gd'))}</th><th>${esc(t(lang, 'pts'))}</th></tr></thead><tbody>${
-          list.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${TEAM_PAGE_SET.has(e.team) ? `<a href="${u.team(lang, TEAM_SLUGS.get(e.team))}">${esc(tn(lang, e.team))}</a>` : esc(tn(lang, e.team))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('')
+          list.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${TEAM_PAGE_SET.has(e.team) ? `<a href="${u.team(lang, TEAM_SLUGS.get(e.team))}">${esc(tn(lang, e.team))}</a>` : esc(tn(lang, e.team))}</td><td>${esc(e.played ?? '')}</td><td dir="ltr">${esc(e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('')
         }</tbody></table></section>`;
       }
 
@@ -1462,7 +1462,7 @@ ${hasNews(lang) ? `<li><a href="${u.news(lang)}">${esc(t(lang, 'news'))}</a></li
       }
       const tableHtml = groups.map((g) => `<h3>${esc(g.name)}</h3>
 <table class="stand"><thead><tr><th>${esc(t(lang, 'pos'))}</th><th>${esc(t(lang, 'team'))}</th><th>${esc(t(lang, 'played'))}</th><th>${esc(t(lang, 'won'))}</th><th>${esc(t(lang, 'drawn'))}</th><th>${esc(t(lang, 'lost'))}</th><th>${esc(t(lang, 'gd'))}</th><th>${esc(t(lang, 'pts'))}</th></tr></thead>
-<tbody>${g.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn"><img src="${esc(e.logo)}" alt="" loading="lazy" width="18" height="18"> ${TEAM_PAGE_SET.has(e.team) ? `<a href="${u.team(lang, TEAM_SLUGS.get(e.team))}">${esc(tn(lang, e.team))}</a>` : esc(tn(lang, e.team))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td>${esc(e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('')}</tbody></table>`).join('');
+<tbody>${g.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn"><img src="${esc(e.logo)}" alt="" loading="lazy" width="18" height="18"> ${TEAM_PAGE_SET.has(e.team) ? `<a href="${u.team(lang, TEAM_SLUGS.get(e.team))}">${esc(tn(lang, e.team))}</a>` : esc(tn(lang, e.team))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td dir="ltr">${esc(e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('')}</tbody></table>`).join('');
       const body = `
 <section class="hero"><h1>${esc(leagueName(lang, slug, L2.en))}</h1>
 <p class="muted">${esc(lang === 'ar' ? L2.countryAr : L2.country)} · ${esc(t(lang, 'table'))}</p></section>
