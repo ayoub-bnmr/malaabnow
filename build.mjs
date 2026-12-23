@@ -1436,7 +1436,11 @@ ${related.length ? `<section class="block"><h2>${esc(t(lang, 'relatedNews'))}</h
       const country = lang === 'ar' ? NS.countryAr : NS.country;
       // The Moroccan league has a table, from the one source that publishes it.
       if (NS.slug === 'mar.1' && BOTOLA) {
-        const rowsHtml = BOTOLA.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${esc(e.team)}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td>${esc(e.gf ?? '')}</td><td>${esc(e.ga ?? '')}</td><td dir="ltr">${esc(e.gd > 0 ? '+' + e.gd : e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('');
+        // The Arabic name comes from the club's own article on the Arabic Wikipedia,
+        // resolved through its interlanguage link by tools/botola.mjs. A club without
+        // one keeps its Latin name rather than a name we invented.
+        const clubName = (e) => (lang === 'ar' && e.teamAr ? e.teamAr.replace(/^نادي\s+/, '') : e.team);
+        const rowsHtml = BOTOLA.entries.map((e) => `<tr><td>${esc(e.rank)}</td><td class="tn">${esc(clubName(e))}</td><td>${esc(e.played ?? '')}</td><td>${esc(e.win ?? '')}</td><td>${esc(e.draw ?? '')}</td><td>${esc(e.loss ?? '')}</td><td>${esc(e.gf ?? '')}</td><td>${esc(e.ga ?? '')}</td><td dir="ltr">${esc(e.gd > 0 ? '+' + e.gd : e.gd ?? '')}</td><td><b>${esc(e.pts ?? '')}</b></td></tr>`).join('');
         const tableBody = `<section class="hero"><h1>${esc(name)}</h1>
 <p class="muted">${esc(country)} · ${esc(lang === 'ar' ? 'الموسم 2026-27' : '2026-27 season')} · ${esc(t(lang, 'table'))}</p></section>
 ${adSlot(lang, 'top')}
@@ -1466,7 +1470,7 @@ ${hasNews(lang) ? `<li><a href="${u.news(lang)}">${esc(t(lang, 'news'))}</a></li
             { '@context': 'https://schema.org', '@type': 'ItemList', name: `${name} — ${t(lang, 'standings')}`,
               itemListOrder: 'https://schema.org/ItemListOrderAscending',
               numberOfItems: BOTOLA.entries.length,
-              itemListElement: BOTOLA.entries.map((e) => ({ '@type': 'ListItem', position: e.rank, name: e.team })) },
+              itemListElement: BOTOLA.entries.map((e) => ({ '@type': 'ListItem', position: e.rank, name: clubName(e) })) },
           ],
         }));
         continue;

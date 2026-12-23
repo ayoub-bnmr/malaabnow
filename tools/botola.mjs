@@ -79,6 +79,36 @@ if (!entries.every((e) => Number.isFinite(e.pts) && Number.isFinite(e.played))) 
   process.exit(1);
 }
 
+// Arabic club names, taken from the Arabic Wikipedia article of each club through the
+// interlanguage link of its English article - a published name, not a translation we
+// wrote. The lookup is cached in data/botola-clubs-ar.json so a build every ten minutes
+// does not hammer the API; only clubs not in the cache are resolved, and a club that
+// does not resolve keeps its Latin name on the page.
+const CACHE = path.join(ROOT, 'data/botola-clubs-ar.json');
+let cache = {};
+try { cache = JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch { cache = {}; }
+const api = async (params) => {
+  const u = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ ...params, format: 'json' });
+  const r = await fetch(u, { headers: { 'user-agent': UA } });
+  if (!r.ok) throw new Error('api ' + r.status);
+  return r.json();
+};
+for (const e of entries) {
+  if (cache[e.team]) { e.teamAr = cache[e.team]; continue; }
+  try {
+    const search = await api({ action: 'query', list: 'search', srsearch: e.team, srlimit: '1' });
+    const hit = search?.query?.search?.[0]?.title;
+    if (!hit) continue;
+    const ll = await api({ action: 'query', prop: 'langlinks', lllang: 'ar', titles: hit, redirects: '1' });
+    const pages = ll?.query?.pages || {};
+    const link = Object.values(pages).flatMap((p) => p.langlinks || [])[0]?.['*'];
+    if (link) { e.teamAr = link; cache[e.team] = link; }
+  } catch { /* keep the Latin name */ }
+}
+try { fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1) + '\n'); } catch {}
+const named = entries.filter((e) => e.teamAr).length;
+console.log('botola: arabic names for', named, 'of', entries.length, 'clubs');
+
 // The page says when it was last updated; carry it so the site can show the age of
 // the table instead of implying it is live.
 // The page carries two update stamps: the league table's own (near the top, the one
