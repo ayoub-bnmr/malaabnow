@@ -77,3 +77,16 @@ says which kind a piece is.
 
 A piece that has not passed 1, 4 and 5 is not published. If a tool is missing, the piece
 waits and the report says which tool it is waiting on.
+
+### 5a. The script rewrite gate, in practice (proven 23 Dec)
+Applies to every script, caption text and narrated copy in this lane, not only video.
+- Two passes, not one. Pass one tightens and writes a two-line hook; pass two rewrites every
+  sentence ("بدل الصياغة كاملة ماشي غير تنظيم"), same meaning, same numbers. One pass leaves
+  most of the body recognisably the same.
+- Method: the Gemini app in the cloud browser (no key, no card), one-line instruction joined
+  with the script by spaces - the editor silently keeps only the last line of a multi-line
+  paste - and the box cleared with an empty value first.
+- Numbers and dates are diffed against the source after each pass. A rewrite that changes a
+  figure is a failed rewrite however good the prose reads.
+- Nothing narrated, captioned or scripted by this lane is published or sent onward until it
+  has passed both passes and the diff.
