@@ -9634,7 +9634,7 @@
   "435": {
    "name": "Olympiacos",
    "league": "uefa.europa",
-   "fetchedAt": "2026-12-21T00:15:52.775Z",
+   "fetchedAt": "2026-12-23T20:19:47.650Z",
    "matches": [
     {
      "date": "2026-12-10T17:45Z",
@@ -10870,7 +10870,7 @@
   "887": {
    "name": "AEK Athens",
    "league": "uefa.champions",
-   "fetchedAt": "2026-12-21T00:15:54.361Z",
+   "fetchedAt": "2026-12-23T20:19:48.243Z",
    "matches": [
     {
      "date": "2026-12-08T20:00Z",
@@ -22292,5 +22292,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-23T20:02:34.729Z"
+ "updatedAt": "2026-12-23T20:19:48.593Z"
 }
