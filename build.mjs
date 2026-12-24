@@ -2091,12 +2091,31 @@ ${archAll.length ? '' : `<p class="muted">${esc(lang === 'ar' ? 'الأرشيف 
 <div data-pinned-slot data-team-base="${BASE}/${lang}/team/" data-label="${esc(t(lang, 'myTeam'))}"></div>
 ${adSlot(lang, 'top')}
 ${transferLangs.includes(lang) ? `<p class="muted" style="margin:0 0 14px"><a class="btn" href="${P(`/${lang}/transfers/`)}">${esc(lang === 'ar' ? 'تيكر الانتقالات — كل صفقة بوقتها' : 'Transfer ticker — every deal in time order')} →</a></p>` : ''}
-<section class="block">${feed.length ? `<div class="news">${newsList(lang, feed, 200)}</div>` : `<p class="muted">${esc(NO_NEWS[lang] || NO_NEWS.fr)}</p>`}</section>`;
+<section class="block">${feed.length ? `<div class="news">${newsList(lang, feed, 200)}</div>${feed.length > 200 ? `<p class="muted" style="margin:14px 0"><a href="${P(`/${lang}/news/page/2/`)}">${esc(lang === 'ar' ? 'أخبار أقدم' : 'Older stories')} →</a></p>` : ''}` : `<p class="muted">${esc(NO_NEWS[lang] || NO_NEWS.fr)}</p>`}</section>`;
     write(`${lang}/news/index.html`, layout({
       lang, title: `${t(lang, 'latestNews')} · ${BRAND}`, desc: t(lang, 'tagline'),
       canonical: u.news(lang), altFor: (l) => (hasNews(l) ? u.news(l) : u.home(l)), altCodes: NEWS_CODES(), active: 'news', body: newsBody,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(lang, 'latestNews'), inLanguage: lang, url: SITE + u.news(lang) }],
     }));
+    // A story leaves the front of the news hub within hours of being published, and a
+    // page Google cannot reach through a link is a page it has to guess about. The hub
+    // is paged, each page links to the next, and every story stays one or two clicks
+    // from a page that is already in the index.
+    const NEWS_PAGE_SIZE = 200;
+    const newsPageCount = Math.min(20, Math.ceil(feed.length / NEWS_PAGE_SIZE));
+    for (let pg = 2; pg <= newsPageCount; pg++) {
+      const slice = feed.slice((pg - 1) * NEWS_PAGE_SIZE, pg * NEWS_PAGE_SIZE);
+      if (!slice.length) break;
+      const prevHref = pg === 2 ? u.news(lang) : P(`/${lang}/news/page/${pg - 1}/`);
+      const nav = `<p class="muted" style="margin:14px 0"><a href="${prevHref}">← ${esc(lang === 'ar' ? 'الأحدث' : 'Newer')}</a>${pg < newsPageCount ? ` · <a href="${P(`/${lang}/news/page/${pg + 1}/`)}">${esc(lang === 'ar' ? 'أقدم' : 'Older')} →</a>` : ''}</p>`;
+      const body = `<section class="hero"><h1>${esc(t(lang, 'latestNews'))} — ${pg}</h1><p class="muted">${esc(t(lang, 'tagline'))}</p></section>
+${adSlot(lang, 'top')}
+<section class="block">${nav}<div class="news">${newsList(lang, slice, NEWS_PAGE_SIZE)}</div>${nav}</section>`;
+      write(`${lang}/news/page/${pg}/index.html`, layout({
+        lang, title: `${t(lang, 'latestNews')} — ${pg} · ${BRAND}`, desc: t(lang, 'tagline'),
+        canonical: P(`/${lang}/news/page/${pg}/`), altFor: (l) => (hasNews(l) ? P(`/${l}/news/page/${pg}/`) : u.home(l)), altCodes: NEWS_CODES(), active: 'news', body,
+      }));
+    }
 
     // TRANSFERS: the section the window fills. Same items, filtered to the transfer
     // stories, with their status labels carried through.
