@@ -1109,8 +1109,15 @@ async function main() {
     const arabicFirst = lang === 'ar'
       ? (n) => ((n.arNative || edIds.has(n.id)) ? 1 : 0)
       : () => 0;
+    // A story in a sport this edition has no section for never gets an article page
+    // (the article loop below skips it), so listing it on the hub, the home page or the
+    // transfers ticker put a link to a 404 on a page Google crawls: 24 Dec, the news
+    // hub carried 80 such rows from the golf, athletics and NBA feeds. Drop them here,
+    // once, so every list we write only links to a page that exists.
+    const PAGE_SPORTS = new Set(['football', 'general', ...SPORTS_WITH_DATA.map((s) => s.id)]);
     const feed = dedupeNews([...edList, ...newsFor(lang, news)]
       .filter((n) => n && n.id)
+      .filter((n) => n.local || PAGE_SPORTS.has(n.sport || 'football'))
       .sort((a, b) => (arabicFirst(b) - arabicFirst(a))
         || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0)));
     // The hero analysis is a match preview, so it has to be about a match still to
