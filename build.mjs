@@ -2379,15 +2379,26 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
   // never built, and after the news sections were dropped it advertised six dead news
   // URLs per story. Only languages with a written page get the alternate (pageExists
   // above, backed by the same set write() fills).
-  const CHUNK = 400;
-  const chunks = [];
-  for (let i = 0; i < urls.length; i += CHUNK) chunks.push(urls.slice(i, i + CHUNK));
-  chunks.forEach((chunk, n) => {
+  // The child files used to be filled in write order, 400 URLs at a time, so every
+  // build renumbered them: the file Google fetched a minute ago held a different set
+  // of URLs by the time it came back for the next one. A URL now belongs to a file by
+  // a hash of its own path, so sitemap-7.xml always holds the same pages and only
+  // grows. Google can then fetch the children one by one and keep what it read.
+  const SITEMAP_FILES = 32;
+  const bucketOf = (p) => {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < p.length; i++) { h ^= p.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    return h % SITEMAP_FILES;
+  };
+  const buckets = Array.from({ length: SITEMAP_FILES }, () => []);
+  for (const p of urls) buckets[bucketOf(p)].push(p);
+  const chunks = buckets.map((b, i) => ({ i, urls: b })).filter((b) => b.urls.length);
+  chunks.forEach(({ i, urls: chunk }) => {
     const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${chunk.map((p) => `<url><loc>${SITE}${BASE}${p}</loc><lastmod>${LASTMOD.get(`${p.replace(/^\//, '')}index.html`) || new Date().toISOString().slice(0, 10)}</lastmod>${LANGS.filter((L) => pageExists(p.replace(/^\/[a-z]{2}\//, `/${L.code}/`))).map((L) => `<xhtml:link rel="alternate" hreflang="${L.code}" href="${SITE}${BASE}${p.replace(/^\/[a-z]{2}\//, `/${L.code}/`)}"/>`).join('')}</url>`).join('\n')}
 </urlset>`;
-    write(`sitemap-${n + 1}.xml`, body);
+    write(`sitemap-${i + 1}.xml`, body);
   });
   // News sitemap: Google News only reads the last two days, and it wants the
   // publication date and language per story, which the normal sitemap does not carry.
@@ -2411,7 +2422,7 @@ ${newsUrls.map((u2) => `<url><loc>${u2.url}</loc><lastmod>${u2.date.slice(0, 10)
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${chunks.map((_, n) => `<sitemap><loc>${SITE}${BASE}/sitemap-${n + 1}.xml</loc><lastmod>${now.toISOString().slice(0, 10)}</lastmod></sitemap>`).join('\n')}
+${chunks.map(({ i }) => `<sitemap><loc>${SITE}${BASE}/sitemap-${i + 1}.xml</loc><lastmod>${now.toISOString().slice(0, 10)}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>`;
   write('sitemap.xml', sitemap);
   console.log('sitemap: index of', chunks.length, 'files for', urls.length, 'urls');
