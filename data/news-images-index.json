@@ -113,13 +113,29 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-24T20:09:41.389Z",
+  "date": "2026-12-24T20:19:24.762Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hurriyet-tr--ZQAKDYgj5rL9b1F",
+  "title": "Vincenzo Italiano'dan maç sonu transfer itirafı: 'Hemen el atmalıyız'",
+  "source": "Hürriyet",
+  "date": "2026-12-24T20:10:00.000Z",
   "images": {},
   "pin": false
  },
  {
   "id": "gdn-cricket-KSRe3uZKxElIc0AY",
   "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+  "source": "The Guardian",
+  "date": "2026-12-24T20:00:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-ASH8-4d5zuoPLTdw",
+  "title": "Premier League: 10 things to look out for this weekend",
   "source": "The Guardian",
   "date": "2026-12-24T20:00:32.000Z",
   "images": {},
@@ -175,7 +191,7 @@
  },
  {
   "id": "hespress-sport-zro-pyViYPfjP2Lq",
-  "title": "بونو ويامال يلتقيان في لقاء رياضي بدبي",
+  "title": "بونو ويامال في لقاء رياضي بدبي",
   "source": "هسبريس",
   "date": "2026-12-24T19:32:25.000Z",
   "images": {},
@@ -2880,6 +2896,14 @@
  {
   "id": "spiegel-de-GRBe8c48_oEbRMym",
   "title": "Carsten Maschmeyer: Geldspritze für den kriselnden TSV Havelse",
+  "source": "Der Spiegel",
+  "date": "2026-12-24T08:42:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "spiegel-de-CHPb_RILtof58XIS",
+  "title": "Carsten Maschmeyer unterstützt Fußball-Drittligist TSV Havelse mit Geldspritze",
   "source": "Der Spiegel",
   "date": "2026-12-24T08:42:00.000Z",
   "images": {},
@@ -7286,30 +7310,6 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-FlVhXcsmP4MS4wDF",
-  "title": "VÍDEO: presidente da Argentina parece uma criança ao encontrar ídolo do Boca Juniors",
-  "source": "Maisfutebol",
-  "date": "2026-12-23T10:27:51.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-9Vl5dZJDrGmKgIGO",
-  "title": "Xabi Alonso obligé de qualifier Chelsea pour la prochaine Ligue des champions s’il veut rester à Chelsea",
-  "source": "So Foot",
-  "date": "2026-12-23T10:27:51.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-nFSWq08u8UixuQSl",
-  "title": "اشديرة يطارد أرقاما لافتة في بطولة \"السيري B\"",
-  "source": "المنتخب",
-  "date": "2026-12-23T10:25:16.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-KSRe3uZKxElIc0AY",
   "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
   "source": "The Guardian",
@@ -9718,6 +9718,30 @@
   "pin": false
  },
  {
+  "id": "hespress-sport-lzT0VW3Z-YUmvTlF",
+  "title": "ديربي مثير .. الرجاء يخطف فوزا قاتلا من الوداد بثلاثة أهداف لهدفين",
+  "source": "هسبريس",
+  "date": "2026-12-24T20:11:08.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-Jrf9yDyL-8N6P_ET",
+  "title": "غجيميس يزاحم نجوم “الكالتشيو” على جائزة أفضل لاعب في الشهر",
+  "source": "النهار",
+  "date": "2026-12-24T20:05:29.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-HZcNIskNDADQfFmo",
+  "title": "اختتام الطبعة الثانية من كأس الجزائر المدرسية بوهران",
+  "source": "النهار",
+  "date": "2026-12-24T20:04:29.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "ennahar-sport-XH0DLDw8aeDlupm-",
   "title": "منتخب كرة اليد لأقل من 15 سنة يواصل تحضيراته في تربص الشلف",
   "source": "النهار",
@@ -9818,22 +9842,6 @@
   "title": "الجيلاني مدربا جديدا للنادي القنيطري",
   "source": "هسبريس",
   "date": "2026-12-24T18:17:11.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-I1HpU9tRSSwmV2xa",
-  "title": "داربي “سوسطارة والمولودية”.. فتح أبواب ملعب 5 جويلية في هذا الموعد",
-  "source": "النهار",
-  "date": "2026-12-24T18:15:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-5L-Apqv3cdXc7CXA",
-  "title": "حاج موسى يلمّح إلى رحيله هذا الشتاء.. وفينورد أمام قرار مصيري!",
-  "source": "النهار",
-  "date": "2026-12-24T18:08:03.000Z",
   "images": {},
   "pin": false
  },
@@ -10026,14 +10034,6 @@
   "title": "الجامعة تودع رسميا الإسباني خورخي ڤيلدا",
   "source": "المنتخب",
   "date": "2026-12-24T13:03:15.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-fahgC-FuRrOhgZps",
-  "title": "مباشر/ المغرب ابرز مرشح لاستضافة كاس العالم للأندية/شهر على قرار \"الطاس\"..هل وضعت الجامعة شكايتها",
-  "source": "المنتخب",
-  "date": "2026-12-24T12:34:53.000Z",
   "images": {},
   "pin": false
  },
