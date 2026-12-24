@@ -113,7 +113,39 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-24T16:12:01.305Z",
+  "date": "2026-12-24T16:23:09.175Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-n9oPzJLMOVY0-_0P",
+  "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
+  "source": "Football365",
+  "date": "2026-12-24T16:19:40.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hespress-sport-yyxb4Y7gNMI5Vo7x",
+  "title": "حكيمي الـ15 في تصنيف أفضل لاعبي 2026",
+  "source": "هسبريس",
+  "date": "2026-12-24T16:11:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-gvmwjin3GdoI1ZoL",
+  "title": "Nuno Mendes honoré avec une distinction et une fresque à son effigie à Lisbonne",
+  "source": "So Foot",
+  "date": "2026-12-24T16:09:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-lsi4eAmz2smLlDIz",
+  "title": "Il bellissimo Natale di Gattuso: dopo la Supercoppa, feste in famiglia a Marbella. E quella costola rotta...",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-24T16:07:46.000Z",
   "images": {},
   "pin": false
  },
@@ -130,6 +162,14 @@
   "title": "Raphinha, ante un regreso histórico con el Barça",
   "source": "Marca",
   "date": "2026-12-24T16:02:57.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-6MJON8QHH9BDOLfM",
+  "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+  "source": "The Guardian",
+  "date": "2026-12-24T16:00:27.000Z",
   "images": {},
   "pin": false
  },
@@ -194,6 +234,14 @@
   "title": "‘Unfinished business’: Kyle Sinckler to join Saracens from Toulon on one-year deal",
   "source": "The Guardian",
   "date": "2026-12-24T15:42:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-Of5fYqStTqbJ-5VF",
+  "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+  "source": "BBC Sport",
+  "date": "2026-12-24T15:38:55.000Z",
   "images": {},
   "pin": false
  },
@@ -7262,54 +7310,6 @@
   "pin": false
  },
  {
-  "id": "f365-QTUzbWBy2OncAE4G",
-  "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
-  "source": "Football365",
-  "date": "2026-12-23T08:14:22.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-XfODX3L7rGDachHc",
-  "title": "David Sánchez: \"Se elogia exageradamente a Diomande para atizar a Vinicius\"",
-  "source": "Marca",
-  "date": "2026-12-23T08:07:22.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-yeSfTpw9p24BVRBi",
-  "title": "El Atleti, a las puertas de la gloria en Champions y la gran decepción copera",
-  "source": "Marca",
-  "date": "2026-12-23T08:07:18.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-XuauXO2J5aDseHLn",
-  "title": "Así se rodó el vídeo de la renovación de Patri, una gran alegría en el vestuario",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-23T08:04:12.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-IGrj9noioRSaxFZj",
-  "title": "Roma, a sorpresa spunta Dorgu: perché l’esterno può arrivare dal Manchester United",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-23T08:01:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-athletics-tSm0uvVOdtBQjHis",
-  "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
-  "source": "The Guardian",
-  "date": "2026-12-23T08:00:27.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-rugby-Dxf8bEmEwUYr6a0a",
   "title": "Is All Black great Barrett the biggest signing in Prem history?",
   "source": "BBC Sport",
@@ -9718,6 +9718,22 @@
   "pin": false
  },
  {
+  "id": "almountakhab-1SM0O3IW-gVGBq3_",
+  "title": "ليدز يونايتد بدأ مفاوضاته لضم الخنوس",
+  "source": "المنتخب",
+  "date": "2026-12-24T16:17:08.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-aVBKNYQycJWbTcYJ",
+  "title": "بوسبت: “نحرص على وضع المنتخب الوطني في أفضل الظروف تحسبا لبطولة العالم”",
+  "source": "النهار",
+  "date": "2026-12-24T16:13:03.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-yyxb4Y7gNMI5Vo7x",
   "title": "حكيمي الـ15 في تصنيف أفضل لاعبي 2026",
   "source": "هسبريس",
@@ -9767,7 +9783,7 @@
  },
  {
   "id": "ennahar-sport-z8Yk-7KiGSblVyUJ",
-  "title": "“الفاف” تكشف عن المتوجين بالطبعة الثانية لكأس الجزائري المدرسية 2026",
+  "title": "“الفاف” تكشف عن المتوجين بالطبعة الثانية لكأس الجزائر المدرسية 2026",
   "source": "النهار",
   "date": "2026-12-24T14:51:19.000Z",
   "images": {},
@@ -10018,22 +10034,6 @@
   "title": "هييرو يُشيد بعمل المغرب لاستضافة نهائي مونديال 2030 ويُوجه رسالة مباشرة لإسبانيا",
   "source": "المنتخب",
   "date": "2026-12-23T22:16:15.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "cnn-arabic-sport-CmGquyOZ7VqRViww",
-  "title": "أشار لدور رونالدو وماني.. رئيس \"فيفا\" يعلق على فوز النصر بكأس السوبر السعودي",
-  "source": "CNN عربية",
-  "date": "2026-12-23T22:08:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-JebPb6Lrzoj9FRT-",
-  "title": "البطولة الإحترافية 1.. ب10 لاعبين الجيش يسقط اتحاد أمل تزنيت",
-  "source": "المنتخب",
-  "date": "2026-12-23T22:07:52.000Z",
   "images": {},
   "pin": false
  },
