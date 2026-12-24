@@ -113,7 +113,39 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-24T10:08:16.781Z",
+  "date": "2026-12-24T10:16:46.310Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-yH_1OuotebqXPf0f",
+  "title": "Rafael Leão processa pai em dois milhões de euros: \"A justiça vai resolver\"",
+  "source": "Maisfutebol",
+  "date": "2026-12-24T10:14:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-8rL-F0_qZTKLLAul",
+  "title": "\"Tout le monde sait que je me suis fait refaire les cheveux et les dents\", Jürgen Klopp se confie sur sa transformation physique",
+  "source": "RMC Sport",
+  "date": "2026-12-24T10:13:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-siqOhpaJuUGy-slM",
+  "title": "Jürgen Klopp",
+  "source": "RMC Sport",
+  "date": "2026-12-24T10:13:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-qnnjuUo9uK2k5NeA",
+  "title": "Peso, capelli e denti: il restyling di Klopp è completo e lui ci scherza su",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-24T10:08:47.000Z",
   "images": {},
   "pin": false
  },
@@ -122,6 +154,30 @@
   "title": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
   "source": "Marca",
   "date": "2026-12-24T10:04:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-3NPaq_D3aFAsXEjC",
+  "title": "رغبة حيداوي في اللعب لبرشلونة تضغط على أكاديمية محمد السادس",
+  "source": "المنتخب",
+  "date": "2026-12-24T10:04:30.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-ECF2O8o6Iog2LybW",
+  "title": "'Right place for me' - winger Gassama extends Rangers stay",
+  "source": "BBC Sport",
+  "date": "2026-12-24T10:04:16.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-EfHXr4_UPAIYRd5z",
+  "title": "En Liga, une explosion des cas de ruptures des ligaments croisés inquiète",
+  "source": "So Foot",
+  "date": "2026-12-24T10:03:23.000Z",
   "images": {},
   "pin": false
  },
@@ -7254,62 +7310,6 @@
   "pin": false
  },
  {
-  "id": "marca-es-jXIZeU6wxlYvRJXM",
-  "title": "El beso más viral del fútbol español que va camino de los 10 millones de visualizaciones: \"Que gane el Levante\"",
-  "source": "Marca",
-  "date": "2026-12-22T18:06:03.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-ThGSqq06rtlQ43iB",
-  "title": "Lei criada para o Boca Juniors alivia carga fiscal do River para as obras no estádio",
-  "source": "Maisfutebol",
-  "date": "2026-12-22T18:05:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-1CymVPuest5R1Ejk",
-  "title": "INCRÍVEL: pai de Lamine Yamal ganha 60 mil euros na Lotaria de Natal",
-  "source": "Maisfutebol",
-  "date": "2026-12-22T18:04:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-jFNZk7hXi8QrZtqW",
-  "title": "\"Cette condamnation lui permet de reposer en paix\": la famille de Diego Maradona satisfaite des lourdes peines prononcées dans le procès sur sa mort",
-  "source": "RMC Sport",
-  "date": "2026-12-22T18:02:26.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-EdWD8yPJ4qucamsD",
-  "title": "Lazio, sei una meraviglia: la Supercoppa italiana è tua!",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-22T18:01:08.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-DSA-aXe6xjSkW1fp",
-  "title": "Mbappé y su gesto cuando Mourinho le cambió en Riazor",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-22T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-YzuzOzm-wY4NDp9_",
-  "title": "بلايلي وعليلات يقودان الترجي لصدارة الدوري التونسي",
-  "source": "النهار",
-  "date": "2026-12-22T17:59:53.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-nba-GI3mZ3ypQ6v4uUPu",
   "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
   "source": "The Guardian",
@@ -9726,10 +9726,26 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-pSsl5J0_tX5ABIf9",
+  "title": "زياني: “نسعى لتكوين مدربين في المستوى واكتشاف مواهب جديد وتطويرها”",
+  "source": "النهار",
+  "date": "2026-12-24T10:10:51.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-3NPaq_D3aFAsXEjC",
   "title": "رغبة حيداوي في اللعب لبرشلونة تضغط على أكاديمية محمد السادس",
   "source": "المنتخب",
   "date": "2026-12-24T10:04:30.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-0eqy-Hi_qtUYeO4p",
+  "title": "موسر: “اجتماع اللجنة التقنية الوطنية فرصة لتحديد متلطاب الأندية والرابطات”",
+  "source": "النهار",
+  "date": "2026-12-24T10:04:22.000Z",
   "images": {},
   "pin": false
  },
@@ -9970,22 +9986,6 @@
   "title": "وداد تمارة يعود بتعادل ثمين من بركان",
   "source": "هسبريس",
   "date": "2026-12-23T19:01:09.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-lQIsnd_ZVbjcaoLs",
-  "title": "حاج موسى يشعل صراع الميركاتو",
-  "source": "النهار",
-  "date": "2026-12-23T18:56:53.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-0_nUAeoBjccmnRpG",
-  "title": "اللقب الـ38.. رونالدو يقود النصر للتتويج بالسوبر السعودي",
-  "source": "النهار",
-  "date": "2026-12-23T18:46:39.000Z",
   "images": {},
   "pin": false
  },
