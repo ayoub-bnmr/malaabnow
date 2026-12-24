@@ -249,7 +249,7 @@ ${altFor ? alternates(altFor, altCodes) : ''}
 <meta property="og:image" content="${SITE}${BASE}${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${BRAND} — live football scores, fixtures, tables and news">
+<meta property="og:image:alt" content="${esc(BRAND + ' — ' + t(lang, 'tagline'))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${BASE}${ogImage}">
 <meta name="twitter:title" content="${esc(title)}">
@@ -1197,9 +1197,17 @@ ${hasNews(lang) ? `<section class="block two">
   ${adSlot(lang, 'side')}
 </section>`}`;
 
+    // The home title and description said "0 matches today" on a day without matches, and
+    // the description ran the tagline twice ("...football Today's football: 12 matches...").
+    // Both are the first thing a search result shows, so the count only appears when there
+    // is a count, and the tagline is not repeated.
+    const homeTitle = todayList.length
+      ? `${BRAND} · ${t(lang, 'metaHome', todayList.length)}`
+      : `${BRAND} · ${t(lang, 'tagline')}`;
+    const homeDesc = todayList.length ? t(lang, 'metaHome', todayList.length) : t(lang, 'tagline');
     write(`${lang}/index.html`, layout({
-      lang, title: `${BRAND} · ${t(lang, 'metaHome', todayList.length)}`,
-      desc: t(lang, 'tagline') + ' ' + t(lang, 'metaHome', todayList.length),
+      lang, title: homeTitle,
+      desc: homeDesc,
       canonical: u.home(lang), altFor: (l) => u.home(l), active: 'home',
       body: homeBody,
       jsonld: [
