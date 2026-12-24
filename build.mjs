@@ -420,8 +420,35 @@ function teamClose(lang, name) {
   return TEAM_PAGE_SET_UI.has(name) && slug ? '</a>' : '</span>';
 }
 
+// The same story reaches us more than once (two feeds carrying one headline, a desk
+// item repeated by an aggregator). Listing it twice makes the site look broken, so a
+// list keeps the first copy of a headline and drops the rest. Matching is on the
+// headline itself, folded past Arabic diacritics, alef/ya/ta-marbuta variants and
+// punctuation, because the duplicates differ only in those.
+function newsKey(n) {
+  const s = (n.titleTr || n.title || '').toString();
+  const folded = s
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+    .replace(/\u0649/g, '\u064A')
+    .replace(/\u0629/g, '\u0647')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .toLowerCase();
+  return folded || `id:${n.id}`;
+}
+function dedupeNews(items) {
+  const seen = new Set();
+  return items.filter((n) => {
+    const k = newsKey(n);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
 function newsList(lang, items, limit = 8) {
-  return items.slice(0, limit).map((n) => `<article class="nrow">
+  return dedupeNews(items).slice(0, limit).map((n) => `<article class="nrow">
   ${statusBadge(lang, n)}<a href="${u.article(lang, n.id)}"><h3>${esc(n.titleTr || n.title)}</h3></a>
   <p class="muted small">${esc(n.source)} · <time datetime="${esc(n.date)}">${esc(fmtDate(n.date, lang))}</time></p>
 </article>`).join('');
@@ -1082,10 +1109,24 @@ async function main() {
     const arabicFirst = lang === 'ar'
       ? (n) => ((n.arNative || edIds.has(n.id)) ? 1 : 0)
       : () => 0;
-    const feed = [...edList, ...newsFor(lang, news)]
+    const feed = dedupeNews([...edList, ...newsFor(lang, news)]
       .filter((n) => n && n.id)
       .sort((a, b) => (arabicFirst(b) - arabicFirst(a))
-        || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+        || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0)));
+    // The hero analysis is a match preview, so it has to be about a match still to
+    // come: a preview from a week ago sitting at the top of the home page reads as
+    // today's story. Only an editorial whose match starts inside the window below is
+    // shown, soonest first; with none, the block is left out entirely.
+    const HERO_ED_WINDOW_MS = 7 * 24 * 3600 * 1000;
+    const HERO_ED_GRACE_MS = 6 * 3600 * 1000;
+    const heroEd = edList
+      .filter((n) => {
+        const ts = Date.parse(n.date);
+        return Number.isFinite(ts)
+          && ts >= now.getTime() - HERO_ED_GRACE_MS
+          && ts <= now.getTime() + HERO_ED_WINDOW_MS;
+      })
+      .sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0))[0] || null;
     const liveList = todayList.filter((m) => m.state === 'in');
 
     // HOME
@@ -1098,10 +1139,10 @@ async function main() {
   <p class="muted small">${esc(t(lang, 'updated'))}: <time datetime="${now.toISOString()}" data-role="updated">${fmtTime(now.toISOString())}</time> · ${esc(t(lang, 'autoRefresh'))}</p>
 </section>
 ${adSlot(lang, 'top')}
-${edList.length ? `<section class="block analysis">
+${heroEd ? `<section class="block analysis">
   <span class="klabel">${lang === 'ar' ? 'تحليلنا' : 'Our analysis'}</span>
-  <a href="${u.article(lang, edList[0].id)}"><h2>${esc(edList[0].title)}</h2></a>
-  <p class="muted">${esc(edList[0].desc || '')}</p>
+  <a href="${u.article(lang, heroEd.id)}"><h2>${esc(heroEd.title)}</h2></a>
+  <p class="muted">${esc(heroEd.desc || '')}</p>
   <a class="more" href="${u.news(lang)}">${esc(t(lang, 'readMore'))} →</a>
 </section>` : ''}
 <section class="block" id="live">
