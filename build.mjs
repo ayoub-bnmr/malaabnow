@@ -1132,7 +1132,7 @@ async function main() {
     // under its own label and with its date, so it can never be read as an upcoming
     // fixture. Past that window it is dropped rather than presented as news.
     const POST_ED_WINDOW_MS = 21 * 24 * 3600 * 1000;
-    const postEd = heroEd ? null : (edList
+    const postEd = (edList
       .filter((n) => {
         const ts = Date.parse(n.date);
         return Number.isFinite(ts)
