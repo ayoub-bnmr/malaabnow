@@ -1127,6 +1127,19 @@ async function main() {
           && ts <= now.getTime() + HERO_ED_WINDOW_MS;
       })
       .sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0))[0] || null;
+    // A day without matches must not leave the home page with nothing to read. When no
+    // preview is due, the newest analysis of a match already played is shown instead,
+    // under its own label and with its date, so it can never be read as an upcoming
+    // fixture. Past that window it is dropped rather than presented as news.
+    const POST_ED_WINDOW_MS = 21 * 24 * 3600 * 1000;
+    const postEd = heroEd ? null : (edList
+      .filter((n) => {
+        const ts = Date.parse(n.date);
+        return Number.isFinite(ts)
+          && ts < now.getTime() - HERO_ED_GRACE_MS
+          && ts >= now.getTime() - POST_ED_WINDOW_MS;
+      })
+      .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0))[0] || null);
     const liveList = todayList.filter((m) => m.state === 'in');
 
     // HOME
@@ -1143,6 +1156,13 @@ ${heroEd ? `<section class="block analysis">
   <span class="klabel">${lang === 'ar' ? 'تحليلنا' : 'Our analysis'}</span>
   <a href="${u.article(lang, heroEd.id)}"><h2>${esc(heroEd.title)}</h2></a>
   <p class="muted">${esc(heroEd.desc || '')}</p>
+  <a class="more" href="${u.news(lang)}">${esc(t(lang, 'readMore'))} →</a>
+</section>` : ''}
+${postEd ? `<section class="block analysis post">
+  <span class="klabel">${lang === 'ar' ? 'بعد الماتش' : 'After the whistle'}</span>
+  <a href="${u.article(lang, postEd.id)}"><h2>${esc(postEd.title)}</h2></a>
+  <p class="muted">${esc(postEd.desc || '')}</p>
+  <p class="muted small">${lang === 'ar' ? 'الماتش' : 'Match'}: <time datetime="${esc(postEd.date)}">${esc(fmtDate(postEd.date, lang))}</time></p>
   <a class="more" href="${u.news(lang)}">${esc(t(lang, 'readMore'))} →</a>
 </section>` : ''}
 <section class="block" id="live">
