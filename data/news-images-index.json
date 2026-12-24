@@ -102,10 +102,50 @@
   "pin": false
  },
  {
+  "id": "ed-aston-villa-leeds-2026-12-26",
+  "title": "Aston Villa and Leeds meet on Boxing Day with two points between them",
+  "source": "",
+  "date": "2026-12-26T12:30:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-24T09:33:04.639Z",
+  "date": "2026-12-24T09:43:20.714Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-qXnffwwAV1Hf4qYF",
+  "title": "El año de Radu",
+  "source": "Marca",
+  "date": "2026-12-24T09:39:50.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hurriyet-tr-M3lNm7eqsBdLnNhA",
+  "title": "Acun Ilıcalı'dan transfer açıklaması: 'Açgözlü davranmak istemiyorum!'",
+  "source": "Hürriyet",
+  "date": "2026-12-24T09:39:13.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hurriyet-tr-9DB7oJcl9gdr8q29",
+  "title": "Çorum Maçları Gollü Geçiyor, Kocaelispor Çok Formda… İşte Misli’den Günün Tüyoları!",
+  "source": "Hürriyet",
+  "date": "2026-12-24T09:34:09.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-LmqSCYgBeD7f8AUL",
+  "title": "FOTOS: quando a rivalidade também é uma questão de vizinhança",
+  "source": "Maisfutebol",
+  "date": "2026-12-24T09:33:00.000Z",
   "images": {},
   "pin": false
  },
@@ -114,6 +154,14 @@
   "title": "Ornstein reveals Liverpool are ‘working’ to swoop for Real Betis sporting director",
   "source": "Football365",
   "date": "2026-12-24T09:30:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-boxing-ux-GHMGT0V9nAWxe",
+  "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+  "source": "BBC Sport",
+  "date": "2026-12-24T09:29:45.000Z",
   "images": {},
   "pin": false
  },
@@ -134,10 +182,10 @@
   "pin": false
  },
  {
-  "id": "hurriyet-tr-ZlPuzHTkfSXd-mKB",
-  "title": "Fenerbahçe'den Türk futboluna çağrı: Köklü sistem değişikliği zorunludur!",
-  "source": "Hürriyet",
-  "date": "2026-12-24T09:20:49.000Z",
+  "id": "standard-5ve9E_dabTbGOysi",
+  "title": "Arsenal boost as RB Leipzig ‘lower Antonio Nusa asking price’ after transfer meeting",
+  "source": "The Standard",
+  "date": "2026-12-24T09:24:16.000Z",
   "images": {},
   "pin": false
  },
@@ -154,6 +202,14 @@
   "title": "Notre journaliste Christophe Gleizes fait citoyen d’honneur de la ville de Carhaix-Plouguer (Finistère), passera",
   "source": "So Foot",
   "date": "2026-12-24T09:20:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hurriyet-tr-ZlPuzHTkfSXd-mKB",
+  "title": "Fenerbahçe'den Türk futboluna çağrı: Köklü sistem değişikliği zorunludur!",
+  "source": "Hürriyet",
+  "date": "2026-12-24T09:20:00.000Z",
   "images": {},
   "pin": false
  },
@@ -7250,54 +7306,6 @@
   "title": "يوسف حجي في مهمة بأنجلترا بطلب من الناخب الوطني",
   "source": "المنتخب",
   "date": "2026-12-22T17:27:43.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-L3PCoBClB1bb5i_Q",
-  "title": "Los seguidores de Maradona celebran el veredicto del juicio",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-22T17:25:02.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-kLGZwrQC7fQP9sS_",
-  "title": "Futebol feminino e modalidades do Benfica alegram o Natal de dezenas de crianças",
-  "source": "Maisfutebol",
-  "date": "2026-12-22T17:23:53.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-KOiJ0uozmTqBl0dB",
-  "title": "El club ‘fantasma’ que hizo millonaria a la localidad tinerfeña de Tejina",
-  "source": "Marca",
-  "date": "2026-12-22T17:23:27.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-CV1NkzJLvGZKS7gA",
-  "title": "Bernard Bosquier, ancien défenseur des Bleus, de Saint-Etienne et de l'OM, est mort à 84 ans",
-  "source": "RMC Sport",
-  "date": "2026-12-22T17:19:55.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-baHq4ahhC82oDuX-",
-  "title": "Terceiro trimestre de 2026 é o quarto seguido com apostas acima dos 500 ME",
-  "source": "Maisfutebol",
-  "date": "2026-12-22T17:18:50.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ansa-it-pGF8IJLFSQAxFIEa",
-  "title": "Calcio: morto Congiu, l'ultimo numero 11 del Cagliari prima di Gigi Riva",
-  "source": "ANSA",
-  "date": "2026-12-22T17:18:45.000Z",
   "images": {},
   "pin": false
  },
