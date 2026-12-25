@@ -113,7 +113,23 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-25T22:34:04.906Z",
+  "date": "2026-12-25T22:39:47.834Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-crc3n-ZOgIAlIxys",
+  "title": "حين تتقدّم البرمجة على الفاجعة: أين ذهبت القيم الإنسانية؟",
+  "source": "المنتخب",
+  "date": "2026-12-25T22:32:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-IgfBDX3JFqXPd9En",
+  "title": "Roberto De Zerbi issues Tottenham transfer demand with January window fast approaching",
+  "source": "The Standard",
+  "date": "2026-12-25T22:30:58.000Z",
   "images": {},
   "pin": false
  },
@@ -7294,26 +7310,10 @@
   "pin": false
  },
  {
-  "id": "corrieresport-it-Oc72CSHzFDNrSI4S",
-  "title": "Galliani: \"Europei e Mondiali? L'Italia deve pensare in grande\"",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-23T17:40:22.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab--ywKhtgosXVOWoDW",
-  "title": "ميركاطو يناير.. 10 أسود مرشحة لخطف الأضواء(2)",
-  "source": "المنتخب",
-  "date": "2026-12-23T17:39:19.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-rJh3SN8ru0oxN4Xj",
   "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
   "source": "The Guardian",
-  "date": "2026-12-25T22:30:04.000Z",
+  "date": "2026-12-25T22:38:29.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-jP2E6so688kLC1Ig",
+  "title": "حماش يمنح موافقته للإنتقال لـ فياريال",
+  "source": "النهار",
+  "date": "2026-12-25T22:30:56.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "ennahar-sport-6Iv6HVv_BKaYdiny",
   "title": "ندياي:”الفوز في “الداربي” سيمحنا الثقة لما هو قادم”",
   "source": "النهار",
@@ -9742,8 +9750,8 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-caWbQp7k6Etvu9pi",
-  "title": "منتخب كرة اليد يحظى باستقبال رسمي في اليونان تحسبا لمونديال 2027",
+  "id": "ennahar-sport-b2uofVQQCjNmBxNp",
+  "title": "سفيرة الجزائر باليونان تستقبل وفد منتخب كرة اليد قبل انطلاق تربصه التحضيري للمونديال",
   "source": "النهار",
   "date": "2026-12-25T21:38:06.000Z",
   "images": {},
@@ -9863,7 +9871,7 @@
  },
  {
   "id": "almountakhab-EN_LfSo22MRv-c1o",
-  "title": "تخفيض عقوبة إيقاف الوادني لمباراة واحدة",
+  "title": "تخفيض عقوبة إيقاف لوادني لمباراة واحدة",
   "source": "المنتخب",
   "date": "2026-12-25T17:28:18.000Z",
   "images": {},
@@ -9914,14 +9922,6 @@
   "title": "ما سر تراجع سليم الجباري؟",
   "source": "المنتخب",
   "date": "2026-12-25T16:20:38.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-UN5OB3YNtiKdUmbU",
-  "title": "ندياي يكشف تشكيلته الأساسية المعنية بالداربي العاصمي",
-  "source": "النهار",
-  "date": "2026-12-25T16:14:08.000Z",
   "images": {},
   "pin": false
  },
@@ -10050,6 +10050,14 @@
   "title": "كيف اندلعت المشاجرة بين لاعبي إنتر ميلان ولاتسيو في نهائي كأس السوبر؟",
   "source": "CNN عربية",
   "date": "2026-12-22T22:57:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f24-arabic-sport-bg0QD1sOoxCk7Rlx",
+  "title": "في سابقة تاريخية... الجزائري مصطفى براف يتولى رئاسة اتحاد اللجان الأولمبية الوطنية كأول أفريقي",
+  "source": "فرانس 24",
+  "date": "2026-12-08T10:01:44.000Z",
   "images": {},
   "pin": false
  }

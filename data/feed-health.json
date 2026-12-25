@@ -129,6 +129,7 @@
  },
  "2026-12-25": {
   "sky-transfers": 18,
+  "standard": 14,
   "rmc-fr": 30,
   "marca-es": 30,
   "maisfutebol-pt": 18,
@@ -137,7 +138,6 @@
   "ansa-it": 29,
   "corrieresport-it": 29,
   "hurriyet-tr": 6,
-  "standard": 13,
   "guardian": 25,
   "sky": 7,
   "spiegel-de": 20,
@@ -153,6 +153,7 @@
   "hespress-sport": 12,
   "sky-arabic-sport": 6,
   "cnn-arabic-sport": 8,
+  "f24-arabic-sport": 20,
   "gdn-cricket": 20,
   "gdn-nba": 20,
   "gdn-athletics": 20,
