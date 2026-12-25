@@ -1,15 +1,14 @@
 {
  "enabled": true,
  "network": "Adsterra (publisher ayoubbnmr, website ayoub-bnmr.github.io). These are that website's own units. Adsterra registers hosts, not paths, and allows one unit per format and size per website, so MalaabNow shares them with the tech site at the domain root: both sites are his and both pay into the same account. In-page banner and native only; popunder, social bar, smartlink and adult off at unit level.",
- "policy": "No category blocking exists on this network. The owner's rule is enforced by monitoring: a daily creative review loads the pages and records what served. Betting, gambling, alcohol, dating, adult and piracy creative are findings. The native 'side' unit (key 60859f9eec4a3b94f187f1e2bfb1e061) served 'Watch free / Stream in HD' NBA streaming promos on 25 December 2026 and was removed from the build on the owner's instruction that day; the top and mid units stay, and any of those categories appearing in them is pulled the same way.",
+ "policy": "No category blocking exists on this network, and the units cannot be told which language to serve, so the creatives come back in English whatever page they sit on. On the owner's instruction of 25 December 2026 the ads are now isolated by language: the single 728x90/320x50 top unit runs on the English pages only, and no edition in another language carries an ad. The native side unit was pulled the same day because it served 'Watch free / Stream in HD' NBA streaming promos, which the owner treats as piracy. A daily creative review records what served and reports betting, gambling, alcohol, dating, adult and piracy creative the same day.",
  "review_log": "data/ad-review.jsonl",
  "slots": {
-  "top": [
-   "<div class=\"adw ad-728\"><script>atOptions={'key':'12f88a0e06facee5999c736a1d1bcb18','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script></div>",
-   "<div class=\"adw ad-320\"><script>atOptions={'key':'4305c3892e32d455a0583b0ced22617d','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/4305c3892e32d455a0583b0ced22617d\"></script></div>"
-  ],
-  "mid": [
-   "<script>atOptions={'key':'ddde3016dc3adc570a036c7e71e20496','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>"
-  ]
+  "top": {
+   "en": [
+    "<div class=\"adw ad-728\"><script>atOptions={'key':'12f88a0e06facee5999c736a1d1bcb18','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script></div>",
+    "<div class=\"adw ad-320\"><script>atOptions={'key':'4305c3892e32d455a0583b0ced22617d','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/4305c3892e32d455a0583b0ced22617d\"></script></div>"
+   ]
+  }
  }
 }
