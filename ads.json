@@ -1,7 +1,7 @@
 {
- "enabled": true,
+ "enabled": false,
  "network": "Adsterra (publisher ayoubbnmr, website ayoub-bnmr.github.io). These are that website's own units. Adsterra registers hosts, not paths, and allows one unit per format and size per website, so MalaabNow shares them with the tech site at the domain root: both sites are his and both pay into the same account. In-page banner and native only; popunder, social bar, smartlink and adult off at unit level.",
- "policy": "No category blocking exists on this network, and the units cannot be told which language to serve, so the creatives come back in English whatever page they sit on. On the owner's instruction of 25 December 2026 the ads are now isolated by language: the single 728x90/320x50 top unit runs on the English pages only, and no edition in another language carries an ad. The native side unit was pulled the same day because it served 'Watch free / Stream in HD' NBA streaming promos, which the owner treats as piracy. A daily creative review records what served and reports betting, gambling, alcohol, dating, adult and piracy creative the same day.",
+ "policy": "Ads are switched off on 25 December 2026 on the owner's instruction. Adsterra has no category blocking and no language targeting, and the creatives it served included 'Watch free / Stream in HD' NBA streaming promos and a paid-gaming creative ('This is the FUTURE of gaming?'), which the owner treats as piracy and gambling. Gambling, betting, alcohol and adult are a hard line for him, so nothing may be served until a network confirms in writing that those categories are excluded. The slots below are kept as they were for the day that happens; they are not rendered while enabled is false.",
  "review_log": "data/ad-review.jsonl",
  "slots": {
   "top": {
