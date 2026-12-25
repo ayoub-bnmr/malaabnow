@@ -77,8 +77,8 @@ jobs:
         working-directory: src
         continue-on-error: true
         run: |
-          M=$((10#$(date +%M) % 30))
-          if [ "$M" -ge 10 ]; then echo "alboutola: not this run (minute $M)"; exit 0; fi
+          M=$((10#$(date +%M)))
+          if [ "$M" -ge 5 ]; then echo "alboutola: not this run (minute $M)"; exit 0; fi
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
@@ -97,8 +97,8 @@ jobs:
         continue-on-error: true
         if: ${{ github.event_name != 'push' || true }}
         run: |
-          M=$((10#$(date +%M) % 30))
-          if [ "$M" -ge 10 ]; then echo "not this run (minute $M)"; exit 0; fi
+          M=$((10#$(date +%M)))
+          if [ "$M" -ge 5 ]; then echo "not this run (minute $M)"; exit 0; fi
           build_site() {
             SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
             rm -rf /tmp/site3 && mkdir -p /tmp/site3
