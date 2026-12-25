@@ -26,3 +26,18 @@ Sources:
 - mainstream category, no 18+/sexual: https://hilltopads.com/publishers-help/en/articles/9030962-what-is-mainstream-and-non-mainstream-categories
 - category exclusion via the personal manager: https://hilltopads.com/blog/why-hilltopads-is-a-safe-ad-network-for-publishers/
 - no traffic minimum, ownership verification: https://hilltopads.com/publishers-help/en/articles/10851783-what-can-i-monetize-with-hilltopads and https://hilltopads.com/publishers-help/en/articles/6912013-how-to-verify-your-website
+
+### Request to send to the HilltopAds manager (ready, not sent)
+
+"Hello,
+We run malaabnow (https://ayoub-bnmr.github.io/malaabnow/), a football news site in eight languages, and we are setting up our zones on the mainstream category.
+Before we place any ad, we need your written confirmation that the following categories are excluded from our account entirely, on every zone and every format:
+1. Adult / 18+ / sexual
+2. Dating
+3. iGaming / gambling / betting
+4. Alcohol
+These are hard requirements for the site owner, not preferences. If any of them cannot be excluded, please tell us which one, and we will not run ads until it can.
+Please confirm in writing, and note it on our account so it stays in place.
+Thank you."
+
+Decision on 25 December 2026: wait on HilltopAds. The language isolation stays in place, and the owner will be asked for his go-ahead in one sentence once traffic makes ads worth the trouble. Priority in the meantime is traffic, news and Google visibility, not ads.
