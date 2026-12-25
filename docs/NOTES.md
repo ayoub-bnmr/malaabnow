@@ -41,3 +41,11 @@ Please confirm in writing, and note it on our account so it stays in place.
 Thank you."
 
 Decision on 25 December 2026: wait on HilltopAds. The language isolation stays in place, and the owner will be asked for his go-ahead in one sentence once traffic makes ads worth the trouble. Priority in the meantime is traffic, news and Google visibility, not ads.
+
+## Ads switched off (25 December 2026)
+
+On the owner's instruction, every ad unit on MalaabNow is off: ads.json has "enabled": false. The slots are kept in the file, unrendered, for the day a network confirms in writing that adult, dating, gambling/betting and alcohol are excluded.
+
+Why: Adsterra has no category blocking and no language targeting. In one day it served, on this site, the "Watch free / Stream in HD" NBA streaming promos (piracy) and the paid-gaming creative "This is the FUTURE of gaming? CLICK HERE". Its click target is hidden behind the network redirect: the creative's anchor points at digital-network-hub.com/blog, a generic lifestyle blog, and the real landing sits behind bauval.org. Nothing may be served until a clean network exists.
+
+The workflow's ad gate skips itself when ads.json is disabled, so builds keep publishing normally.
