@@ -2438,18 +2438,31 @@ ${chunk.map((p) => `<url><loc>${SITE}${BASE}${p}</loc><lastmod>${LASTMOD.get(`${
   // publication date and language per story, which the normal sitemap does not carry.
   const newsDates = new Map(news.map((n) => [n.id, n.date]));
   const newsCutoff = new Date(now.getTime() - 48 * 3600e3).toISOString();
+  // Google's news sitemap spec requires <news:title> for every entry. Without it the
+  // file is not a valid news sitemap, which is why Search Console kept answering
+  // "Impossible de recuperer le sitemap" while the same bytes served 200 to a plain
+  // fetch. Titles come from the same per-language view the article pages use, so the
+  // sitemap never invents one.
+  const newsTitles = new Map();
+  for (const L of LANGS) {
+    for (const n of newsFor(L.code, news)) newsTitles.set(`${L.code}\u0000${n.id}`, (n.titleTr || n.title || '').toString());
+  }
   const newsUrls = [];
   for (const rel of written) {
     const mm = rel.match(/^([a-z]{2})\/news\/([^/]+)\/index\.html$/);
     if (!mm) continue;
     const d = newsDates.get(mm[2]);
     if (!d || d < newsCutoff) continue;
-    newsUrls.push({ url: `${SITE}${BASE}/${mm[1]}/news/${mm[2]}/`, date: d, lang: mm[1] });
+    newsUrls.push({ url: `${SITE}${BASE}/${mm[1]}/news/${mm[2]}/`, date: d, lang: mm[1], title: newsTitles.get(`${mm[1]}\u0000${mm[2]}`) || '' });
   }
+  // A news sitemap carries at most 1,000 URLs; more than that and the file is rejected
+  // outright. Newest first, so the cap never hides the freshest stories.
+  newsUrls.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  newsUrls.splice(1000);
   if (newsUrls.length) {
     write('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-${newsUrls.map((u2) => `<url><loc>${u2.url}</loc><lastmod>${u2.date.slice(0, 10)}</lastmod><news:news><news:publication><news:name>${BRAND}</news:name><news:language>${u2.lang}</news:language></news:publication><news:publication_date>${u2.date}</news:publication_date></news:news></url>`).join('\n')}
+${newsUrls.map((u2) => `<url><loc>${u2.url}</loc><lastmod>${u2.date.slice(0, 10)}</lastmod><news:news><news:publication><news:name>${BRAND}</news:name><news:language>${u2.lang}</news:language></news:publication><news:publication_date>${u2.date}</news:publication_date><news:title>${esc(u2.title)}</news:title></news:news></url>`).join('\n')}
 </urlset>`);
     console.log('news sitemap:', newsUrls.length, 'urls');
   }
