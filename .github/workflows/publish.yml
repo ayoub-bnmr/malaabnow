@@ -80,9 +80,10 @@ jobs:
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
+          node tools/botola.mjs || echo "botola: skipped (keeping the last table)"
           BASE_PATH=/malaabnow/alboutola SITE_ORIGIN=https://ayoub-bnmr.github.io \
           BRAND="البطولة الآن" SITE_LANGS=ar \
-          SITE_LEAGUES=caf.champions,caf.nations,caf.confed,caf.nations_qual,ksa.1 \
+          SITE_LEAGUES=mar.1,caf.champions,caf.nations,caf.nations_qual,caf.confed,caf.championship,fifa.worldq.caf,ksa.1,eng.1,esp.1,ita.1,ger.1,fra.1,uefa.champions \
           ADS_OFF=1 node build.mjs
           mkdir -p "$GITHUB_WORKSPACE/src/dist/alboutola"
           cp -r dist/. "$GITHUB_WORKSPACE/src/dist/alboutola/"
