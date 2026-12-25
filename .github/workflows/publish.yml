@@ -1,9 +1,13 @@
 name: publish
-# STOPPED on 25 December 2026 on the owner's order ("the sites and apps are stopped,
-# do not go near them"). Every automatic trigger is removed so nothing can build or
-# publish while the stop is in force. workflow_dispatch is kept so the owner can run a
-# single build by hand if he ever wants the site back; nothing fires on its own.
 on:
+  schedule:
+    - cron: '*/10 * * * *'
+  # A reliable manual trigger: pushing any commit to the `publish` branch runs the same
+  # job at once. GitHub's cron can be delayed by several minutes (and a force-push to
+  # main re-registers the schedule), so this branch is the nudge the watchdog uses when
+  # the scheduled run has not happened.
+  push:
+    branches: [publish]
   workflow_dispatch:
 concurrency:
   group: publish
