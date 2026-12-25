@@ -220,6 +220,11 @@ function alternates(relPathFor, codes) {
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}${relPathFor(def)}">`;
 }
 
+// AdSense is switched on by an environment variable, not by a code edit: set
+// ADSENSE_CLIENT=ca-pub-... and every page carries the loader Google verifies the
+// site with. Empty means no AdSense on this build, which is the default.
+const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || '';
+
 function layout({ lang, title, desc, canonical, altFor, altCodes, body, jsonld = [], active = '', bodyClass = '', extraHead = '', ogImage = '/assets/og.png' }) {
   const L = LANGS.find((x) => x.code === lang) || LANGS[0];
   const dir = L.dir;
@@ -260,6 +265,7 @@ ${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : 
 ${hasNews(lang) ? `<link rel="alternate" type="application/rss+xml" title="${BRAND} ${esc(t(lang, 'news'))}" href="${SITE}${P(`/${lang}/rss.xml`)}">` : ''}
 <link rel="stylesheet" href="${BASE}/assets/app.css${ASSET_V}">
 <style>.two{display:grid;grid-template-columns:minmax(0,1fr)}.two>*{min-width:0}@media(min-width:760px){.two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}body{overflow-wrap:break-word}.ad iframe{max-width:100%;border:0}.ad iframe.ad-728{display:none}@media(min-width:760px){.ad iframe.ad-728{display:block}.ad iframe.ad-320{display:none}}</style>
+${ADSENSE_CLIENT ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escAttr(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>` : ''}
 ${extraHead}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>
