@@ -88,6 +88,31 @@ jobs:
           mkdir -p "$GITHUB_WORKSPACE/src/dist/alboutola"
           cp -r dist/. "$GITHUB_WORKSPACE/src/dist/alboutola/"
           echo "second site pages: $(find "$GITHUB_WORKSPACE/src/dist/alboutola" -name '*.html' | wc -l)"
+      # Sites two and three from the same engine. They rebuild on the half hour, not on
+      # every run: three full builds in one job would push the clock past its rhythm.
+      - name: build the other sites (canchalibre, golbrasil)
+        working-directory: src
+        continue-on-error: true
+        if: ${{ github.event_name != 'push' || true }}
+        run: |
+          M=$((10#$(date +%M) % 30))
+          if [ "$M" -ge 10 ]; then echo "not this run (minute $M)"; exit 0; fi
+          build_site() {
+            SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
+            rm -rf /tmp/site3 && mkdir -p /tmp/site3
+            tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site3
+            ( cd /tmp/site3 && BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
+              BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
+              ADS_OFF=1 node tools/botola.mjs >/dev/null 2>&1 || true; \
+              BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
+              BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
+              ADS_OFF=1 node build.mjs )
+            mkdir -p "$GITHUB_WORKSPACE/src/dist/$SLUG"
+            cp -r /tmp/site3/dist/. "$GITHUB_WORKSPACE/src/dist/$SLUG/"
+            echo "$SLUG pages: $(find "$GITHUB_WORKSPACE/src/dist/$SLUG" -name '*.html' | wc -l)"
+          }
+          build_site canchalibre "Cancha Libre" es "mex.1,arg.1,bra.1,usa.1,conmebol.libertadores,conmebol.sudamericana,conmebol.america,esp.1,concacaf.champions,concacaf.gold"
+          build_site golbrasil "Gol Brasil" pt "bra.1,por.1,conmebol.libertadores,conmebol.sudamericana,conmebol.america,fifa.cwc"
       - name: publish to main
         working-directory: src
         run: |
