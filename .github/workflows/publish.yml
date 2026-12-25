@@ -86,7 +86,7 @@ jobs:
           BASE_PATH=/malaabnow/alboutola SITE_ORIGIN=https://ayoub-bnmr.github.io \
           BRAND="البطولة الآن" SITE_LANGS=ar \
           SITE_LEAGUES=mar.1,caf.champions,caf.nations,caf.nations_qual,caf.confed,caf.championship,fifa.worldq.caf,ksa.1,eng.1,esp.1,ita.1,ger.1,fra.1,uefa.champions \
-          ADS_OFF=1 node build.mjs
+          node build.mjs
           mkdir -p "$GITHUB_WORKSPACE/src/dist/alboutola"
           cp -r dist/. "$GITHUB_WORKSPACE/src/dist/alboutola/"
           echo "second site pages: $(find "$GITHUB_WORKSPACE/src/dist/alboutola" -name '*.html' | wc -l)"
@@ -105,10 +105,10 @@ jobs:
             tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site3
             ( cd /tmp/site3 && BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
               BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
-              ADS_OFF=1 node tools/botola.mjs >/dev/null 2>&1 || true; \
+              node tools/botola.mjs >/dev/null 2>&1 || true; \
               BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
               BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
-              ADS_OFF=1 node build.mjs )
+              node build.mjs )
             mkdir -p "$GITHUB_WORKSPACE/src/dist/$SLUG"
             cp -r /tmp/site3/dist/. "$GITHUB_WORKSPACE/src/dist/$SLUG/"
             echo "$SLUG pages: $(find "$GITHUB_WORKSPACE/src/dist/$SLUG" -name '*.html' | wc -l)"
