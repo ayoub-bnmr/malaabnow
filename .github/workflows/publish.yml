@@ -77,6 +77,8 @@ jobs:
         working-directory: src
         continue-on-error: true
         run: |
+          M=$((10#$(date +%M) % 30))
+          if [ "$M" -ge 10 ]; then echo "alboutola: not this run (minute $M)"; exit 0; fi
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
