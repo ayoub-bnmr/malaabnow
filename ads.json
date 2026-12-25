@@ -1,7 +1,7 @@
 {
  "enabled": true,
  "network": "Adsterra (publisher ayoubbnmr, website ayoub-bnmr.github.io). These are that website's own units. Adsterra registers hosts, not paths, and allows one unit per format and size per website, so MalaabNow shares them with the tech site at the domain root: both sites are his and both pay into the same account. In-page banner and native only; popunder, social bar, smartlink and adult off at unit level.",
- "policy": "No category blocking exists on this network. The owner's rule is enforced by monitoring: a daily creative review loads the pages, records what served, and pulls any placement that shows betting, gambling, alcohol, dating or adult creative.",
+ "policy": "No category blocking exists on this network. The owner's rule is enforced by monitoring: a daily creative review loads the pages and records what served. Betting, gambling, alcohol, dating, adult and piracy creative are findings. The native 'side' unit (key 60859f9eec4a3b94f187f1e2bfb1e061) served 'Watch free / Stream in HD' NBA streaming promos on 25 December 2026 and was removed from the build on the owner's instruction that day; the top and mid units stay, and any of those categories appearing in them is pulled the same way.",
  "review_log": "data/ad-review.jsonl",
  "slots": {
   "top": [
@@ -10,9 +10,6 @@
   ],
   "mid": [
    "<script>atOptions={'key':'ddde3016dc3adc570a036c7e71e20496','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>"
-  ],
-  "side": [
-   "<script async fetchpriority='high' data-cfasync='false' src='https://bauval.org/21/60859f9eec4a3b94f187f1e2bfb1e061'></script><div id='container-60859f9eec4a3b94f187f1e2bfb1e061'></div>"
   ]
  }
 }
