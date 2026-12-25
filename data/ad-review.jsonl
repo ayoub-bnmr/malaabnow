@@ -62,3 +62,9 @@
 {"at": "2026-12-25T09:24:00+00:00", "page": "/ar/date/2026-12-25/", "slot": "mid", "brand": "unfilled", "verdict": "blank"}
 {"at": "2026-12-25T09:24:00+00:00", "page": "/ar/news/ed-aston-villa-leeds-2026-12-26/", "slot": "top", "brand": "unfilled", "verdict": "blank"}
 {"at": "2026-12-25T09:24:00+00:00", "page": "/ar/news/ed-aston-villa-leeds-2026-12-26/", "slot": "mid", "brand": "unfilled", "verdict": "blank"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/ar/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/en/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/ar/match/401878731/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/ar/league/eng.1/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/ar/date/2026-12-25/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"at": "2026-12-25T17:09:00+00:00", "page": "/ar/news/ed-aston-villa-leeds-2026-12-26/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
