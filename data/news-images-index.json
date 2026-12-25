@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-24T23:47:12.719Z",
+  "date": "2026-12-24T23:59:25.895Z",
   "images": {},
   "pin": false
  },
@@ -1951,7 +1951,7 @@
  },
  {
   "id": "sofoot-fr-zE6G6v_9kZb8vZL5",
-  "title": "Joey Barton va passer Noël en prison à l’isolement après la découverte d’un téléphone et du cannabis dans sa cellule",
+  "title": "Joey Barton va passer Noël en prison à l’isolement après la découverte d’un téléphone et de cannabis dans sa cellule",
   "source": "So Foot",
   "date": "2026-12-24T12:10:39.000Z",
   "images": {},
@@ -2207,7 +2207,7 @@
  },
  {
   "id": "sofoot-fr-na_ZgBesMu5szFCT",
-  "title": "Russell Hoult, ancien grand gardien de West Bromwich Albion est décédé",
+  "title": "Russell Hoult, ancien grand gardien de West Bromwich Albion, est décédé",
   "source": "So Foot",
   "date": "2026-12-24T11:34:04.000Z",
   "images": {},
@@ -7310,6 +7310,14 @@
   "pin": false
  },
  {
+  "id": "bbc-boxing-GTHnT7Be1ma8i9PX",
+  "title": "Paul knocked out before farcical KSI confrontation",
+  "source": "BBC Sport",
+  "date": "2026-12-24T23:52:31.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "gdn-boxing-sS4eAExUEOD0frLo",
   "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
   "source": "The Guardian",
@@ -7546,14 +7554,6 @@
   "title": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
   "source": "The Guardian",
   "date": "2026-12-12T09:18:27.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-boxing-0qr8t-2NBq3srN3p",
-  "title": "Emotional Joshua reflects on beating Fury",
-  "source": "BBC Sport",
-  "date": "2026-12-12T09:12:19.000Z",
   "images": {},
   "pin": false
  },
