@@ -69,6 +69,24 @@ jobs:
           node tools/pwa/pwa-build.mjs dist /malaabnow
           python3 tools/og.py --manifest dist/og-manifest.json --out dist/assets/og || echo "og cards skipped"
           node tools/pwa-check.mjs local
+      # A second site from the same engine: one language, its own leagues, its own
+      # brand, published at /alboutola/ under this domain. It builds in a copy of the
+      # tree so its data and news store never touch MalaabNow's, and a failure here
+      # must never stop the main site from publishing.
+      - name: build the second site (alboutola)
+        working-directory: src
+        continue-on-error: true
+        run: |
+          rm -rf /tmp/site2 && mkdir -p /tmp/site2
+          tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
+          cd /tmp/site2
+          BASE_PATH=/malaabnow/alboutola SITE_ORIGIN=https://ayoub-bnmr.github.io \
+          BRAND="البطولة الآن" SITE_LANGS=ar \
+          SITE_LEAGUES=caf.champions,caf.nations,caf.confed,caf.nations_qual,ksa.1 \
+          ADS_OFF=1 node build.mjs
+          mkdir -p "$GITHUB_WORKSPACE/src/dist/alboutola"
+          cp -r dist/. "$GITHUB_WORKSPACE/src/dist/alboutola/"
+          echo "second site pages: $(find "$GITHUB_WORKSPACE/src/dist/alboutola" -name '*.html' | wc -l)"
       - name: publish to main
         working-directory: src
         run: |
