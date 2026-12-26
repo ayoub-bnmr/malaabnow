@@ -113,7 +113,39 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T08:28:08.316Z",
+  "date": "2026-12-26T08:38:41.122Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-d4dJkEEiZMyxN4m9",
+  "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
+  "source": "The Standard",
+  "date": "2026-12-26T08:32:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sky-transfers-AvM1Y59tkQbyBLIp",
+  "title": "Spurs latest: We will spend money in January, says De Zerbi",
+  "source": "Sky Sports",
+  "date": "2026-12-26T08:28:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-6ZJJko7p6merWNmq",
+  "title": "Why Donnarumma is struggling - and what Man City should do",
+  "source": "BBC Sport",
+  "date": "2026-12-26T08:28:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-F-ap0uS-iyMqo0Zi",
+  "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+  "source": "BBC Sport",
+  "date": "2026-12-26T08:27:40.000Z",
   "images": {},
   "pin": false
  },
@@ -162,14 +194,6 @@
   "title": "Le ballon Adidas Tango 78 de Diego Maradona se retrouve dans « Harry Potter »",
   "source": "So Foot",
   "date": "2026-12-26T08:14:07.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-d4dJkEEiZMyxN4m9",
-  "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
-  "source": "The Standard",
-  "date": "2026-12-26T08:12:01.000Z",
   "images": {},
   "pin": false
  },
@@ -4494,14 +4518,6 @@
   "pin": false
  },
  {
-  "id": "sky-transfers-AvM1Y59tkQbyBLIp",
-  "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-  "source": "Sky Sports",
-  "date": "2026-12-24T13:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-dJWg3jf0dafb15Rz",
   "title": "Barry to remain with England as Ipswich move off",
   "source": "BBC Sport",
@@ -7294,26 +7310,10 @@
   "pin": false
  },
  {
-  "id": "almountakhab-Wk6aXWIAwdXp8w6I",
-  "title": "ثلاثي مغربي يقتحم لائحة \"فوربس\" لعام 2026",
-  "source": "المنتخب",
-  "date": "2026-12-23T19:57:34.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-f522jJM4lu83B8v9",
-  "title": "VÍDEO: Lourosa cai em Portimão e falha a liderança isolada",
-  "source": "Maisfutebol",
-  "date": "2026-12-23T19:55:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-KcNL89NGKeSGwQie",
   "title": "South Africa v England: second men’s cricket Test, day one – live",
   "source": "The Guardian",
-  "date": "2026-12-26T08:25:50.000Z",
+  "date": "2026-12-26T08:38:13.000Z",
   "images": {},
   "pin": false
  },
@@ -9718,6 +9718,14 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-GfjDqCVpOiW7Vw0p",
+  "title": "بطولة شمال إفريقيا لرفع الأثقال.. الجزائر ترفع رصيدها إلى 20 ميدالية",
+  "source": "النهار",
+  "date": "2026-12-26T08:34:04.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-gcBxze8Q4yp33PQg",
   "title": "عريضة تواجه ضغوط نهائي المونديال",
   "source": "هسبريس",
@@ -9782,8 +9790,8 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-6Iv6HVv_BKaYdiny",
-  "title": "ندياي:”الفوز في “الداربي” سيمحنا الثقة لما هو قادم”",
+  "id": "ennahar-sport-qyzKTO53OVnV8X79",
+  "title": "ندياي:”الفوز في “الداربي” سيمنحنا الثقة لما هو قادم”",
   "source": "النهار",
   "date": "2026-12-25T22:09:29.000Z",
   "images": {},
@@ -10026,14 +10034,6 @@
   "title": "لاعبو الرجاء يتنازلون عن منحة الديربي لعائلة الراحل هلال الفردوسي",
   "source": "المنتخب",
   "date": "2026-12-25T13:05:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-HciHQOKFDjHlePG3",
-  "title": "حدث السنة .. الفوتصال المغربي لا يفارق عرش إفريقيا",
-  "source": "المنتخب",
-  "date": "2026-12-25T13:02:21.000Z",
   "images": {},
   "pin": false
  },
