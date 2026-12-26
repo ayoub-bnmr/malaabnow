@@ -172,20 +172,20 @@
  },
  "2026-12-26": {
   "sky-transfers": 20,
-  "f365": 6,
+  "sky": 3,
+  "md-es": 30,
   "marca-es": 30,
+  "f365": 6,
   "hurriyet-tr": 9,
-  "sport1-de": 10,
   "guardian": 25,
   "corrieresport-it": 29,
-  "md-es": 30,
+  "sport1-de": 10,
   "rmc-fr": 30,
   "standard": 17,
   "bbc": 22,
   "sofoot-fr": 30,
   "maisfutebol-pt": 18,
   "ansa-it": 29,
-  "sky": 2,
   "spiegel-de": 20,
   "marca": 23,
   "bbc-gossip": 24,
@@ -198,6 +198,7 @@
   "cnn-arabic-sport": 8,
   "f24-arabic-sport": 20,
   "gdn-cricket": 20,
+  "bbc-f1": 24,
   "bbc-boxing": 22,
   "gdn-boxing": 20,
   "gdn-nba": 20,
@@ -210,7 +211,6 @@
   "gdn-golf": 20,
   "bbc-golf": 25,
   "bbc-basketball": 17,
-  "bbc-athletics": 24,
-  "bbc-f1": 24
+  "bbc-athletics": 24
  }
 }
