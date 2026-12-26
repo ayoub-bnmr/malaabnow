@@ -16145,6 +16145,141 @@
     }
    ]
   },
+  "5786": {
+   "name": "KV Kortrijk",
+   "league": "bel.1",
+   "fetchedAt": "2026-12-26T17:28:33.318Z",
+   "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Cercle Brugge KSV",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-20T15:00Z",
+     "opponent": "Sint-Truidense",
+     "home": false,
+     "gf": 1,
+     "ga": 5,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponent": "Lommel SK",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-27T19:45Z",
+     "opponent": "Oud-Heverlee Leuven",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-22T15:00Z",
+     "opponent": "Union St.-Gilloise",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-08T15:00Z",
+     "opponent": "KAA Gent",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-04T19:30Z",
+     "opponent": "KV Mechelen",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-31T17:15Z",
+     "opponent": "Standard Liege",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-10T18:45Z",
+     "opponent": "Racing Genk",
+     "home": false,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-20T17:15Z",
+     "opponent": "Waasland-Beveren",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-13T17:15Z",
+     "opponent": "RAAL La Louvière",
+     "home": false,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-06T14:00Z",
+     "opponent": "Zulte-Waregem",
+     "home": true,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-03T18:30Z",
+     "opponent": "Anderlecht",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-29T16:15Z",
+     "opponent": "Royal Charleroi SC",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-15T16:15Z",
+     "opponent": "Antwerp",
+     "home": true,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-07T18:45Z",
+     "opponent": "Club Brugge",
+     "home": false,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    }
+   ]
+  },
   "6790": {
    "name": "Atromitos",
    "league": "gre.1",
@@ -22634,5 +22769,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T17:16:54.785Z"
+ "updatedAt": "2026-12-26T17:28:33.667Z"
 }
