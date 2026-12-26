@@ -7078,8 +7078,16 @@
   "306": {
    "name": "Hull City",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:10.291Z",
+   "fetchedAt": "2026-12-26T19:44:13.110Z",
    "matches": [
+    {
+     "date": "2026-12-26T17:30Z",
+     "opponent": "Liverpool",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Manchester City",
@@ -8468,8 +8476,16 @@
   "364": {
    "name": "Liverpool",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:10.693Z",
+   "fetchedAt": "2026-12-26T19:44:13.525Z",
    "matches": [
+    {
+     "date": "2026-12-26T17:30Z",
+     "opponent": "Hull City",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T17:30Z",
      "opponent": "Tottenham Hotspur",
@@ -22785,5 +22801,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T19:33:27.593Z"
+ "updatedAt": "2026-12-26T19:44:13.876Z"
 }

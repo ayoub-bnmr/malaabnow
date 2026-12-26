@@ -1837,3 +1837,4 @@
 {"key":"2026-12-26|US Avellino|Juve Stabia","date":"2026-12-26T16:15Z","home":"US Avellino","away":"Juve Stabia","hs":"6","as":"0","competition":"ita.2","source":"match-archive","fetchedAt":"2026-12-26T18:10:51.655Z","id":"401899478"}
 {"key":"2026-12-26|OH Leuven|KVC Westerlo","date":"2026-12-26T17:15Z","home":"OH Leuven","away":"KVC Westerlo","hs":"0","as":"0","competition":"bel.1","source":"match-archive","fetchedAt":"2026-12-26T19:13:30.057Z","id":"401878902"}
 {"key":"2026-12-26|Oud-Heverlee Leuven|KVC Westerlo","date":"2026-12-26T17:15Z","home":"Oud-Heverlee Leuven","away":"KVC Westerlo","hs":"0","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-26T19:20:25.947Z"}
+{"key":"2026-12-26|Hull City|Liverpool","date":"2026-12-26T17:30Z","home":"Hull City","away":"Liverpool","hs":"1","as":"1","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-26T19:34:19.647Z","id":"401878733"}
