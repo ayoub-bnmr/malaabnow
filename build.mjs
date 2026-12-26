@@ -2218,6 +2218,44 @@ ${adSlot(lang, 'top')}
       }));
     }
 
+    // AFFILIATE — AliExpress links generated in the Partner Hub (tracking ID "malaabnow",
+    // ship to Morocco). A block appears only when the story's own title mentions the thing
+    // being sold, so a keeper story offers gloves and a transfer story offers nothing.
+    // Never more than three links, and every one is labelled as an affiliate link.
+    const AFFILIATE = [
+      { url: 'https://s.click.aliexpress.com/e/_caX3HB5e', kw: ['حارس', 'حراس', 'goalkeeper', 'keeper', 'gardien', 'portiere'],
+        t: { ar: 'قفازات حارس المرمى (لاتكس 4 مم)', fr: 'Gants de gardien (latex 4 mm)', en: 'Goalkeeper gloves (4 mm latex)' } },
+      { url: 'https://s.click.aliexpress.com/e/_casFBiUY', kw: ['حذاء', 'أحذية', 'boots', 'chaussures', 'crampons', 'cleats'],
+        t: { ar: 'أحذية كرة القدم KELME للعشب الاصطناعي', fr: 'Chaussures de foot KELME (gazon synthétique)', en: 'KELME football boots (artificial grass)' } },
+      { url: 'https://s.click.aliexpress.com/e/_cacKwlqC', kw: ['حذاء', 'أحذية', 'boots', 'chaussures', 'crampons', 'cleats'],
+        t: { ar: 'أحذية كرة القدم FG/TF خفيفة', fr: 'Chaussures de foot FG/TF légères', en: 'Lightweight FG/TF football boots' } },
+      { url: 'https://s.click.aliexpress.com/e/_caYme4ti', kw: ['تدريب', 'تداريب', 'training', 'entrainement'],
+        t: { ar: 'سترات التدريب (6 أو 12 قطعة)', fr: "Chasubles d'entraînement (6/12)", en: 'Training bibs (6/12 pack)' } },
+      { url: 'https://s.click.aliexpress.com/e/_bRsRvVPS', kw: ['تدريب', 'تداريب', 'training', 'entrainement'],
+        t: { ar: 'كرة قدم مقاس 5 للمباريات والتداريب', fr: 'Ballon de foot taille 5 (match et entraînement)', en: 'Size 5 football (match and training)' } },
+      { url: 'https://s.click.aliexpress.com/e/_cagd2FEC', kw: ['جوارب', 'chaussettes', 'socks'],
+        t: { ar: 'جوارب كرة القدم المانعة للانزلاق', fr: 'Chaussettes de foot antidérapantes', en: 'Anti-slip football socks' } },
+    ];
+    const affiliateBlock = (lang, title) => {
+      const norm = (x) => (x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const t0 = norm(title);
+      // No shop block under a story about someone hurt, ill or dead: the match between the
+      // headline and the thing being sold is real, but the timing is not.
+      const SOMBRE = ['اصابة', 'إصابة', 'اغماء', 'إغماء', 'وفاة', 'توفي', 'مرض', 'الم', 'ألم', 'مستشفى', 'ازمة', 'أزمة',
+        'injury', 'injured', 'ill', 'illness', 'hospital', 'died', 'death', 'dies', 'blessure', 'blesse', 'maladie', 'deces', 'deces', 'hopital'];
+      if (SOMBRE.some((w) => t0.includes(norm(w)))) return '';
+      const hits = AFFILIATE.filter((a) => a.kw.some((k) => t0.includes(norm(k)))).slice(0, 3);
+      if (!hits.length) return '';
+      const head = ({ ar: 'تجهيز الكرة', fr: 'Équipement de foot', en: 'Football kit' })[lang] || 'Football kit';
+      const note = ({
+        ar: 'روابط تابعة: إذا اشتريت عبر هذه الروابط يحصل الموقع على عمولة صغيرة، دون أي زيادة في السعر عندك.',
+        fr: "Liens d'affiliation : si vous achetez via ces liens, le site perçoit une petite commission, sans surcoût pour vous.",
+        en: 'Affiliate links: if you buy through them, the site earns a small commission at no extra cost to you.',
+      })[lang] || 'Affiliate links.';
+      const items = hits.map((a) => `<li><a href="${escAttr(a.url)}" rel="nofollow sponsored noopener" target="_blank">${esc(a.t[lang] || a.t.en)}</a></li>`).join('');
+      return `<section class="block aff"><h2>${esc(head)}</h2><ul class="leagues">${items}</ul><p class="muted small">${esc(note)}</p></section>`;
+    };
+
     // A story in a sport this edition has no section for gets an article page that
     // nothing on the site can link to: golf was the case, 189 such pages sat with zero
     // inbound links. No section, no page.
@@ -2254,6 +2292,7 @@ ${(() => {
   const hits = PLAYER_PAGES.filter((r) => wordRe(deaccent(r.p.name)).test(deaccent(title))).slice(0, 6);
   return hits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'اللاعبون في الخبر' : 'Players in this story')}</h2><ul class="leagues">${hits.map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a></li>`).join('')}</ul></section>` : '';
 })()}
+${affiliateBlock(lang, title)}
 ${(() => {
   const rel = feed.filter((x) => x.id !== n.id).map((x) => {
     const xTitle = x.tr?.[lang] || x.title;
