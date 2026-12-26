@@ -77,8 +77,10 @@ jobs:
         working-directory: src
         continue-on-error: true
         run: |
-          M=$((10#$(date +%M)))
-          if [ "$M" -ge 5 ]; then echo "alboutola: not this run (minute $M)"; exit 0; fi
+          # Once a day only (06:00 UTC). A full rebuild of this site takes long enough
+          # to hold the publish queue behind it, and the main site must never wait on it.
+          M=$((10#$(date +%M))); H=$((10#$(date +%H)))
+          if [ "$M" -ge 5 ] || [ "$H" -ne 6 ]; then echo "alboutola: not this run (minute $M hour $H)"; exit 0; fi
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
@@ -97,8 +99,9 @@ jobs:
         continue-on-error: true
         if: ${{ github.event_name != 'push' || true }}
         run: |
-          M=$((10#$(date +%M)))
-          if [ "$M" -ge 5 ]; then echo "not this run (minute $M)"; exit 0; fi
+          # Once a day only (07:00 UTC), after the second site, for the same reason.
+          M=$((10#$(date +%M))); H=$((10#$(date +%H)))
+          if [ "$M" -ge 5 ] || [ "$H" -ne 7 ]; then echo "not this run (minute $M hour $H)"; exit 0; fi
           build_site() {
             SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
             rm -rf /tmp/site3 && mkdir -p /tmp/site3
