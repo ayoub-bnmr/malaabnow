@@ -173,8 +173,8 @@
  "2026-12-26": {
   "sky-transfers": 20,
   "sky": 10,
-  "rmc-fr": 30,
   "standard": 19,
+  "rmc-fr": 30,
   "marca-es": 30,
   "guardian": 25,
   "sofoot-fr": 29,
@@ -193,6 +193,7 @@
   "fotomac-tr": 30,
   "almountakhab": 29,
   "cnn-arabic-sport": 8,
+  "hespress-sport": 12,
   "ennahar-sport": 10,
   "sky-arabic-sport": 4,
   "f24-arabic-sport": 20,
