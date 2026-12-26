@@ -1,7 +1,7 @@
 {
- "at": "2026-12-26T10:41:21.675Z",
+ "at": "2026-12-26T10:53:41.746Z",
  "ok": 95,
- "bad": 11,
+ "bad": 12,
  "matches": {
   "401874777": {
    "ok": true,
@@ -408,6 +408,15 @@
   "401888363": {
    "ok": true,
    "problems": []
+  },
+  "401892116": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "German Ferreyra not in the Newcastle Jets squad"
+    }
+   ]
   },
   "401892117": {
    "ok": true,
