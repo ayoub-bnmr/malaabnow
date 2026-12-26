@@ -1838,3 +1838,4 @@
 {"key":"2026-12-26|OH Leuven|KVC Westerlo","date":"2026-12-26T17:15Z","home":"OH Leuven","away":"KVC Westerlo","hs":"0","as":"0","competition":"bel.1","source":"match-archive","fetchedAt":"2026-12-26T19:13:30.057Z","id":"401878902"}
 {"key":"2026-12-26|Oud-Heverlee Leuven|KVC Westerlo","date":"2026-12-26T17:15Z","home":"Oud-Heverlee Leuven","away":"KVC Westerlo","hs":"0","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-26T19:20:25.947Z"}
 {"key":"2026-12-26|Hull City|Liverpool","date":"2026-12-26T17:30Z","home":"Hull City","away":"Liverpool","hs":"1","as":"1","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-26T19:34:19.647Z","id":"401878733"}
+{"key":"2026-12-26|Kilmarnock|Rangers","date":"2026-12-26T17:45Z","home":"Kilmarnock","away":"Rangers","hs":"1","as":"4","competition":"sco.1","source":"match-archive","fetchedAt":"2026-12-26T19:45:06.727Z","id":"401878298"}

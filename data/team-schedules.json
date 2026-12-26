@@ -6307,8 +6307,16 @@
   "260": {
    "name": "Kilmarnock",
    "league": "sco.1",
-   "fetchedAt": "2026-12-20T11:14:03.991Z",
+   "fetchedAt": "2026-12-26T19:54:15.222Z",
    "matches": [
+    {
+     "date": "2026-12-26T17:45Z",
+     "opponent": "Rangers",
+     "home": true,
+     "gf": 1,
+     "ga": 4,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Dundee United",
@@ -22801,5 +22809,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T19:44:13.876Z"
+ "updatedAt": "2026-12-26T19:54:15.572Z"
 }
