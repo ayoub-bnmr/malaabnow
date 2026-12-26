@@ -149,8 +149,15 @@ jobs:
           done
           git add -A
           git commit -qm "MalaabNow build $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main
-          echo "pushed $(find . -name '*.html' | wc -l) pages"
+          # A force-push to main can lose a race with another run and fail on the ref lock.
+          # That failure used to leave the site on an old build, so retry it with backoff.
+          for i in 1 2 3; do
+            if git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main; then
+              echo "pushed $(find . -name '*.html' | wc -l) pages"; break
+            fi
+            echo "push to main failed (attempt $i), retrying"; sleep $((i*10))
+            [ "$i" = "3" ] && { echo "push to main failed three times"; exit 1; }
+          done
       # IndexNow tells Bing, Yandex, Naver and Seznam about the pages this build added,
       # within minutes instead of whenever they next crawl. Only URLs not submitted
       # before, capped at 500 a run, and silent when a build adds nothing: resending the
