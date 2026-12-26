@@ -499,6 +499,15 @@ function newsFor(lang, all) {
     return keep.sort((a, b) => (b.arNative ? 1 : 0) - (a.arNative ? 1 : 0)
       || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
   }
+  if (lang === 'fr') {
+    // Owner's instruction, 26 Dec: every story that appears in English must also
+    // appear in French. A French desk story keeps its own headline and comes first;
+    // English stories follow once their French headline has been translated.
+    const keep = all.filter((n) => (n.nativeLang === 'fr' ? true : !n.arNative && !n.nativeLang && trOk(lang, n.title, n.tr?.fr)))
+      .map((n) => ({ ...n, titleTr: n.nativeLang === 'fr' ? n.title : n.tr.fr }));
+    return keep.sort((a, b) => (b.nativeLang === 'fr' ? 1 : 0) - (a.nativeLang === 'fr' ? 1 : 0)
+      || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+  }
   if (!NATIVE_NEWS_LANGS.has(lang)) {
     // the edition's own desks wrote these; they are never translated
     return all.filter((n) => n.nativeLang === lang).map((n) => ({ ...n, titleTr: n.title }));
@@ -747,7 +756,11 @@ async function main() {
   // translate headlines (cached; budget-limited per run)
   // Arabic only: the routing sends Moroccan readers there and it must stay alive,
   // while English remains the language the site publishes in
-  for (const L of (TRANSLATE_ON ? LANGS : LANGS.filter((x) => x.code === 'ar'))) {
+  // Arabic and French both carry the English feed: the owner asked for every story in
+  // Arabic, French and English together. The allowance is small, so each build spends
+  // its slice on the newest untranslated story, which is the one a reader is looking for.
+  const NEWS_TRANSLATE_LANGS = ['ar', 'fr'];
+  for (const L of (TRANSLATE_ON ? LANGS : LANGS.filter((x) => NEWS_TRANSLATE_LANGS.includes(x.code)))) {
     // Only English headlines are translated. A story written by a French or Spanish
     // desk is already in its language, and sending it through the translator would
     // spend the allowance and could put it on the wrong edition.
@@ -760,7 +773,7 @@ async function main() {
     // daily allowance; every other edition still gets enough per build to keep moving.
     // one new Arabic story per build spreads the day's allowance over the whole day
     // instead of spending it by breakfast and freezing the edition again
-    const budget = L.code === 'ar' ? 1 : 5;
+    const budget = (L.code === 'ar' || L.code === 'fr') ? 1 : 5;
     const tr = await translateMany(texts, L.code, budget, L.code === 'ar' ? 95 : 0);
     trIdx.forEach((i, k) => {
       const n = news[i];
