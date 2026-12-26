@@ -113,7 +113,15 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T11:35:20.526Z",
+  "date": "2026-12-26T11:45:37.516Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-pMADshqylUIWHROF",
+  "title": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+  "source": "Football365",
+  "date": "2026-12-26T11:41:25.000Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +129,15 @@
   "id": "rmc-fr-9uSVVAzLcB2Vf7_9",
   "title": "DIRECT. Aston Villa-Leeds: suivez en live le premier match du Boxing Day de Premier League",
   "source": "RMC Sport",
-  "date": "2026-12-26T11:31:04.000Z",
+  "date": "2026-12-26T11:37:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-IyZibXIoOcwNJkGt",
+  "title": "Walter Mazzarri esonerato dall'Iraklis in Grecia",
+  "source": "ANSA",
+  "date": "2026-12-26T11:34:04.000Z",
   "images": {},
   "pin": false
  },
@@ -130,6 +146,22 @@
   "title": "Aston Villa - Leeds United, en directo | Premier League",
   "source": "Mundo Deportivo",
   "date": "2026-12-26T11:30:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-ZZOhqJoVzv9miGp_",
+  "title": "Aston Villa v Leeds United: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-26T11:29:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-d4dJkEEiZMyxN4m9",
+  "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
+  "source": "The Standard",
+  "date": "2026-12-26T11:29:09.000Z",
   "images": {},
   "pin": false
  },
@@ -146,6 +178,14 @@
   "title": "Equipe de France : Liana Joseph revient sur sa formation au Paris FC et à l’OL Lyonnes",
   "source": "So Foot",
   "date": "2026-12-26T11:28:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-I2AWTNgUTiV4X2QP",
+  "title": "البطولة الإحترافية: ثلاث مباريات إكسير الحياة وطوق النجاة",
+  "source": "المنتخب",
+  "date": "2026-12-26T11:26:21.000Z",
   "images": {},
   "pin": false
  },
@@ -234,14 +274,6 @@
   "title": "Mercato: le Real Madrid serait prêt à tout pour prolonger Bellingham et Mbappé",
   "source": "RMC Sport",
   "date": "2026-12-26T11:15:21.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-ZZOhqJoVzv9miGp_",
-  "title": "Aston Villa v Leeds United: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-26T11:15:19.000Z",
   "images": {},
   "pin": false
  },
@@ -522,14 +554,6 @@
   "title": "Simeone: en Italia ven un dominó de fichas que afecta a Atlético, Juventus, Nápoles y Al-Hilal",
   "source": "Mundo Deportivo",
   "date": "2026-12-26T10:02:47.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-d4dJkEEiZMyxN4m9",
-  "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
-  "source": "The Standard",
-  "date": "2026-12-26T10:02:05.000Z",
   "images": {},
   "pin": false
  },
@@ -7286,34 +7310,10 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-SGH-a7RmPJ-Na6YA",
-  "title": "VÍDEO: Sporting dedica a vitória sobre o Estoril a Nuno Santos",
-  "source": "Maisfutebol",
-  "date": "2026-12-23T23:52:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-CWcPX38fWDzqYmTU",
-  "title": "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul",
-  "source": "Marca",
-  "date": "2026-12-23T23:44:40.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-rugby-m2t486vd2fK80vSP",
-  "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-  "source": "BBC Sport",
-  "date": "2026-12-23T23:43:57.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-KcNL89NGKeSGwQie",
   "title": "South Africa v England: second men’s cricket Test, day one – live",
   "source": "The Guardian",
-  "date": "2026-12-26T11:33:30.000Z",
+  "date": "2026-12-26T11:43:12.000Z",
   "images": {},
   "pin": false
  },
@@ -9718,6 +9718,22 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-lezaaS_Y-DklPNCO",
+  "title": "بولاية: “العودة إلى “الخضر”؟.. أنا مجرد مناصر الآن”",
+  "source": "النهار",
+  "date": "2026-12-26T11:37:27.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-yglTqfCrLdWoWyoH",
+  "title": "وهبي وآيت بنيدر ..أي خلاصات خرجا بها بعد معاينتهما للديربي؟",
+  "source": "المنتخب",
+  "date": "2026-12-26T11:35:42.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-I2AWTNgUTiV4X2QP",
   "title": "البطولة الإحترافية: ثلاث مباريات إكسير الحياة وطوق النجاة",
   "source": "المنتخب",
@@ -9886,14 +9902,6 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-lbb-G2OfRlqmkIwH",
-  "title": "دلهوم يكشف أسباب خسارة الداربي:”اللاعبون لا يستمعون إلى تعليماتي!”",
-  "source": "النهار",
-  "date": "2026-12-25T21:06:47.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "almountakhab-PMYQgGdhW0menrI0",
   "title": "كأس إفريقيا 2027.. كينيا تسرّع وتيرة استعداداتها",
   "source": "المنتخب",
@@ -10026,14 +10034,6 @@
   "title": "العصبة ترفض تأجيل مباراة الفتح والكوكب بطلب من الفتح",
   "source": "المنتخب",
   "date": "2026-12-25T15:41:54.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-7vzGTU8575qEdWdM",
-  "title": "مرونة في المفاوضات تدفع برشلونة للإقتراب من حسم صفقة الحيداوي رغم منافسة إشبيلية",
-  "source": "المنتخب",
-  "date": "2026-12-25T15:14:43.000Z",
   "images": {},
   "pin": false
  },
