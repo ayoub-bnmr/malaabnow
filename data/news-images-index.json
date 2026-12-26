@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T20:25:38.753Z",
+  "date": "2026-12-26T20:36:01.727Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-26T20:25:37.629Z",
+  "date": "2026-12-26T20:36:00.939Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,31 @@
   "id": "rmc-fr-leU4Og7WMcJ6VauH",
   "title": "DIRECT. Newcastle-Manchester City: Haaland encore buteur, suivez le Boxing Day en live",
   "source": "RMC Sport",
-  "date": "2026-12-26T20:23:30.000Z",
+  "date": "2026-12-26T20:35:13.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-azkxVE3b6IutOK-k",
+  "title": "Le Bayern Munich s’intéresserait à l’attaquant de Manchester United Marcus Rashford",
+  "source": "So Foot",
+  "date": "2026-12-26T20:33:24.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-cXfmZAcc3SVkhPya",
+  "title": "0-1: Newcastle - Manchester City, en directo",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-26T20:25:57.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-UgiFoLyJnRnUP2kj",
+  "title": "Newcastle United v Manchester City: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-26T20:23:20.000Z",
   "images": {},
   "pin": false
  },
@@ -190,18 +214,18 @@
   "pin": false
  },
  {
-  "id": "guardian-UgiFoLyJnRnUP2kj",
-  "title": "Newcastle United v Manchester City: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-26T20:10:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "maisfutebol-pt-WLFR9yOkq8aneUHj",
   "title": "Escócia: Rangers aproveita deslize do Celtic e goleia para isolar-se ainda mais",
   "source": "Maisfutebol",
   "date": "2026-12-26T20:10:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-p657CmUPuFR56uqp",
+  "title": "بلومي يفرض نفسه أمام ليفربول",
+  "source": "النهار",
+  "date": "2026-12-26T20:08:25.000Z",
   "images": {},
   "pin": false
  },
@@ -536,14 +560,6 @@
  {
   "id": "md-es-r2lqVnlGb-l8IdrF",
   "title": "La reacción de la pareja de Cucurella a la vestimenta del jugador: \"¿Qué es esto que estoy viendo?\"",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-26T19:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-cXfmZAcc3SVkhPya",
-  "title": "Newcastle - Manchester City, en directo",
   "source": "Mundo Deportivo",
   "date": "2026-12-26T19:00:00.000Z",
   "images": {},
@@ -1222,14 +1238,6 @@
   "pin": false
  },
  {
-  "id": "guardian-cmAEjTtgm4TBE-1L",
-  "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
-  "source": "The Guardian",
-  "date": "2026-12-26T17:19:19.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "almountakhab-0Sph6ZmCof-IVBhD",
   "title": "الفتح الرباطي والرجاء البيضاوي في زيارة إنسانية إلى تطوان لتقديم واجب العزاء في وفاة هلال الفردوسي",
   "source": "المنتخب",
@@ -1279,7 +1287,7 @@
  },
  {
   "id": "guardian-Sks9ffiAA30T62hq",
-  "title": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
+  "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
   "source": "The Guardian",
   "date": "2026-12-26T17:11:09.000Z",
   "images": {},
@@ -7302,10 +7310,10 @@
   "pin": false
  },
  {
-  "id": "marca-es-GPtGpGlRJbcIkwVg",
-  "title": "El Trabzonspor ficha a Richarlison",
-  "source": "Marca",
-  "date": "2026-12-24T14:59:45.000Z",
+  "id": "gdn-rugby-Dnb7xVBIvePTRkRu",
+  "title": "Gloucester roar into top four after red mist descends on Sale",
+  "source": "The Guardian",
+  "date": "2026-12-26T20:30:36.000Z",
   "images": {},
   "pin": false
  },
@@ -7618,14 +7626,6 @@
   "title": "‘There’s no help for us’: safety the priority for 530 claimants in wake of brain injury case collapse",
   "source": "The Guardian",
   "date": "2026-12-11T18:33:49.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-rugby-XPT1SfP_kNByGWMh",
-  "title": "Concussion case timeline: six years on from Thompson’s claim, how it lurched from hope to crisis",
-  "source": "The Guardian",
-  "date": "2026-12-11T18:28:32.000Z",
   "images": {},
   "pin": false
  },
