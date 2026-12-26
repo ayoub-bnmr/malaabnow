@@ -113,15 +113,23 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T17:49:34.888Z",
+  "date": "2026-12-26T17:55:00.407Z",
   "images": {},
   "pin": false
  },
  {
   "id": "rmc-fr-EQ6e_jDpfkzOJrTA",
-  "title": "DIRECT. Hull-Liverpool: suivez en live la suite du Boxing Day en Premier League",
+  "title": "DIRECT. Hull-Liverpool: suivez en live le match du Boxing Day en Premier League",
   "source": "RMC Sport",
-  "date": "2026-12-26T17:48:09.000Z",
+  "date": "2026-12-26T17:51:05.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-VRC0oGFWrypSvnBK",
+  "title": "Paul Seixas eleito desportista francês do ano: \"É apenas início, espero\"",
+  "source": "Maisfutebol",
+  "date": "2026-12-26T17:49:14.000Z",
   "images": {},
   "pin": false
  },
@@ -166,6 +174,14 @@
   "pin": false
  },
  {
+  "id": "almountakhab-xols229EEevejB4f",
+  "title": "رضا بلحيان.. الكبار يتسابقون لخطفه من لازيو",
+  "source": "المنتخب",
+  "date": "2026-12-26T17:42:06.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "guardian-lFb1uDV7zlQYMyQL",
   "title": "Hull City v Liverpool: Premier League – live",
   "source": "The Guardian",
@@ -186,6 +202,14 @@
   "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
   "source": "Sky Sports",
   "date": "2026-12-26T17:39:04.434Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-cricket-UU85FlBUgwnNLdUk",
+  "title": "Boundary pegs removed after injury to Root",
+  "source": "BBC Sport",
+  "date": "2026-12-26T17:39:04.000Z",
   "images": {},
   "pin": false
  },
@@ -520,6 +544,14 @@
  {
   "id": "sky-zi-cLxmH3-Zrj4CB",
   "title": "Wrexham battle to win at Stoke",
+  "source": "Sky Sports",
+  "date": "2026-12-26T17:00:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sky-wjSibVY-hSzToG-x",
+  "title": "Wolves pegged back twice to be denied by Swansea",
   "source": "Sky Sports",
   "date": "2026-12-26T17:00:00.000Z",
   "images": {},
@@ -954,14 +986,6 @@
   "title": "Arthur Cabral lidera votação de adeptos... para deixar o Botafogo",
   "source": "Maisfutebol",
   "date": "2026-12-26T15:47:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-cricket-UU85FlBUgwnNLdUk",
-  "title": "England captain Root returns after injury scare",
-  "source": "BBC Sport",
-  "date": "2026-12-26T15:45:38.000Z",
   "images": {},
   "pin": false
  },
@@ -7282,30 +7306,6 @@
   "title": "Fernando Roig saca pecho por el Submarino",
   "source": "Mundo Deportivo",
   "date": "2026-12-24T11:52:47.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-LACATbj6DFfcIvba",
-  "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-  "source": "The Guardian",
-  "date": "2026-12-24T11:51:43.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-jz83mmA95M6dwWd3",
-  "title": "Équipe de France : « Ce n’est pas une décision sportive » : Wendie Renard évoque sa mise au placard avec les Bleues",
-  "source": "So Foot",
-  "date": "2026-12-24T11:49:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-xJERHef7xEc1X0Qc",
-  "title": "بعثة المنتخب الوطني لكرة اليد تطير إلى اليونان استعدادا لمونديال 2027",
-  "source": "النهار",
-  "date": "2026-12-24T11:46:35.000Z",
   "images": {},
   "pin": false
  },
