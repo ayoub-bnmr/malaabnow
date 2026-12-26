@@ -68,3 +68,4 @@
 {"at": "2026-12-25T17:09:00+00:00", "page": "/ar/league/eng.1/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
 {"at": "2026-12-25T17:09:00+00:00", "page": "/ar/date/2026-12-25/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
 {"at": "2026-12-25T17:09:00+00:00", "page": "/ar/news/ed-aston-villa-leeds-2026-12-26/", "slot": "none", "brand": "no ad unit in the page", "verdict": "clean"}
+{"date":"2026-12-26","time":"06:31Z","pages":["/ar/","/en/","/ar/news/","/ar/league/eng.1/","/ar/date/2026-12-26/","/ar/news/ed-aston-villa-leeds-2026-12-26/"],"slots":0,"verdict":"no ad slot in any edition","note":"ads.json enabled=false since 26 Dec; Adsterra earned $0.00 on 892 impressions over 22-26 Dec, owner ordered the scripts off"}
