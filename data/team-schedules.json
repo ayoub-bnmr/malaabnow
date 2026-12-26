@@ -8071,8 +8071,16 @@
   "361": {
    "name": "Newcastle United",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:12.627Z",
+   "fetchedAt": "2026-12-26T22:30:17.680Z",
    "matches": [
+    {
+     "date": "2026-12-26T20:00Z",
+     "opponent": "Manchester City",
+     "home": true,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T12:30Z",
      "opponent": "Brentford",
@@ -9334,8 +9342,16 @@
   "382": {
    "name": "Manchester City",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:09.898Z",
+   "fetchedAt": "2026-12-26T22:30:17.291Z",
    "matches": [
+    {
+     "date": "2026-12-26T20:00Z",
+     "opponent": "Newcastle United",
+     "home": false,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Hull City",
@@ -22888,5 +22904,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T22:09:22.013Z"
+ "updatedAt": "2026-12-26T22:30:18.031Z"
 }
