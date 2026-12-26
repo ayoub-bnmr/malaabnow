@@ -77,15 +77,20 @@ jobs:
         working-directory: src
         continue-on-error: true
         run: |
-          # A full rebuild of this site holds the publish queue behind it, so once it is
-          # live it only rebuilds in the 06:00 UTC window. If it is missing from the live
-          # site it rebuilds on any run: a 404 must heal itself, not wait for the hour.
-          M=$((10#$(date +%M))); H=$((10#$(date +%H)))
-          LIVE=$(curl -s -o /dev/null -w '%{http_code}' https://ayoub-bnmr.github.io/malaabnow/alboutola/ar/ || echo 000)
-          if [ "$LIVE" = "200" ] && { [ "$M" -ge 5 ] || [ "$H" -ne 6 ]; }; then
-            echo "alboutola: live, not this run (minute $M hour $H)"; exit 0
+          # A full rebuild of this site holds the publish queue behind it for about ten
+          # minutes, so it rebuilds only when it is missing from the live site or when the
+          # live copy is more than 20 hours old. Its own timestamp decides, not the clock
+          # minute, so the refresh can never be missed by a long-running main build.
+          BODY=$(curl -s -m 20 -w 'HTTPCODE:%{http_code}' https://ayoub-bnmr.github.io/malaabnow/alboutola/ar/ || true)
+          CODE=$(printf '%s' "$BODY" | sed -n 's/.*HTTPCODE:\([0-9]*\)$/\1/p' | tail -1)
+          TS=$(printf '%s' "$BODY" | sed -n 's/.*datetime="\([0-9-]*T[0-9:]*\)[^"]*" data-role="updated".*/\1/p' | head -1)
+          AGE=999999
+          if [ -n "$TS" ]; then AGE=$(( $(date -u +%s) - $(date -u -d "${TS}Z" +%s) )); fi
+          HASAD=$(printf '%s' "$BODY" | grep -c 'atOptions' || true)
+          if [ "$CODE" = "200" ] && [ "$AGE" -lt 72000 ] && [ "$HASAD" = "0" ]; then
+            echo "alboutola: live and fresh (age ${AGE}s), not this run"; exit 0
           fi
-          echo "alboutola: building (live=$LIVE minute $M hour $H)"
+          echo "alboutola: building (code=$CODE age=${AGE}s ad=$HASAD)"
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
@@ -104,13 +109,17 @@ jobs:
         continue-on-error: true
         if: ${{ github.event_name != 'push' || true }}
         run: |
-          # Same rule as the second site: live ones rebuild at 07:00 UTC, missing ones now.
-          M=$((10#$(date +%M))); H=$((10#$(date +%H)))
-          LIVE3=$(curl -s -o /dev/null -w '%{http_code}' https://ayoub-bnmr.github.io/malaabnow/canchalibre/es/ || echo 000)
-          if [ "$LIVE3" = "200" ] && { [ "$M" -ge 5 ] || [ "$H" -ne 7 ]; }; then
-            echo "not this run (minute $M hour $H)"; exit 0
+          # Same rule as the second site, read from canchalibre's own live timestamp.
+          BODY3=$(curl -s -m 20 -w 'HTTPCODE:%{http_code}' https://ayoub-bnmr.github.io/malaabnow/canchalibre/es/ || true)
+          CODE3=$(printf '%s' "$BODY3" | sed -n 's/.*HTTPCODE:\([0-9]*\)$/\1/p' | tail -1)
+          TS3=$(printf '%s' "$BODY3" | sed -n 's/.*datetime="\([0-9-]*T[0-9:]*\)[^"]*" data-role="updated".*/\1/p' | head -1)
+          AGE3=999999
+          if [ -n "$TS3" ]; then AGE3=$(( $(date -u +%s) - $(date -u -d "${TS3}Z" +%s) )); fi
+          HASAD3=$(printf '%s' "$BODY3" | grep -c 'atOptions' || true)
+          if [ "$CODE3" = "200" ] && [ "$AGE3" -lt 72000 ] && [ "$HASAD3" = "0" ]; then
+            echo "other sites: live and fresh (age ${AGE3}s), not this run"; exit 0
           fi
-          echo "other sites: building (live=$LIVE3 minute $M hour $H)"
+          echo "other sites: building (code=$CODE3 age=${AGE3}s ad=$HASAD3)"
           build_site() {
             SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
             rm -rf /tmp/site3 && mkdir -p /tmp/site3
