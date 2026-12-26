@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/alboutola/sitemap-core.xml
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/alboutola/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/alboutola/news-sitemap.xml

@@ -1,0 +1,83 @@
+{
+  "id": "/malaabnow/de/",
+  "name": "MalaabNow",
+  "short_name": "MalaabNow",
+  "description": "Fußball heute: 72 Spiele, Live-Ergebnisse, Spielplan und Tabellen",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "/malaabnow/de/?src=pwa",
+  "scope": "/malaabnow/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": [
+    "sports",
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "/malaabnow/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Live",
+      "short_name": "Live",
+      "url": "/malaabnow/de/live/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Nachrichten",
+      "short_name": "Nachrichten",
+      "url": "/malaabnow/de/news/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Sport",
+      "short_name": "Sport",
+      "url": "/malaabnow/de/sports/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

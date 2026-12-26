@@ -1,0 +1,190 @@
+name: publish
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  # A reliable manual trigger: pushing any commit to the `publish` branch runs the same
+  # job at once. GitHub's cron can be delayed by several minutes (and a force-push to
+  # main re-registers the schedule), so this branch is the nudge the watchdog uses when
+  # the scheduled run has not happened.
+  push:
+    branches: [publish]
+  workflow_dispatch:
+concurrency:
+  group: publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: src
+          path: src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+      - name: git identity for the data commit
+        run: |
+          git config --global user.email "ayoubbnmrtech@gmail.com"
+          git config --global user.name "Ayoub Bnmr"
+      - name: build site
+        working-directory: src
+        env:
+          BASE_PATH: /malaabnow
+          SITE_ORIGIN: https://ayoub-bnmr.github.io
+          BRAND: MalaabNow
+        run: |
+          set -e
+          node tools/team-schedules.mjs --spread || echo "team schedules: skipped"
+          node tools/season-archive.mjs || echo "season archive: skipped"
+          node tools/standings-snapshot.mjs || echo "standings snapshot: skipped"
+          node tools/report-cache.mjs || echo "report cache: skipped"
+          node tools/botola.mjs || echo "botola: skipped (keeping the last table)"
+          # 15 clubs a build: the roster cache fills within a day, and the step stays
+          # short enough that the ten-minute publish clock keeps its rhythm.
+          PLAYERS_BATCH=15 node tools/players.mjs || echo "players: skipped (keeping the cached rosters)"
+          node build.mjs
+          COUNT=$(find dist -name '*.html' | wc -l)
+          echo "pages built: $COUNT"
+          if [ "$COUNT" -lt 500 ]; then echo "ABORT: only $COUNT pages"; exit 1; fi
+          # The ad slots come from ads.json at the project root. A build that loses that
+          # file still succeeds and publishes a site with no revenue on it, which is how
+          # the slots went missing once. If ads are switched on, the build must prove it
+          # wrote them before anything is published.
+          if grep -q '"enabled": *true' ads.json 2>/dev/null; then
+            ADS=$(grep -rl 'class="ad"' dist --include='*.html' | wc -l)
+            echo "pages carrying an ad slot: $ADS"
+            if [ "$ADS" -lt 100 ]; then echo "ABORT: ads.json is enabled but the build wrote $ADS ad slots"; exit 1; fi
+          else
+            echo "ads.json missing or disabled in this build"
+          fi
+          node tools/news-cards.mjs || echo "news images: skipped"
+          node tools/pwa/pwa-build.mjs dist /malaabnow
+          python3 tools/og.py --manifest dist/og-manifest.json --out dist/assets/og || echo "og cards skipped"
+          node tools/pwa-check.mjs local
+      # A second site from the same engine: one language, its own leagues, its own
+      # brand, published at /alboutola/ under this domain. It builds in a copy of the
+      # tree so its data and news store never touch MalaabNow's, and a failure here
+      # must never stop the main site from publishing.
+      - name: build the second site (alboutola)
+        working-directory: src
+        continue-on-error: true
+        run: |
+          # A full rebuild of this site holds the publish queue behind it for about ten
+          # minutes, so it rebuilds only when it is missing from the live site or when the
+          # live copy is more than 20 hours old. Its own timestamp decides, not the clock
+          # minute, so the refresh can never be missed by a long-running main build.
+          BODY=$(curl -s -m 20 -w 'HTTPCODE:%{http_code}' https://ayoub-bnmr.github.io/malaabnow/alboutola/ar/ || true)
+          CODE=$(printf '%s' "$BODY" | sed -n 's/.*HTTPCODE:\([0-9]*\)$/\1/p' | tail -1)
+          TS=$(printf '%s' "$BODY" | sed -n 's/.*datetime="\([0-9-]*T[0-9:]*\)[^"]*" data-role="updated".*/\1/p' | head -1)
+          AGE=999999
+          if [ -n "$TS" ]; then AGE=$(( $(date -u +%s) - $(date -u -d "${TS}Z" +%s) )); fi
+          HASAD=$(printf '%s' "$BODY" | grep -c 'atOptions' || true)
+          if [ "$CODE" = "200" ] && [ "$AGE" -lt 72000 ] && [ "$HASAD" = "0" ]; then
+            echo "alboutola: live and fresh (age ${AGE}s), not this run"; exit 0
+          fi
+          echo "alboutola: building (code=$CODE age=${AGE}s ad=$HASAD)"
+          rm -rf /tmp/site2 && mkdir -p /tmp/site2
+          tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
+          cd /tmp/site2
+          node tools/botola.mjs || echo "botola: skipped (keeping the last table)"
+          BASE_PATH=/malaabnow/alboutola SITE_ORIGIN=https://ayoub-bnmr.github.io \
+          BRAND="البطولة الآن" SITE_LANGS=ar \
+          SITE_LEAGUES=mar.1,caf.champions,caf.nations,caf.nations_qual,caf.confed,caf.championship,fifa.worldq.caf,ksa.1,eng.1,esp.1,ita.1,ger.1,fra.1,uefa.champions \
+          node build.mjs
+          mkdir -p "$GITHUB_WORKSPACE/src/dist/alboutola"
+          cp -r dist/. "$GITHUB_WORKSPACE/src/dist/alboutola/"
+          echo "second site pages: $(find "$GITHUB_WORKSPACE/src/dist/alboutola" -name '*.html' | wc -l)"
+      # Sites two and three from the same engine. They rebuild on the half hour, not on
+      # every run: three full builds in one job would push the clock past its rhythm.
+      - name: build the other sites (canchalibre, golbrasil)
+        working-directory: src
+        continue-on-error: true
+        if: ${{ github.event_name != 'push' || true }}
+        run: |
+          # Same rule as the second site, read from canchalibre's own live timestamp.
+          BODY3=$(curl -s -m 20 -w 'HTTPCODE:%{http_code}' https://ayoub-bnmr.github.io/malaabnow/canchalibre/es/ || true)
+          CODE3=$(printf '%s' "$BODY3" | sed -n 's/.*HTTPCODE:\([0-9]*\)$/\1/p' | tail -1)
+          TS3=$(printf '%s' "$BODY3" | sed -n 's/.*datetime="\([0-9-]*T[0-9:]*\)[^"]*" data-role="updated".*/\1/p' | head -1)
+          AGE3=999999
+          if [ -n "$TS3" ]; then AGE3=$(( $(date -u +%s) - $(date -u -d "${TS3}Z" +%s) )); fi
+          HASAD3=$(printf '%s' "$BODY3" | grep -c 'atOptions' || true)
+          if [ "$CODE3" = "200" ] && [ "$AGE3" -lt 72000 ] && [ "$HASAD3" = "0" ]; then
+            echo "other sites: live and fresh (age ${AGE3}s), not this run"; exit 0
+          fi
+          echo "other sites: building (code=$CODE3 age=${AGE3}s ad=$HASAD3)"
+          build_site() {
+            SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
+            rm -rf /tmp/site3 && mkdir -p /tmp/site3
+            tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site3
+            ( cd /tmp/site3 && BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
+              BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
+              node tools/botola.mjs >/dev/null 2>&1 || true; \
+              BASE_PATH="/malaabnow/$SLUG" SITE_ORIGIN=https://ayoub-bnmr.github.io \
+              BRAND="$BRAND_NAME" SITE_LANGS="$LANG_CODE" SITE_LEAGUES="$LEAGUES" TRANSLATE_NEWS=1 \
+              node build.mjs )
+            mkdir -p "$GITHUB_WORKSPACE/src/dist/$SLUG"
+            cp -r /tmp/site3/dist/. "$GITHUB_WORKSPACE/src/dist/$SLUG/"
+            echo "$SLUG pages: $(find "$GITHUB_WORKSPACE/src/dist/$SLUG" -name '*.html' | wc -l)"
+          }
+          build_site canchalibre "Cancha Libre" es "mex.1,arg.1,bra.1,usa.1,conmebol.libertadores,conmebol.sudamericana,conmebol.america,esp.1,concacaf.champions,concacaf.gold"
+          build_site golbrasil "Gol Brasil" pt "bra.1,por.1,conmebol.libertadores,conmebol.sudamericana,conmebol.america,fifa.cwc"
+      - name: publish to main
+        working-directory: src
+        run: |
+          set -e
+          mkdir -p dist/.github/workflows
+          cp .github/workflows/publish.yml dist/.github/workflows/publish.yml
+          cd dist
+          git init -q
+          git config user.email "ayoubbnmrtech@gmail.com"
+          git config user.name "Ayoub Bnmr"
+          # The extra sites rebuild only when they are missing or on their daily window, so
+          # on every other run their folders must be carried over from the published main.
+          # Without this, an ordinary build deletes 1,000+ live pages and their sitemaps.
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" || true
+          git fetch -q --depth=1 origin main || echo "previous main not fetched"
+          for slug in alboutola canchalibre golbrasil; do
+            if [ ! -d "$slug" ] && git rev-parse -q --verify origin/main >/dev/null 2>&1; then
+              git checkout -q origin/main -- "$slug" 2>/dev/null && echo "kept $slug from published main" || echo "no $slug in published main"
+            fi
+          done
+          git add -A
+          git commit -qm "MalaabNow build $(date -u +%Y-%m-%dT%H:%MZ)"
+          # A force-push to main can lose a race with another run and fail on the ref lock.
+          # That failure used to leave the site on an old build, so retry it with backoff.
+          for i in 1 2 3; do
+            if git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main; then
+              echo "pushed $(find . -name '*.html' | wc -l) pages"; break
+            fi
+            echo "push to main failed (attempt $i), retrying"; sleep $((i*10))
+            [ "$i" = "3" ] && { echo "push to main failed three times"; exit 1; }
+          done
+      # IndexNow tells Bing, Yandex, Naver and Seznam about the pages this build added,
+      # within minutes instead of whenever they next crawl. Only URLs not submitted
+      # before, capped at 500 a run, and silent when a build adds nothing: resending the
+      # whole sitemap every ten minutes is abuse of a free protocol. Google ignores
+      # IndexNow; it reads the sitemaps and the news sitemap we already publish.
+      - name: indexnow delta
+        working-directory: src
+        continue-on-error: true
+        run: node tools/indexnow-delta.mjs
+      # Saving the news store back to the source branch is housekeeping, not publishing:
+      # if the branch has moved on under us the site still goes out, and the next run
+      # picks the data up again. A failed save must never mark the publish as failed.
+      - name: keep the news store on the source branch
+        working-directory: src
+        continue-on-error: true
+        run: |
+          git add -A data
+          if git diff --cached --quiet; then echo "no data change"; exit 0; fi
+          git commit -qm "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash -q origin src || true
+          git push -q origin HEAD:src || echo "data save skipped: the source branch moved on" 

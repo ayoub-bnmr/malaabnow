@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App MalaabNow · MalaabNow</title>
+<meta name="description" content="Lo stesso sito, come app: si apre a schermo intero, parte più veloce e continua a funzionare senza connessione mostrando l'ultima versione salvata di risultati e notizie.">
+<link rel="canonical" href="/malaabnow/it/app/">
+<meta name="theme-color" content="#0b1220">
+<link rel="stylesheet" href="/malaabnow/assets/app.css?v=3445dbed">
+<style>
+.apphero{background:#0b1220;color:#fff;padding:26px 18px 30px;text-align:center}
+.apphero img{width:96px;height:96px;border-radius:24px;display:block;margin:0 auto 16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.apphero h1{font-size:22px;margin:0 0 8px}
+.apphero p{color:#c3c9d4;margin:0 auto;max-width:520px;font-size:15px}
+.installwrap{text-align:center;margin:22px 0 6px}
+button.install{background:#22c55e;color:#06210f;border:0;font:700 16px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+ padding:15px 26px;border-radius:999px;cursor:pointer;min-width:220px}
+button.install[disabled]{background:#e6e8ee;color:#667085;cursor:default}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0;text-align:center}
+.steps{display:grid;gap:14px;grid-template-columns:1fr;margin:22px 0}
+@media(min-width:640px){.steps{grid-template-columns:1fr 1fr}}
+.steps section{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.steps h2{font-size:15px;margin:0 0 10px}
+.steps ol{margin:0;padding-inline-start:20px}
+.steps li{margin:0 0 6px;font-size:14px}
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:14px;color:var(--muted)}
+</style>
+<!--koora-pwa-->
+<link rel="manifest" href="/malaabnow/pwa/manifest-it.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/malaabnow/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/malaabnow/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="MalaabNow">
+<style>.pwa-cta{position:fixed;inset-inline-end:14px;bottom:14px;z-index:60;display:none;align-items:center;gap:8px;background:#0b1220;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 14px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;box-shadow:0 8px 26px rgba(0,0,0,.3);cursor:pointer}.pwa-cta[data-show="1"]{display:inline-flex}.pwa-cta .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block}@media(max-width:640px){.pwa-cta{inset-inline-end:10px;bottom:10px;padding:10px 14px;font-size:13px}}</style>
+<script>(function(){var B="/malaabnow",L="it",T={"ar":"تثبيت التطبيق","en":"Install app","fr":"Installer l'application","es":"Instalar la app","pt":"Instalar app","de":"App installieren","it":"Installa l'app","tr":"Uygulamayı yükle"};
+if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register(B+"/sw.js",{scope:B+"/"}).catch(function(){});});}
+var sa=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+function show(){var b=document.getElementById("pwaCta");if(b&&window.__pwaInstall)b.setAttribute("data-show","1");}
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__pwaInstall=e;show();});
+addEventListener("appinstalled",function(){var b=document.getElementById("pwaCta");if(b)b.removeAttribute("data-show");});
+document.addEventListener("DOMContentLoaded",function(){
+ if(sa||location.pathname.indexOf("/app/")>=0)return;
+ var b=document.createElement("button");b.id="pwaCta";b.className="pwa-cta";b.type="button";
+ b.innerHTML='<span class="dot"></span>'+((T[L])||T.en);
+ b.addEventListener("click",function(){
+  if(window.__pwaInstall){window.__pwaInstall.prompt();if(window.__pwaInstall.userChoice)window.__pwaInstall.userChoice.then(function(){window.__pwaInstall=null;b.removeAttribute("data-show");});}
+  else location.href=B+"/"+L+"/app/";
+ });
+ document.body.appendChild(b);show();
+});})();</script>
+<!--/koora-pwa-->
+</head>
+<body data-lang="it">
+<header class="site">
+  <div class="wrap head"><a class="brand" href="/malaabnow/it/"><span class="dot"></span>MalaabNow</a></div>
+</header>
+<div class="apphero">
+  <img src="/malaabnow/icons/icon-192.png" alt="MalaabNow">
+  <h1>MalaabNow sul tuo telefono</h1>
+  <p>Lo stesso sito, come app: si apre a schermo intero, parte più veloce e continua a funzionare senza connessione mostrando l'ultima versione salvata di risultati e notizie.</p>
+</div>
+<main class="wrap">
+  <div class="installwrap">
+    <button class="install" id="pwainstall" type="button">Installa l'app</button>
+    <p class="hint" id="pwahint"></p>
+  </div>
+  <div class="steps">
+    <section><h2>Android (Chrome)</h2><ol><li>Apri il sito in Chrome</li><li>Tocca «Installa l'app» qui sotto, oppure apri il menu e scegli «Installa l'app»</li><li>MalaabNow compare tra le tue app</li></ol></section>
+    <section><h2>iPhone e iPad (Safari)</h2><ol><li>Apri il sito in Safari</li><li>Tocca Condividi (il quadrato con la freccia)</li><li>Scegli «Aggiungi a Home»</li></ol></section>
+  </div>
+  <p class="note">L'app è gratuita e non è ancora su Google Play né sull'App Store. Si installa direttamente dal sito, senza download e senza account.</p>
+  <p class="hint"><a href="/malaabnow/it/">Torna al sito</a></p>
+</main>
+<script>
+(function(){
+  var btn=document.getElementById('pwainstall'), hint=document.getElementById('pwahint');
+  var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  if(standalone){btn.disabled=true;}
+  addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__pwaInstall=e;});
+  btn.addEventListener('click',function(){
+    if(window.__pwaInstall){window.__pwaInstall.prompt();if(window.__pwaInstall.userChoice)window.__pwaInstall.userChoice.then(function(){window.__pwaInstall=null;});}
+    else if(hint){hint.textContent='';}
+  });
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('/malaabnow/sw.js',{scope:'/malaabnow/'}).catch(function(){});}
+})();
+</script>
+</body>
+</html>

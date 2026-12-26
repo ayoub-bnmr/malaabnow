@@ -1,0 +1,83 @@
+{
+  "id": "/malaabnow/it/",
+  "name": "MalaabNow",
+  "short_name": "MalaabNow",
+  "description": "Calcio di oggi: 72 partite, risultati in diretta, calendario e classifiche",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "/malaabnow/it/?src=pwa",
+  "scope": "/malaabnow/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": [
+    "sports",
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "/malaabnow/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Diretta",
+      "short_name": "Diretta",
+      "url": "/malaabnow/it/live/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Notizie",
+      "short_name": "Notizie",
+      "url": "/malaabnow/it/news/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Sport",
+      "short_name": "Sport",
+      "url": "/malaabnow/it/sports/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

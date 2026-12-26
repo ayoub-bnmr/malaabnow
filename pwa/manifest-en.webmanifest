@@ -1,0 +1,83 @@
+{
+  "id": "/malaabnow/en/",
+  "name": "MalaabNow",
+  "short_name": "MalaabNow",
+  "description": "Today's football: 72 matches, live scores, fixtures and results",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/malaabnow/en/?src=pwa",
+  "scope": "/malaabnow/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": [
+    "sports",
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "/malaabnow/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/malaabnow/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Live",
+      "short_name": "Live",
+      "url": "/malaabnow/en/live/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "News",
+      "short_name": "News",
+      "url": "/malaabnow/en/news/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "short_name": "Sports",
+      "url": "/malaabnow/en/sports/",
+      "icons": [
+        {
+          "src": "/malaabnow/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
