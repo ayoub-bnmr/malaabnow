@@ -10240,6 +10240,61 @@
     }
    ]
   },
+  "570": {
+   "name": "Club Brugge",
+   "league": "uefa.champions",
+   "fetchedAt": "2026-12-26T14:52:34.084Z",
+   "matches": [
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponent": "Napoli",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-25T20:00Z",
+     "opponent": "Liverpool",
+     "home": true,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-04T20:00Z",
+     "opponent": "PSV Eindhoven",
+     "home": false,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-21T19:00Z",
+     "opponent": "Lens",
+     "home": true,
+     "gf": 3,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-13T19:00Z",
+     "opponent": "Internazionale",
+     "home": false,
+     "gf": 4,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-08T16:45Z",
+     "opponent": "Aston Villa",
+     "home": true,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    }
+   ]
+  },
   "598": {
    "name": "1. FC Union Berlin",
    "league": "ger.1",
@@ -22316,5 +22371,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T14:42:22.780Z"
+ "updatedAt": "2026-12-26T14:52:34.435Z"
 }
