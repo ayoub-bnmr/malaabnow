@@ -113,7 +113,15 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T12:16:46.128Z",
+  "date": "2026-12-26T12:27:11.004Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-r0SnUk4QS_jAKLcL",
+  "title": "El Getafe ya trabaja en el mercado de fichajes",
+  "source": "Marca",
+  "date": "2026-12-26T12:25:44.000Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +129,23 @@
   "id": "guardian-ZZOhqJoVzv9miGp_",
   "title": "Aston Villa v Leeds United: Premier League – live",
   "source": "The Guardian",
-  "date": "2026-12-26T12:09:25.000Z",
+  "date": "2026-12-26T12:22:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-gossip-fnhfMZ9FZA2pdK5f",
+  "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+  "source": "BBC Sport",
+  "date": "2026-12-26T12:17:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-gWYDFjYqfc_i1c5a",
+  "title": "\"المنتخب\" تتوج أشرف حكيمي أفضل أسد في 2026 • ملك على القارة وأمير على العالم • من عبقرية اللاعب إلى نضج القائد.. أشرف حكيمي يكتب عاما استثنائيا في سجل",
+  "source": "المنتخب",
+  "date": "2026-12-26T12:16:18.000Z",
   "images": {},
   "pin": false
  },
@@ -423,7 +447,7 @@
  },
  {
   "id": "sky-KV3z21AR-zneAM7Q",
-  "title": "No Alysson for Aston Villa vs Leeds United LIVE!",
+  "title": "Aston Villa vs Leeds United LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-26T11:00:00.000Z",
   "images": {},
@@ -7286,34 +7310,10 @@
   "pin": false
  },
  {
-  "id": "hespress-sport-Oa6TF-zfYk7SGPUg",
-  "title": "يونايتد يفتح الباب أمام رحيل مزراوي",
-  "source": "هسبريس",
-  "date": "2026-12-24T03:31:58.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-ya953-wNbakvQty8",
-  "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-  "source": "The Guardian",
-  "date": "2026-12-24T03:18:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-lGPnOEHwVENME3RU",
-  "title": "Portada MD Gipuzkoa 24 diciembre 2026",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-24T03:10:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-KcNL89NGKeSGwQie",
   "title": "South Africa v England: second men’s cricket Test, day one – live",
   "source": "The Guardian",
-  "date": "2026-12-26T12:16:28.000Z",
+  "date": "2026-12-26T12:23:25.000Z",
   "images": {},
   "pin": false
  },
@@ -9718,6 +9718,14 @@
   "pin": false
  },
  {
+  "id": "cnn-arabic-sport-2RdNW4eKftuOQdcG",
+  "title": "الموعد والملعب وطاقم التحكيم.. إليك أبرز المعلومات عن مباراة الزمالك وبيراميدز",
+  "source": "CNN عربية",
+  "date": "2026-12-26T12:21:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-gWYDFjYqfc_i1c5a",
   "title": "\"المنتخب\" تتوج أشرف حكيمي أفضل أسد في 2026 • ملك على القارة وأمير على العالم • من عبقرية اللاعب إلى نضج القائد.. أشرف حكيمي يكتب عاما استثنائيا في سجل",
   "source": "المنتخب",
@@ -10026,14 +10034,6 @@
   "title": "ما سر تراجع سليم الجباري؟",
   "source": "المنتخب",
   "date": "2026-12-25T16:20:38.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-0pCI9X3_DPNAe98l",
-  "title": "حالة إغماء أصابت حارس الفتح أيوب لكرد قبل مواجهة الكوكب وحالته مستقرة",
-  "source": "المنتخب",
-  "date": "2026-12-25T16:13:40.000Z",
   "images": {},
   "pin": false
  },
