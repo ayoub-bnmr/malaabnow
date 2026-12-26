@@ -77,10 +77,15 @@ jobs:
         working-directory: src
         continue-on-error: true
         run: |
-          # Once a day only (06:00 UTC). A full rebuild of this site takes long enough
-          # to hold the publish queue behind it, and the main site must never wait on it.
+          # A full rebuild of this site holds the publish queue behind it, so once it is
+          # live it only rebuilds in the 06:00 UTC window. If it is missing from the live
+          # site it rebuilds on any run: a 404 must heal itself, not wait for the hour.
           M=$((10#$(date +%M))); H=$((10#$(date +%H)))
-          if [ "$M" -ge 5 ] || [ "$H" -ne 6 ]; then echo "alboutola: not this run (minute $M hour $H)"; exit 0; fi
+          LIVE=$(curl -s -o /dev/null -w '%{http_code}' https://ayoub-bnmr.github.io/malaabnow/alboutola/ar/ || echo 000)
+          if [ "$LIVE" = "200" ] && { [ "$M" -ge 5 ] || [ "$H" -ne 6 ]; }; then
+            echo "alboutola: live, not this run (minute $M hour $H)"; exit 0
+          fi
+          echo "alboutola: building (live=$LIVE minute $M hour $H)"
           rm -rf /tmp/site2 && mkdir -p /tmp/site2
           tar -c --exclude=.git --exclude=dist . | tar -x -C /tmp/site2
           cd /tmp/site2
@@ -99,9 +104,13 @@ jobs:
         continue-on-error: true
         if: ${{ github.event_name != 'push' || true }}
         run: |
-          # Once a day only (07:00 UTC), after the second site, for the same reason.
+          # Same rule as the second site: live ones rebuild at 07:00 UTC, missing ones now.
           M=$((10#$(date +%M))); H=$((10#$(date +%H)))
-          if [ "$M" -ge 5 ] || [ "$H" -ne 7 ]; then echo "not this run (minute $M hour $H)"; exit 0; fi
+          LIVE3=$(curl -s -o /dev/null -w '%{http_code}' https://ayoub-bnmr.github.io/malaabnow/canchalibre/es/ || echo 000)
+          if [ "$LIVE3" = "200" ] && { [ "$M" -ge 5 ] || [ "$H" -ne 7 ]; }; then
+            echo "not this run (minute $M hour $H)"; exit 0
+          fi
+          echo "other sites: building (live=$LIVE3 minute $M hour $H)"
           build_site() {
             SLUG="$1"; BRAND_NAME="$2"; LANG_CODE="$3"; LEAGUES="$4"
             rm -rf /tmp/site3 && mkdir -p /tmp/site3
@@ -128,6 +137,16 @@ jobs:
           git init -q
           git config user.email "ayoubbnmrtech@gmail.com"
           git config user.name "Ayoub Bnmr"
+          # The extra sites rebuild only when they are missing or on their daily window, so
+          # on every other run their folders must be carried over from the published main.
+          # Without this, an ordinary build deletes 1,000+ live pages and their sitemaps.
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" || true
+          git fetch -q --depth=1 origin main || echo "previous main not fetched"
+          for slug in alboutola canchalibre golbrasil; do
+            if [ ! -d "$slug" ] && git rev-parse -q --verify origin/main >/dev/null 2>&1; then
+              git checkout -q origin/main -- "$slug" 2>/dev/null && echo "kept $slug from published main" || echo "no $slug in published main"
+            fi
+          done
           git add -A
           git commit -qm "MalaabNow build $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main
