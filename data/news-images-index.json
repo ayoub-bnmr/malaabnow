@@ -113,7 +113,15 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T06:44:10.446Z",
+  "date": "2026-12-26T06:54:19.074Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-r5HpWKQWumJXsjNX",
+  "title": "Arsenal transfer record among five that could be broken in January",
+  "source": "Football365",
+  "date": "2026-12-26T06:52:32.000Z",
   "images": {},
   "pin": false
  },
@@ -2927,6 +2935,14 @@
  },
  {
   "id": "bbc-bCiJg7RXToa6dXKf",
+  "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+  "source": "BBC Sport",
+  "date": "2026-12-24T18:59:18.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-gossip-bCiJg7RXToa6dXKf",
   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
   "source": "BBC Sport",
   "date": "2026-12-24T18:59:18.000Z",
@@ -7294,22 +7310,6 @@
   "pin": false
  },
  {
-  "id": "sofoot-fr-R12svf1kLk8XjfT7",
-  "title": "Portugal : Afonso Figueiredo, ancien joueur du Stade rennais et entraîneur adjoint du FC Foz, a été placé dans le coma après un arrêt cardiaque survenu lors de l’entraînement de son équipe",
-  "source": "So Foot",
-  "date": "2026-12-23T18:57:34.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-lQIsnd_ZVbjcaoLs",
-  "title": "حاج موسى يشعل صراع الميركاتو",
-  "source": "النهار",
-  "date": "2026-12-23T18:56:53.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-rJh3SN8ru0oxN4Xj",
   "title": "Australia v New Zealand: third men’s cricket Test, day one – as it happened",
   "source": "The Guardian",
@@ -7319,7 +7319,7 @@
  },
  {
   "id": "gdn-cricket-HdUJD-jb6sQC4KYR",
-  "title": "Australia stumble before rain delays halt New Zealand momentum in Boxing Day Test",
+  "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
   "source": "The Guardian",
   "date": "2026-12-26T06:27:54.000Z",
   "images": {},
