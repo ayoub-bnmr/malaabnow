@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-26T15:30:23.240Z",
+  "date": "2026-12-26T15:44:41.126Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,15 @@
   "id": "sky-Rmt1xqt7hi0HN6QP",
   "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
   "source": "Sky Sports",
-  "date": "2026-12-26T15:30:22.472Z",
+  "date": "2026-12-26T15:44:40.099Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-sva3XQiFCEawtqF_",
+  "title": "INCRÍVEL: irritou-se com o capitão e arrancou-lhe a braçadeira",
+  "source": "Maisfutebol",
+  "date": "2026-12-26T15:40:00.000Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +137,31 @@
   "id": "guardian-ldzuex7Uv2xEDOf6",
   "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
   "source": "The Guardian",
-  "date": "2026-12-26T15:24:55.000Z",
+  "date": "2026-12-26T15:39:28.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-k9abWKoeQwmGsCn5",
+  "title": "Serie A: Antonio Calabro nuovo tecnico Lecce, si attende l'ufficialità da parte club",
+  "source": "ANSA",
+  "date": "2026-12-26T15:39:15.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-GHXwTtcELqpGKoAj",
+  "title": "Real Madrid : Jude Bellingham et Kylian Mbappé discutent pour prolonger",
+  "source": "So Foot",
+  "date": "2026-12-26T15:32:48.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-FwnL7vQSeWBMmtFI",
+  "title": "مونديال 2030: صحافي إسباني في الإتجاه المعاكس!",
+  "source": "المنتخب",
+  "date": "2026-12-26T15:26:45.000Z",
   "images": {},
   "pin": false
  },
@@ -543,7 +575,7 @@
  },
  {
   "id": "sky-O5GA0j0yzOUUqokO",
-  "title": "Celtic vs Motherwell LIVE!",
+  "title": "Celtic pushing for opener vs Motherwell LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-26T13:45:00.000Z",
   "images": {},
@@ -607,7 +639,7 @@
  },
  {
   "id": "sky-7XdfXBpghoz6Z-kN",
-  "title": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
+  "title": "Spurs on top vs Bournemouth after Maddison opener LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-26T13:28:00.000Z",
   "images": {},
@@ -759,7 +791,7 @@
  },
  {
   "id": "sky-1mPqYKlOgSV4qdQB",
-  "title": "Ipswich start life without O'Neil vs Brentford LIVE!",
+  "title": "Ipswich looking improved without O'Neil vs Brentford LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-26T12:50:00.000Z",
   "images": {},
@@ -7278,42 +7310,26 @@
   "pin": false
  },
  {
-  "id": "corrieresport-it-elT4PSBINSNsQ9xK",
-  "title": "Milei soffia sul fuoco delle Malvinas: \"L'Argentina può entrarne in possesso\"",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-24T09:20:31.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-yCvrgW809BsN_HuG",
-  "title": "Notre journaliste Christophe Gleizes fait citoyen d’honneur de la ville de Carhaix-Plouguer (Finistère), passera",
-  "source": "So Foot",
-  "date": "2026-12-24T09:20:19.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hurriyet-tr-ZlPuzHTkfSXd-mKB",
-  "title": "Fenerbahçe'den Türk futboluna çağrı: Köklü sistem değişikliği zorunludur!",
-  "source": "Hürriyet",
-  "date": "2026-12-24T09:20:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-7uBgDMREFsBKrpiS",
-  "title": "Soumise à de grosses pertes financières, DAZN pourrait envisager une vente",
-  "source": "So Foot",
-  "date": "2026-12-24T09:15:02.000Z",
+  "id": "bbc-cricket-G91S4W6g9FD4ikzx",
+  "title": "Bavuma battles before England dismiss SA for 247",
+  "source": "BBC Sport",
+  "date": "2026-12-26T15:43:45.000Z",
   "images": {},
   "pin": false
  },
  {
   "id": "gdn-cricket-KcNL89NGKeSGwQie",
-  "title": "South Africa v England: second men’s cricket Test, day one – live",
+  "title": "South Africa v England: second men’s cricket Test, day one – live reaction",
   "source": "The Guardian",
-  "date": "2026-12-26T15:29:09.000Z",
+  "date": "2026-12-26T15:41:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-cricket-UU85FlBUgwnNLdUk",
+  "title": "England captain Root returns after injury scare",
+  "source": "BBC Sport",
+  "date": "2026-12-26T15:37:42.000Z",
   "images": {},
   "pin": false
  },
@@ -7322,14 +7338,6 @@
   "title": "The best Australian sporting moments – in pictures",
   "source": "The Guardian",
   "date": "2026-12-26T14:00:23.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-cricket-UU85FlBUgwnNLdUk",
-  "title": "England captain Root returns after injury scare",
-  "source": "BBC Sport",
-  "date": "2026-12-26T13:53:31.000Z",
   "images": {},
   "pin": false
  },
@@ -7360,14 +7368,6 @@
  {
   "id": "bbc-cricket-sxTjcl7w3myAR6Pk",
   "title": "Melbourne Stars defeat Perth Scorchers by 31 runs - Big Bash scorecard",
-  "source": "BBC Sport",
-  "date": "2026-12-26T00:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-cricket-hAsm3iR_BcOP9pdh",
-  "title": "Sydney Sixers beat Brisbane Heat by 27 runs - Big Bash scorecard",
   "source": "BBC Sport",
   "date": "2026-12-26T00:00:00.000Z",
   "images": {},
@@ -9718,6 +9718,14 @@
   "pin": false
  },
  {
+  "id": "cnn-arabic-sport-GJSjK81A5CoUgnI7",
+  "title": "\"أمر سخيف\".. بوستيكوغلو ينفجر غضبًا بسبب موعد مباراة النصر والوصل",
+  "source": "CNN عربية",
+  "date": "2026-12-26T15:35:06.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-FwnL7vQSeWBMmtFI",
   "title": "مونديال 2030: صحافي إسباني في الإتجاه المعاكس!",
   "source": "المنتخب",
@@ -10026,14 +10034,6 @@
   "title": "ياسر زابيري تابع التعادل السلبي للكوكب من المدرجات",
   "source": "المنتخب",
   "date": "2026-12-25T18:56:49.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-n15uSOEcIHtiRLJQ",
-  "title": "الكوكب المراكشي يتصدر البطولة مؤقتا",
-  "source": "هسبريس",
-  "date": "2026-12-25T18:07:53.000Z",
   "images": {},
   "pin": false
  },
