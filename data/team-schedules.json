@@ -5918,8 +5918,16 @@
   "250": {
    "name": "St Mirren",
    "league": "sco.1",
-   "fetchedAt": "2026-12-20T11:14:02.588Z",
+   "fetchedAt": "2026-12-26T17:07:45.411Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Dundee",
+     "home": false,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Falkirk",
@@ -6077,8 +6085,16 @@
   "254": {
    "name": "Falkirk",
    "league": "sco.1",
-   "fetchedAt": "2026-12-20T11:14:02.980Z",
+   "fetchedAt": "2026-12-26T17:07:45.818Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Dundee United",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "St Mirren",
@@ -6236,7 +6252,7 @@
   "256": {
    "name": "Celtic",
    "league": "uefa.europa",
-   "fetchedAt": "2026-12-20T14:46:29.173Z",
+   "fetchedAt": "2026-12-26T17:07:47.048Z",
    "matches": [
     {
      "date": "2026-12-10T17:45Z",
@@ -6450,8 +6466,16 @@
   "263": {
    "name": "Aberdeen",
    "league": "sco.1",
-   "fetchedAt": "2026-12-20T14:46:28.704Z",
+   "fetchedAt": "2026-12-26T17:07:46.640Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "St Johnstone",
+     "home": false,
+     "gf": 3,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T12:00Z",
      "opponent": "Celtic",
@@ -6609,8 +6633,16 @@
   "264": {
    "name": "Dundee United",
    "league": "sco.1",
-   "fetchedAt": "2026-12-20T11:14:03.492Z",
+   "fetchedAt": "2026-12-26T17:07:46.228Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Falkirk",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Kilmarnock",
@@ -7014,8 +7046,16 @@
   "331": {
    "name": "Brighton & Hove Albion",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:27:11.699Z",
+   "fetchedAt": "2026-12-26T17:07:47.824Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Fulham",
+     "home": false,
+     "gf": 4,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T14:00Z",
      "opponent": "Ipswich Town",
@@ -7149,8 +7189,16 @@
   "337": {
    "name": "Brentford",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:12.230Z",
+   "fetchedAt": "2026-12-26T17:07:50.186Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Ipswich Town",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T12:30Z",
      "opponent": "Newcastle United",
@@ -7284,8 +7332,16 @@
   "349": {
    "name": "AFC Bournemouth",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:04.372Z",
+   "fetchedAt": "2026-12-26T17:07:48.621Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Tottenham Hotspur",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Coventry City",
@@ -8380,8 +8436,16 @@
   "366": {
    "name": "Sunderland",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:47:17.220Z",
+   "fetchedAt": "2026-12-26T17:07:47.438Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Everton",
+     "home": false,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T14:00Z",
      "opponent": "Crystal Palace",
@@ -8515,8 +8579,16 @@
   "367": {
    "name": "Tottenham Hotspur",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:11.078Z",
+   "fetchedAt": "2026-12-26T17:07:49.407Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "AFC Bournemouth",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T17:30Z",
      "opponent": "Liverpool",
@@ -8650,8 +8722,16 @@
   "368": {
    "name": "Everton",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:47:18.687Z",
+   "fetchedAt": "2026-12-26T17:07:49.003Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Sunderland",
+     "home": true,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T14:00Z",
      "opponent": "Nottingham Forest",
@@ -8785,8 +8865,16 @@
   "370": {
    "name": "Fulham",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:11.843Z",
+   "fetchedAt": "2026-12-26T17:07:49.795Z",
    "matches": [
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Brighton & Hove Albion",
+     "home": true,
+     "gf": 0,
+     "ga": 4,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Leeds United",
@@ -8920,7 +9008,7 @@
   "373": {
    "name": "Ipswich Town",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:27:12.408Z",
+   "fetchedAt": "2026-12-26T17:07:48.208Z",
    "matches": [
     {
      "date": "2026-12-20T14:00Z",
@@ -22371,5 +22459,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T16:57:23.223Z"
+ "updatedAt": "2026-12-26T17:07:50.536Z"
 }

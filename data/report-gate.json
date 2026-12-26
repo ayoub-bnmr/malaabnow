@@ -1,7 +1,7 @@
 {
- "at": "2026-12-26T16:57:26.707Z",
- "ok": 98,
- "bad": 13,
+ "at": "2026-12-26T17:07:54.853Z",
+ "ok": 112,
+ "bad": 16,
  "matches": {
   "401874777": {
    "ok": true,
@@ -92,6 +92,40 @@
    "ok": true,
    "problems": []
   },
+  "401878297": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Mats Knoester appears for St Johnstone and Aberdeen"
+    },
+    {
+     "rule": 5,
+     "detail": "Mats Knoester not in the St Johnstone squad"
+    }
+   ]
+  },
+  "401878300": {
+   "ok": true,
+   "problems": []
+  },
+  "401878301": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Ashley Hay appears for St Mirren and Dundee"
+    },
+    {
+     "rule": 5,
+     "detail": "Ashley Hay not in the St Mirren squad"
+    }
+   ]
+  },
+  "401878302": {
+   "ok": true,
+   "problems": []
+  },
   "401878303": {
    "ok": true,
    "problems": []
@@ -136,6 +170,14 @@
    "problems": []
   },
   "401878308": {
+   "ok": true,
+   "problems": []
+  },
+  "401878731": {
+   "ok": true,
+   "problems": []
+  },
+  "401878734": {
    "ok": true,
    "problems": []
   },
@@ -214,6 +256,14 @@
    "ok": true,
    "problems": []
   },
+  "401879196": {
+   "ok": true,
+   "problems": []
+  },
+  "401879197": {
+   "ok": true,
+   "problems": []
+  },
   "401879198": {
    "ok": true,
    "problems": []
@@ -242,7 +292,48 @@
    "ok": true,
    "problems": []
   },
+  "401879678": {
+   "ok": true,
+   "problems": []
+  },
+  "401879679": {
+   "ok": true,
+   "problems": []
+  },
+  "401879680": {
+   "ok": true,
+   "problems": []
+  },
   "401879681": {
+   "ok": true,
+   "problems": []
+  },
+  "401880069": {
+   "ok": true,
+   "problems": []
+  },
+  "401880070": {
+   "ok": true,
+   "problems": []
+  },
+  "401880071": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Madiodio Dia not in the Watford squad"
+    }
+   ]
+  },
+  "401880072": {
+   "ok": true,
+   "problems": []
+  },
+  "401880073": {
+   "ok": true,
+   "problems": []
+  },
+  "401880074": {
    "ok": true,
    "problems": []
   },
