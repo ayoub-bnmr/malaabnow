@@ -184,6 +184,7 @@ const u = {
   sportComp: (l, id, slug) => `${BASE}/${l}/${id}/${slug}/`,
   links: (l) => `${BASE}/${l}/links/`,
   about: (l) => `${BASE}/${l}/about/`,
+  advertise: (l) => `${BASE}/${l}/advertise/`,
   worldCup: (l) => `${BASE}/${l}/world-cup-2030/`,
   afcon: (l) => `${BASE}/${l}/afcon-2027/`,
   privacy: (l) => `${BASE}/${l}/privacy/`,
@@ -295,7 +296,7 @@ ${body}
     <p class="muted">${esc(t(lang, 'legalNote'))}</p>
     <p class="muted">${esc(t(lang, 'dataSources'))}: ESPN (scores, fixtures, line-ups, standings) · BBC Sport, The Guardian, Sky Sports, ESPN, Marca, Sport360 (news).</p>
     ${liveSocials().length ? `<p class="muted">${esc(linksStr(lang).follow)}: ${liveSocials().map((s2) => `<a href="${esc(s2.url)}" rel="noopener" target="_blank">${esc(s2.label)}</a>`).join(' · ')}</p>` : ''}
-    <p class="muted"><a href="${u.about(lang)}">${esc(t(lang, 'about'))}</a> · <a href="${u.privacy(lang)}">${lang === 'ar' ? 'الخصوصية' : 'Privacy'}</a> ${hasNews(lang) ? `· <a href="${u.news(lang)}">${esc(t(lang, 'news'))}</a> ` : ''}· <a href="${u.worldCup(lang)}">${esc(WC_NAV[lang] || WC_NAV.en)}</a> · <a href="${u.afcon(lang)}">${esc(AFCON_NAV[lang] || AFCON_NAV.en)}</a> ${TEAM_LANGS.has(lang) ? `· <a href="${P(`/${lang}/teams/`)}">${esc(lang === 'ar' ? 'كل الأندية' : 'All teams')}</a> ` : ''}· <a href="https://ayoub-bnmr.github.io/" rel="noopener">${esc(({ ar: 'موقع التقنية', en: 'Tech site', fr: 'Site tech', es: 'Sitio de tecnología', pt: 'Site de tecnologia', de: 'Tech-Seite', it: 'Sito tech', tr: 'Teknoloji sitesi' })[lang] || 'Tech site')}</a>${hasNews(lang) ? ` · <a href="${P(`/${lang}/rss.xml`)}">RSS</a>` : ''}</p>
+    <p class="muted"><a href="${u.about(lang)}">${esc(t(lang, 'about'))}</a>${['ar', 'fr', 'en'].includes(lang) ? ` · <a href="${u.advertise(lang)}">${lang === 'ar' ? 'أعلن معنا' : lang === 'fr' ? 'Publicité' : 'Advertise'}</a>` : ''} · <a href="${u.privacy(lang)}">${lang === 'ar' ? 'الخصوصية' : 'Privacy'}</a> ${hasNews(lang) ? `· <a href="${u.news(lang)}">${esc(t(lang, 'news'))}</a> ` : ''}· <a href="${u.worldCup(lang)}">${esc(WC_NAV[lang] || WC_NAV.en)}</a> · <a href="${u.afcon(lang)}">${esc(AFCON_NAV[lang] || AFCON_NAV.en)}</a> ${TEAM_LANGS.has(lang) ? `· <a href="${P(`/${lang}/teams/`)}">${esc(lang === 'ar' ? 'كل الأندية' : 'All teams')}</a> ` : ''}· <a href="https://ayoub-bnmr.github.io/" rel="noopener">${esc(({ ar: 'موقع التقنية', en: 'Tech site', fr: 'Site tech', es: 'Sitio de tecnología', pt: 'Site de tecnologia', de: 'Tech-Seite', it: 'Sito tech', tr: 'Teknoloji sitesi' })[lang] || 'Tech site')}</a>${hasNews(lang) ? ` · <a href="${P(`/${lang}/rss.xml`)}">RSS</a>` : ''}</p>
   </div>
 </footer>
 <script src="${BASE}/assets/live.js${ASSET_V}" defer></script>
@@ -2285,6 +2286,172 @@ ${(() => {
       lang, title: `${t(lang, 'about')} · ${BRAND}`, desc: t(lang, 'legalNote'),
       canonical: u.about(lang), altFor: (l) => u.about(l), body: aboutBody,
     }));
+
+    // ADVERTISE — the page that lets a visitor become a paying advertiser without
+    // anyone chasing anyone. Arabic and French first (the advertisers we can reach
+    // from Morocco), English too. Prices are the owner's own: 300 MAD a month for a
+    // banner, 500 MAD for a sponsored article. No discount is offered on this page;
+    // a free extra week is.
+    if (['ar', 'fr', 'en'].includes(lang)) {
+      const ADV_EMAIL = 'ayoubtest07@gmail.com';
+      const A = {
+        ar: {
+          title: 'أعلن معنا',
+          h1: 'أعلن على MalaabNow',
+          lead: 'موقع كرة قدم كيتحدث كل شي دقائق، بثماني لغات. إعلانك كيوصل لناس كيتابعو الكورة كل نهار.',
+          desc: 'أعلن على MalaabNow: بانير بـ300 درهم فالشهر، ولا مقال ممول بـ500 درهم، على موقع كرة قدم كيتحدث كل دقائق بثماني لغات.',
+          whatH: 'شنو هو MalaabNow',
+          what: 'نتائج مباشرة، مواعيد المباريات، الترتيب، وآخر الأخبار ديال الدوريات المغربية والعربية والأوروبية. الموقع كيتبنى من جديد كل شي دقائق، وكينشر أكثر من ألف صفحة كتتجدد فاليوم، بثماني لغات: العربية، الفرنسية، الإنجليزية، الإسبانية، البرتغالية، الألمانية، الإيطالية والتركية.',
+          whoH: 'شكون كيزور الموقع',
+          who: 'جمهور كرة القدم: مغاربة، وعرب، وأوروبيين كيتابعو الدوريات الكبرى، كيجيو للموقع باش يشوفو النتيجة ولا المواعيد ولا الخبر.',
+          numbers: 'الأرقام الحقيقية ديال الزوار كنعطيهم ليك قبل ما تخلص: عدد الزيارات والمشاهدات من GoatCounter، بلا تقديرات وبلا مبالغة. الموقع جديد، وهادشي هو اللي كيخلي الثمن رخيص دابا.',
+          offersH: 'العروض',
+          offers: [
+            'بانير 728×90 أو 300×250، فكل صفحات الموقع، لمدة شهر: 300 درهم.',
+            'مقال ممول: كيتكتب بالعربية، كيتنشر فقسم الأخبار، كيتفهرس فغوغل، وكيبقى منشور، مع رابط لموقعك: 500 درهم.',
+          ],
+          getsH: 'شنو كتاخد',
+          gets: [
+            'الظهور فكل صفحات الموقع، ماشي غير فصفحة وحدة.',
+            'البانير كنجهزوه بالمقاس ديالك، وإلا عندك تصميم كتحطو.',
+            'المقال الممول كيتكتب من عندنا بالعربية، وكتصادق عليه قبل النشر.',
+            'تقرير شهري: عدد الظهورات والنقرات.',
+            'بلا مصاريف تنصيب، وبلا التزام: شهر واحد وكافي.',
+          ],
+          howH: 'كيفاش كتخلص',
+          how: [
+            'كتصيفط إيميل بالعرض اللي بغيتي.',
+            'كنتفقو على التاريخ والتصميم.',
+            'الإعلان كيطلع فـ24 ساعة.',
+            'كتخلص بعد ما تشوفو خدام: تحويل بنكي ولا كاش.',
+          ],
+          notH: 'شنو ما كنقبلوش',
+          not: 'ما كنقبلوش إعلانات القمار والرهان، الكحول، المحتوى للكبار، ولا أي بث مقرصن. هاد القاعدة ثابتة وما كتناقش.',
+          faqH: 'أسئلة',
+          faq: [
+            ['شحال من زائر عندكم؟', 'الأرقام كنسلموها قبل الاتفاق، من GoatCounter. ما كنعطيوش أرقام بالكذب.'],
+            ['واش نقدر نبدل البانير؟', 'مرة فالشهر، بلا فلوس.'],
+            ['شحال كيبقى المقال؟', 'كيبقى منشور، وممكن نحدثوه من بعد.'],
+            ['واش خاصني نعرف التصميم؟', 'لا، كنجهزوه.'],
+          ],
+          cta: 'صيفط إيميل',
+          subject: 'إعلان على MalaabNow',
+          reply: 'كنجاوبو فـ24 ساعة، من الاثنين للسبت.',
+        },
+        fr: {
+          title: 'Publicité',
+          h1: 'Faites-vous connaître sur MalaabNow',
+          lead: 'Un site de football remis à jour toutes les quelques minutes, en huit langues. Votre annonce touche des gens qui suivent le foot chaque jour.',
+          desc: 'Publicité sur MalaabNow : une bannière à 300 DH par mois, ou un article sponsorisé à 500 DH, sur un site de football actualisé en continu en huit langues.',
+          whatH: 'Ce qu’est MalaabNow',
+          what: 'Scores en direct, calendrier des matchs, classements et dernières nouvelles des championnats marocains, arabes et européens. Le site est reconstruit toutes les quelques minutes et publie plus de mille pages remises à jour chaque jour, en huit langues : arabe, français, anglais, espagnol, portugais, allemand, italien et turc.',
+          whoH: 'Qui visite le site',
+          who: 'Le public du football : des Marocains, des lecteurs du monde arabe et des Européens qui suivent les grands championnats, et qui viennent voir un score, un horaire ou une nouvelle.',
+          numbers: 'Les chiffres réels de visites, je vous les donne avant tout paiement : visites et pages vues depuis GoatCounter, sans estimation et sans exagération. Le site est jeune, et c’est ce qui rend le tarif bas aujourd’hui.',
+          offersH: 'Les offres',
+          offers: [
+            'Bannière 728×90 ou 300×250, sur toutes les pages du site, pendant un mois : 300 DH.',
+            'Article sponsorisé : rédigé en arabe, publié dans la rubrique actualités, indexé par Google et laissé en ligne, avec un lien vers votre site : 500 DH.',
+          ],
+          getsH: 'Ce que vous obtenez',
+          gets: [
+            'La présence sur toutes les pages du site, pas sur une seule.',
+            'La bannière est préparée à votre format, ou j’installe votre propre visuel.',
+            'L’article est écrit par nous en arabe, et vous le validez avant publication.',
+            'Un rapport mensuel : impressions et clics.',
+            'Aucun frais d’installation, aucun engagement : un mois suffit.',
+          ],
+          howH: 'Comment on procède',
+          how: [
+            'Vous envoyez un e-mail avec l’offre choisie.',
+            'On fixe la date et le visuel.',
+            'L’annonce est en ligne sous 24 heures.',
+            'Vous payez une fois que vous l’avez vue en ligne : virement bancaire ou espèces.',
+          ],
+          notH: 'Ce que nous refusons',
+          not: 'Nous n’acceptons pas les annonces de paris et de jeux d’argent, d’alcool, de contenu pour adultes, ni aucun flux de diffusion piraté. Cette règle est ferme.',
+          faqH: 'Questions',
+          faq: [
+            ['Combien de visiteurs avez-vous ?', 'Les chiffres sont donnés avant l’accord, depuis GoatCounter. Nous n’annonçons pas de chiffres inventés.'],
+            ['Puis-je changer la bannière ?', 'Une fois par mois, sans frais.'],
+            ['Combien de temps reste l’article ?', 'Il reste en ligne, et peut être mis à jour plus tard.'],
+            ['Dois-je fournir un visuel ?', 'Non, nous le préparons.'],
+          ],
+          cta: 'Envoyer un e-mail',
+          subject: 'Publicité sur MalaabNow',
+          reply: 'Nous répondons sous 24 heures, du lundi au samedi.',
+        },
+        en: {
+          title: 'Advertise',
+          h1: 'Advertise on MalaabNow',
+          lead: 'A football site rebuilt every few minutes, in eight languages. Your ad reaches people who follow football every day.',
+          desc: 'Advertise on MalaabNow: a banner for 300 MAD a month, or a sponsored article for 500 MAD, on a football site updated continuously in eight languages.',
+          whatH: 'What MalaabNow is',
+          what: 'Live scores, fixtures, tables and the latest news from Moroccan, Arab and European leagues. The site is rebuilt every few minutes and publishes more than a thousand refreshed pages a day, in eight languages: Arabic, French, English, Spanish, Portuguese, German, Italian and Turkish.',
+          whoH: 'Who visits',
+          who: 'Football readers: Moroccans, readers across the Arab world and Europeans who follow the big leagues, coming to check a score, a kick-off time or a story.',
+          numbers: 'The real visitor numbers are given to you before any payment: visits and page views from GoatCounter, with no estimates and no inflation. The site is young, and that is what keeps the price low today.',
+          offersH: 'The offers',
+          offers: [
+            'Banner 728×90 or 300×250, across every page of the site, for one month: 300 MAD.',
+            'Sponsored article: written in Arabic, published in the news section, indexed by Google and left online, with a link to your site: 500 MAD.',
+          ],
+          getsH: 'What you get',
+          gets: [
+            'Placement across every page of the site, not one page.',
+            'The banner is prepared in your size, or I install your own artwork.',
+            'The article is written by us in Arabic, and you approve it before it goes live.',
+            'A monthly report: impressions and clicks.',
+            'No setup fee and no commitment: one month is enough.',
+          ],
+          howH: 'How it works',
+          how: [
+            'You send an email with the offer you want.',
+            'We agree the date and the artwork.',
+            'The ad is live within 24 hours.',
+            'You pay once you have seen it live: bank transfer or cash.',
+          ],
+          notH: 'What we refuse',
+          not: 'We do not accept betting and gambling ads, alcohol, adult content, or any pirated stream. That rule is fixed.',
+          faqH: 'Questions',
+          faq: [
+            ['How many visitors do you have?', 'The numbers are given before we agree, from GoatCounter. We do not quote invented figures.'],
+            ['Can I change the banner?', 'Once a month, at no cost.'],
+            ['How long does the article stay?', 'It stays online, and can be updated later.'],
+            ['Do I need to supply artwork?', 'No, we prepare it.'],
+          ],
+          cta: 'Send an email',
+          subject: 'Advertising on MalaabNow',
+          reply: 'We answer within 24 hours, Monday to Saturday.',
+        },
+      }[lang];
+      const advBody = `<section class="hero"><h1>${esc(A.h1)}</h1><p class="lead">${esc(A.lead)}</p></section>
+<section class="block prose">
+<h2>${esc(A.whatH)}</h2>
+<p>${esc(A.what)}</p>
+<h2>${esc(A.whoH)}</h2>
+<p>${esc(A.who)}</p>
+<p>${esc(A.numbers)}</p>
+<h2>${esc(A.offersH)}</h2>
+<ul>${A.offers.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+<h2>${esc(A.getsH)}</h2>
+<ul>${A.gets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+<h2>${esc(A.howH)}</h2>
+<ol>${A.how.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>
+<h2>${esc(A.notH)}</h2>
+<p>${esc(A.not)}</p>
+<h2>${esc(A.faqH)}</h2>
+${A.faq.map(([q, a]) => `<p><strong>${esc(q)}</strong><br>${esc(a)}</p>`).join('\n')}
+<p style="margin-top:24px"><a class="btn buy" href="mailto:${ADV_EMAIL}?subject=${encodeURIComponent(A.subject)}">${esc(A.cta)}</a></p>
+<p class="muted">${esc(A.reply)} · ${ADV_EMAIL}</p>
+</section>`;
+      write(`${lang}/advertise/index.html`, layout({
+        lang, title: `${A.title} · ${BRAND}`, desc: A.desc,
+        canonical: u.advertise(lang),
+        altFor: (l) => (['ar', 'fr', 'en'].includes(l) ? u.advertise(l) : u.home(l)), altCodes: ['ar', 'fr', 'en'],
+        body: advBody,
+      }));
+    }
 
     // WORLD CUP 2030 HUB — Arabic and French first, English too. Facts only from
     // named sources, and the page states what is still unconfirmed.
