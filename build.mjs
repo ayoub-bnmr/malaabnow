@@ -672,6 +672,17 @@ async function main() {
   console.log('fetching news…');
   let news = await newsItems();
   console.log('news fetched raw:', news.length);
+  // The owner's rule, absolute: no match stream, no mirror, no "watch here" link, ever.
+  // The how-to-watch desks (FourFourTwo among them) publish headlines shaped like
+  // "Watch X vs Y: FREE streams", and a headline that promises a stream is the same
+  // promise whether or not our article links to an official broadcaster. Those stories
+  // are dropped at the door, before a page is written for them.
+  const WATCH_PROMISE = /\b(?:how to watch|where to watch|live ?stream|free stream|stream(?:ing)? (?:link|online|free)|watch .{3,60}?\b(?:vs?\.?|v)\b.{3,40}?(?:free|live|stream))\b/i;
+  const dropped = news.filter((n) => WATCH_PROMISE.test(`${n.title || ''} ${n.desc || ''}`));
+  if (dropped.length) {
+    console.log('dropped watch-promise items:', dropped.length, dropped.slice(0, 3).map((n) => n.title));
+    news = news.filter((n) => !WATCH_PROMISE.test(`${n.title || ''} ${n.desc || ''}`));
+  }
   // Feed health: what each desk actually delivered in this build. A page count cannot
   // tell a retired feed from a quiet one, because the store keeps old stories for three
   // weeks; this file records the fetch itself, so a desk that stops answering shows up
