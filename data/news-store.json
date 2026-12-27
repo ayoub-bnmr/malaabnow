@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T19:22:28.003Z",
+  "date": "2026-12-27T19:28:52.330Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -28,7 +28,7 @@
   "title": "DIRECT. Crystal Palace-Arsenal: suivez en live le derby londonien de Premier League en live",
   "link": "https://rmcsport.bfmtv.com/football/premier-league/direct-premier-league-suivez-en-live-le-derby-londonien-de-ce-boxing-day-entre-crystal-palace-et-arsenal_LS-202612270165.html",
   "desc": "Arsenal et Crystal Palace débutent leur week-end de Boxing Day ce dimanche 27 décembre avec ce beau derby à enjeu à Selhurst Park. En tête de championnat, Arsenal veut accentuer son avance sur les Cityzens. Du côté de Palace, l'urgence est au maintien avec un duel à distance à suivre en bas de tableau. Suivez en direct le match sur ce live commenté de RMC Sport, avec un coup d'envoi à 20h.",
-  "date": "2026-12-27T19:21:13.000Z",
+  "date": "2026-12-27T19:27:35.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
@@ -36,6 +36,42 @@
   "nativeLang": "fr",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sofoot-fr-6sUFEixnnN9UVoX5",
+  "feed": "sofoot-fr",
+  "source": "So Foot",
+  "weight": 3,
+  "title": "Manchester United : Bruno Fernandes n’est plus qu’à une passe d’égaler le record de Mesut Özil",
+  "link": "https://www.sofoot.com/breves/manchester-united-bruno-fernandes-nest-plus-qua-une-passe-degaler-le-record-de-mesut-ozil",
+  "desc": "",
+  "date": "2026-12-27T19:24:07.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "almountakhab-gd5nyldiYHAiaDTD",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "حصاد الدورة 14 من القسم الثاني: انتصارات حاسمة للسوالم والمسيرة وتعادلان في وجدة وأبي الجعد",
+  "link": "https://www.almountakhab.com/node/13234565",
+  "desc": "أسدل الستار على منافسات الدورة الرابعة عشرة من البطولة الوطنية الاحترافية \"إنوي\" لكرة القدم للقسم الثاني، التي عرفت إثارة وتنافسية واضحتين على مدار يومي السبت 26 والأحد 27 دجنبر، مع تسجيل انتصارات لافتة خارج الميدان وأخرى مريحة لأصحاب الأرض، مقابل حضر…",
+  "date": "2026-12-27T19:19:05.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -292,6 +328,27 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-transfers-tGNrPxwKZ6BflZV2",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Man Utd latest: Pochettino makes Rashford stance clear amid Bayern links",
+  "link": "https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "desc": "",
+  "date": "2026-12-27T19:00:00.000Z",
+  "tr": {
+   "ar": "آخر أخبار مانشستر يونايتد: بوكيتينو يوضح الحاجة إلى \"محاربين\" في يناير",
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -1756,7 +1813,7 @@
   "feed": "sky",
   "source": "Sky Sports",
   "weight": 4,
-  "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
+  "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
   "link": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
   "desc": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
   "date": "2026-12-27T17:13:00.000Z",
@@ -4231,27 +4288,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": null,
-  "status": null
- },
- {
-  "id": "sky-transfers-tGNrPxwKZ6BflZV2",
-  "feed": "sky-transfers",
-  "source": "Sky Sports",
-  "weight": 3,
-  "title": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane",
-  "link": "https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "desc": "",
-  "date": "2026-12-27T13:31:00.000Z",
-  "tr": {
-   "ar": "آخر أخبار مانشستر يونايتد: بوكيتينو يوضح الحاجة إلى \"محاربين\" في يناير",
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
   "status": null
  },
  {
@@ -16983,48 +17019,6 @@
   "status": null
  },
  {
-  "id": "bbc-gossip-fnhfMZ9FZA2pdK5f",
-  "feed": "bbc-gossip",
-  "source": "BBC Sport",
-  "weight": 3,
-  "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-  "desc": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-  "date": "2026-12-26T12:17:02.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": "rumour"
- },
- {
-  "id": "bbc-fnhfMZ9FZA2pdK5f",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-  "desc": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-  "date": "2026-12-26T12:17:02.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": "rumour"
- },
- {
   "id": "gdn-cricket-SEGxppAo2KPSaeKj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17103,7 +17097,7 @@
   "weight": 3,
   "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
   "link": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
-  "desc": "<ul><li><p>Tourists secure 20-run lead in first innings</p></li><li><p>South Africa reach 83-2 at close, a lead of 63</p></li></ul><p>That one of England’s celebrated quartet of seam bowlers was their undisputed hero on the second day of this Test may not be much of a surprise, but some teammates might have been taken aback, and perhaps even a little ashamed, to find themselves languishing in the ",
+  "desc": "<ul><li><p>Tourists secure 20-run lead in first innings</p></li><li><p>South Africa reach 83-2 at close, a lead of 63</p></li></ul><p>That one of England’s celebrated quartet of seam bowlers was their undisputed hero on the second day may not be much of a surprise, but some teammates might have been taken aback, and perhaps even a little ashamed, to find themselves languishing in the shade of Gus ",
   "date": "2026-12-27T16:15:20.000Z",
   "tr": {},
   "trDesc": {},
