@@ -2276,9 +2276,12 @@ ${adSlot(lang, 'top')}
       { url: 'https://s.click.aliexpress.com/e/_cagd2FEC', kw: ['جوارب', 'chaussettes', 'socks', 'calzettoni'],
         t: { ar: 'جوارب كرة القدم المانعة للانزلاق', fr: 'Chaussettes de foot antidérapantes', en: 'Anti-slip football socks' } },
     ];
-    const affiliateBlock = (lang, title) => {
+    const affiliateBlock = (lang, title, desc = '') => {
       const norm = (x) => (x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-      const t0 = norm(title);
+      // The story's own summary counts as "what the article talks about": a headline
+      // rarely names the boots or the gloves, the standfirst often does, and the link
+      // still belongs to this story and no other.
+      const t0 = `${norm(title)} ${norm(desc)}`;
       // No shop block under a story about someone hurt, ill or dead: the match between the
       // headline and the thing being sold is real, but the timing is not.
       const SOMBRE = ['اصابة', 'إصابة', 'اغماء', 'إغماء', 'وفاة', 'توفي', 'مرض', 'الم', 'ألم', 'مستشفى', 'ازمة', 'أزمة',
@@ -2337,7 +2340,7 @@ ${(() => {
   const hits = PLAYER_PAGES.filter((r) => wordRe(deaccent(r.p.name)).test(deaccent(title))).slice(0, 6);
   return hits.length ? `<section class="block"><h2>${esc(lang === 'ar' ? 'اللاعبون في الخبر' : 'Players in this story')}</h2><ul class="leagues">${hits.map((r) => `<li><a href="${P(`/${lang}/player/${r.slug}/`)}">${esc(r.p.name)}</a></li>`).join('')}</ul></section>` : '';
 })()}
-${affiliateBlock(lang, title)}
+${affiliateBlock(lang, title, n.desc)}
 ${(() => {
   const rel = feed.filter((x) => x.id !== n.id).map((x) => {
     const xTitle = x.tr?.[lang] || x.title;
