@@ -1865,3 +1865,4 @@
 {"key":"2026-12-27|Racing Genk|Lommel SK","date":"2026-12-27T15:00Z","home":"Racing Genk","away":"Lommel SK","hs":"0","as":"1","competition":"bel.1","source":"match-archive","fetchedAt":"2026-12-27T17:03:34.811Z","id":"401878905"}
 {"key":"2026-12-27|Santa Clara|Estrela","date":"2026-12-27T15:30Z","home":"Santa Clara","away":"Estrela","hs":"4","as":"0","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-27T17:34:57.345Z","id":"401885351"}
 {"key":"2026-12-27|Al Nassr|Al Wasl","date":"2026-12-27T16:00Z","home":"Al Nassr","away":"Al Wasl","hs":"1","as":"2","competition":"afc.champions","source":"match-archive","fetchedAt":"2026-12-27T18:06:17.813Z","id":"401912622"}
+{"key":"2026-12-27|Cesena|Pisa","date":"2026-12-27T16:15Z","home":"Cesena","away":"Pisa","hs":"2","as":"0","competition":"ita.2","source":"match-archive","fetchedAt":"2026-12-27T18:16:24.040Z","id":"401899476"}
