@@ -1870,3 +1870,4 @@
 {"key":"2026-12-27|KAA Gent|Antwerp","date":"2026-12-27T17:30Z","home":"KAA Gent","away":"Antwerp","hs":"3","as":"0","competition":"bel.1","source":"match-archive","fetchedAt":"2026-12-27T19:29:34.519Z","id":"401878904"}
 {"key":"2026-12-27|KV Mechelen|Zulte-Waregem","date":"2026-12-27T18:15Z","home":"KV Mechelen","away":"Zulte-Waregem","hs":"2","as":"1","competition":"bel.1","source":"match-archive","fetchedAt":"2026-12-27T20:21:49.140Z","id":"401878900"}
 {"key":"2026-12-27|Sampdoria|Hellas Verona","date":"2026-12-27T18:30Z","home":"Sampdoria","away":"Hellas Verona","hs":"2","as":"3","competition":"ita.2","source":"match-archive","fetchedAt":"2026-12-27T20:31:54.952Z","id":"401899472"}
+{"key":"2026-12-27|Crystal Palace|Arsenal","date":"2026-12-27T19:00Z","home":"Crystal Palace","away":"Arsenal","hs":"1","as":"1","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-27T21:03:23.154Z","id":"401878735"}

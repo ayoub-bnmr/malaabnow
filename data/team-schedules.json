@@ -7801,8 +7801,16 @@
   "359": {
    "name": "Arsenal",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T19:08:13.047Z",
+   "fetchedAt": "2026-12-27T21:12:37.733Z",
    "matches": [
+    {
+     "date": "2026-12-27T19:00Z",
+     "opponent": "Crystal Palace",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T16:30Z",
      "opponent": "Manchester United",
@@ -9493,8 +9501,16 @@
   "384": {
    "name": "Crystal Palace",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:47:17.662Z",
+   "fetchedAt": "2026-12-27T21:12:37.249Z",
    "matches": [
+    {
+     "date": "2026-12-27T19:00Z",
+     "opponent": "Arsenal",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T14:00Z",
      "opponent": "Sunderland",
@@ -22984,5 +23000,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T21:02:23.446Z"
+ "updatedAt": "2026-12-27T21:12:38.084Z"
 }
