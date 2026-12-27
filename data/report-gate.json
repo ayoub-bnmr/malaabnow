@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T07:41:52.854Z",
- "ok": 120,
- "bad": 17,
+ "at": "2026-12-27T07:44:53.400Z",
+ "ok": 119,
+ "bad": 18,
  "matches": {
   "401874777": {
    "ok": true,
@@ -359,8 +359,13 @@
    ]
   },
   "401880072": {
-   "ok": true,
-   "problems": []
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "roster unavailable"
+    }
+   ]
   },
   "401880073": {
    "ok": true,
