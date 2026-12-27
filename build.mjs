@@ -2292,7 +2292,12 @@ ${adSlot(lang, 'top')}
         fr: "Liens d'affiliation : si vous achetez via ces liens, le site perçoit une petite commission, sans surcoût pour vous.",
         en: 'Affiliate links: if you buy through them, the site earns a small commission at no extra cost to you.',
       })[lang] || 'Affiliate links.';
-      const items = hits.map((a) => `<li><a href="${escAttr(a.url)}" rel="nofollow sponsored noopener" target="_blank">${esc(a.t[lang] || a.t.en)}</a></li>`).join('');
+      // Every affiliate click is counted on our own counter, not left to the network's
+      // report, which lands days late and hides which link was pressed. The event name
+      // carries the product, so the dashboard answers "which link gets pressed" the
+      // same hour it happens.
+      const tag = (a) => (a.kw[1] || a.kw[0] || 'item').replace(/[^a-z0-9]+/gi, '-').toLowerCase();
+      const items = hits.map((a) => `<li><a href="${escAttr(a.url)}" rel="nofollow sponsored noopener" target="_blank" data-aff="${escAttr(tag(a))}" onclick="try{window.goatcounter&&window.goatcounter.count({path:'aff-'+this.dataset.aff,title:'affiliate click',event:true})}catch(e){}">${esc(a.t[lang] || a.t.en)}</a></li>`).join('');
       return `<section class="block aff"><h2>${esc(head)}</h2><ul class="leagues">${items}</ul><p class="muted small">${esc(note)}</p></section>`;
     };
 
