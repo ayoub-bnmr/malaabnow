@@ -2582,11 +2582,11 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
   // The root used to be a bare document whose only job was to wait on a third-party
   // country lookup (900 ms timeout) and then redirect. On a phone that is a blank
   // white page with microscopic links, and it was the first thing a new visitor saw.
-  // The Arabic edition now sits at the root and paints at once; the country lookup
-  // still runs, but only after the page is visible, and only to move a visitor whose
-  // country maps to another language.
+  // English is the site's base language (owner's decision, 27 Dec), so the root is the
+  // English edition painted at once; the country lookup still runs, but only after the
+  // page is visible, and only to move a visitor whose country maps to another language.
   function entryPage(suffix, canonicalPath, head = '') {
-    const src = path.join(DIST, 'ar', suffix ? `${suffix}/index.html` : 'index.html');
+    const src = path.join(DIST, 'en', suffix ? `${suffix}/index.html` : 'index.html');
     if (!fs.existsSync(src)) return;
     let html = fs.readFileSync(src, 'utf8');
     html = html
@@ -2595,8 +2595,8 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
       .replace('</head>', `${head}</head>`);
     write(suffix ? `${suffix}/index.html` : 'index.html', html);
   }
-  entryPage('', P('/ar/'), `<script>${GEO_ENHANCE('ar')}</script>`);
-  entryPage('links', P('/ar/links/'), `<meta name="robots" content="noindex,follow"><script>${GEO_ENHANCE('ar', 'links/')}</script>`);
+  entryPage('', P('/en/'), `<script>${GEO_ENHANCE('en')}</script>`);
+  entryPage('links', P('/en/links/'), `<meta name="robots" content="noindex,follow"><script>${GEO_ENHANCE('en', 'links/')}</script>`);
 
   // A mistyped address or an old link used to land on GitHub's own 404 page, which
   // has no viewport meta and therefore renders 980 px wide on a phone: the visitor
@@ -2812,16 +2812,16 @@ function statLabel(lang, key) {
 main().catch((e) => { console.error(e); process.exit(1); });
 
 
-// One short URL for the bio: /links/ is the Arabic links page, painted at once, and
+// One short URL for the bio: /links/ is the English links page, painted at once, and
 // the country lookup afterwards may move the visitor to their own language.
 (() => {
-  const src = path.join(DIST, 'ar/links/index.html');
+  const src = path.join(DIST, 'en/links/index.html');
   if (!fs.existsSync(src)) return;
   let html = fs.readFileSync(src, 'utf8');
   html = html
-    .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${SITE}${P('/ar/links/')}">`)
-    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${SITE}${P('/ar/links/')}">`)
-    .replace('</head>', `<meta name="robots" content="noindex,follow"><script>${GEO_ENHANCE('ar', 'links/')}</script></head>`);
+    .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${SITE}${P('/en/links/')}">`)
+    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${SITE}${P('/en/links/')}">`)
+    .replace('</head>', `<meta name="robots" content="noindex,follow"><script>${GEO_ENHANCE('en', 'links/')}</script></head>`);
   fs.mkdirSync(path.join(DIST, 'links'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'links/index.html'), html);
 })();
