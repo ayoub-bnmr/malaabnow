@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T09:36:05.643Z",
+  "date": "2026-12-27T09:46:19.830Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-27T09:36:04.778Z",
+  "date": "2026-12-27T09:46:19.175Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,31 @@
   "id": "sky-OwZzWlFjplvL1Dgo",
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "source": "Sky Sports",
-  "date": "2026-12-27T09:36:04.778Z",
+  "date": "2026-12-27T09:46:19.175Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-B_KpQbqNgTxGo5gi",
+  "title": "Serie B: scontro al vertice tra Modena e Palermo",
+  "source": "ANSA",
+  "date": "2026-12-27T09:43:01.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-okHPFdjHgtMn4co5",
+  "title": "Tres detenidos en Barcelona y Alicante por estafas en apuestas deportivas",
+  "source": "Marca",
+  "date": "2026-12-27T09:41:50.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-cr3q195arvFqct0l",
+  "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
+  "source": "Football365",
+  "date": "2026-12-27T09:37:24.000Z",
   "images": {},
   "pin": false
  },
@@ -138,6 +162,22 @@
   "title": "Liga : Yan Diomandé évacué d’un concert en Côte d’Ivoire durant ses vacances à cause d’un mouvement de foule",
   "source": "So Foot",
   "date": "2026-12-27T09:35:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "title": "South Africa v England: second Test, day two – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T09:35:03.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-lhHsnjZioWRw8KFQ",
+  "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+  "source": "The Guardian",
+  "date": "2026-12-27T09:34:37.000Z",
   "images": {},
   "pin": false
  },
@@ -210,22 +250,6 @@
   "title": "El Levante ficha en el Porto",
   "source": "Mundo Deportivo",
   "date": "2026-12-27T09:14:23.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-lhHsnjZioWRw8KFQ",
-  "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-  "source": "The Guardian",
-  "date": "2026-12-27T09:13:01.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "title": "South Africa v England: second Test, day two – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T09:10:42.000Z",
   "images": {},
   "pin": false
  },
@@ -2418,14 +2442,6 @@
   "title": "Cardiff's Williams to miss start of Six Nations",
   "source": "BBC Sport",
   "date": "2026-12-26T18:28:49.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ansa-it-B_KpQbqNgTxGo5gi",
-  "title": "Serie B: Avellino travolge Juve Stabia 6-0",
-  "source": "ANSA",
-  "date": "2026-12-26T18:25:16.000Z",
   "images": {},
   "pin": false
  },
@@ -7294,26 +7310,10 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-IvMj1A8Ev5NXezyV",
-  "title": "Dragões em maioria entre goleadores vorazes: o melhor onze do ano em Portugal",
-  "source": "Maisfutebol",
-  "date": "2026-12-25T10:05:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-cricket-5je03S9f-Ly-bOHN",
-  "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
-  "source": "The Guardian",
-  "date": "2026-12-25T10:04:01.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "title": "South Africa v England: second Test, day two – live",
   "source": "The Guardian",
-  "date": "2026-12-27T09:35:03.000Z",
+  "date": "2026-12-27T09:40:30.000Z",
   "images": {},
   "pin": false
  },
