@@ -454,6 +454,18 @@ function dedupeNews(items) {
   });
 }
 
+// The owner's decision, 27 Dec: the strong competitions lead the page. A story about
+// the Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, the Champions League, the
+// Europa League or one of the big clubs sits above a small-league item; inside each
+// group the newest still comes first, and the boost lapses after a day so an old
+// big-club story cannot sit on top of today's news.
+const BIG_LEAGUE = /premier league|champions league|europa league|la ?liga|serie a|bundesliga|ligue 1|world cup|copa|real madrid|barcelona|atletico|man(?:chester)? ?(?:united|utd|city)|liverpool|arsenal|chelsea|tottenham|bayern|dortmund|juventus|ac milan|inter(?: milan)?|napoli|psg|paris (?:saint|st)-germain|benfica|porto|الدوري الإنجليزي|البريميرليغ|دوري أبطال أوروبا|الدوري الأوروبي|الدوري الإسباني|الليغا|الدوري الإيطالي|الدوري الألماني|الدوري الفرنسي|ريال مدريد|برشلونة|أتلتيكو|مانشستر|ليفربول|أرسنال|تشيلسي|بايرن|دورتموند|يوفنتوس|ميلان|إنتر|نابولي|باريس سان جيرمان|بنفيكا|بورتو|كأس العالم/i;
+function bigLeague(n) {
+  const age = Date.now() - (Date.parse(n.date) || 0);
+  if (!(age >= 0 && age < 24 * 3600 * 1000)) return 0;
+  return BIG_LEAGUE.test(`${n.title || ''} ${n.titleTr || ''} ${n.desc || ''}`) ? 1 : 0;
+}
+
 function newsList(lang, items, limit = 8) {
   return dedupeNews(items).slice(0, limit).map((n) => `<article class="nrow">
   ${statusBadge(lang, n)}<a href="${u.article(lang, n.id)}"><h3>${esc(n.titleTr || n.title)}</h3></a>
@@ -1139,7 +1151,14 @@ async function main() {
       .filter((n) => n && n.id)
       .filter((n) => n.local || PAGE_SPORTS.has(n.sport || 'football'))
       .sort((a, b) => (arabicFirst(b) - arabicFirst(a))
+        || (bigLeague(b) - bigLeague(a))
         || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0)));
+    // The home page is a football page (the owner's decision, 27 Dec: football, the
+    // strong competitions first). Cricket, rugby and golf still have their own sections
+    // and their own hub rows, but they do not sit in the home page's news column: a
+    // second-Test live blog between football headlines reads as the wrong site.
+    const homeFeed = feed.filter((n) => (n.sport || 'football') === 'football');
+
     // The hero analysis is a match preview, so it has to be about a match still to
     // come: a preview from a week ago sitting at the top of the home page reads as
     // today's story. Only an editorial whose match starts inside the window below is
@@ -1204,7 +1223,7 @@ ${adSlot(lang, 'mid')}
 ${hasNews(lang) ? `<section class="block two">
   <div>
     <div class="blockhead"><h2>${esc(t(lang, 'latestNews'))}</h2><a class="more" href="${u.news(lang)}">${esc(t(lang, 'allNews'))} →</a></div>
-    <div class="news">${newsList(lang, feed, 24)}</div>
+    <div class="news">${newsList(lang, homeFeed, 24)}</div>
   </div>
   <aside class="side">
     <h3>${esc(t(lang, 'topLeagues'))}</h3>
