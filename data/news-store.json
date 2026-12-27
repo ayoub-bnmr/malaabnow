@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T14:37:32.566Z",
+  "date": "2026-12-27T14:47:54.936Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -28,7 +28,7 @@
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
   "desc": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-  "date": "2026-12-27T14:37:30.533Z",
+  "date": "2026-12-27T14:47:54.213Z",
   "tr": {
    "ar": "نجا دوناروما من الإحراج مرة أخرى مع فوز مانشستر سيتي على نيوكاسل",
    "fr": "Donnarumma évite une nouvelle fois la honte alors que Manchester City bat Newcastle"
@@ -51,7 +51,7 @@
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
   "desc": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-  "date": "2026-12-27T14:37:30.533Z",
+  "date": "2026-12-27T14:47:54.213Z",
   "tr": {
    "ar": "هال يواصل سلسلة انتصاراته على أرضه بهدف التعادل المثير للجدل ضد ليفربول",
    "fr": "Hull prolonge sa série d'invincibilité à domicile avec un but égalisateur controversé contre Liverpool"
@@ -64,6 +64,105 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sofoot-fr-0tsExB_kS7Ahcy_C",
+  "feed": "sofoot-fr",
+  "source": "So Foot",
+  "weight": 3,
+  "title": "Saudi Pro League : Simone Inzaghi, opéré en urgence de l’appendicite, pourrait manquer le choc face à Al-Nassr",
+  "link": "https://www.sofoot.com/breves/saudi-pro-league-simone-inzaghi-opere-en-urgence-de-lappendicite-pourrait-manquer-le-choc-face-a-al-nassr",
+  "desc": "",
+  "date": "2026-12-27T14:42:14.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "guardian-Si2wP0ui6BfW4kPT",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Coventry City v Chelsea: Premier League – live",
+  "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+  "desc": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br>⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Michael.Butler@theguardian.com\">Email Michael</a></p><p><strong>Frank Lampard</strong>,",
+  "date": "2026-12-27T14:38:40.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-7Hv_Jg5kmrG3zLBt",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Antonio Nusa or Vinicius Junior transfer? Mikel Arteta told signings that will elevate Arsenal to next level",
+  "link": "https://www.standard.co.uk/sport/football/arsenal-fc-mikel-arteta-nusa-vinicius-jr-signing-transfer-b1310336.html",
+  "desc": "Jamie Carragher has had some fun managing Arsenal - in a hypothetical scenario",
+  "date": "2026-12-27T14:37:04.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "almountakhab-qYMaWOyeeagt4JZ0",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "لازيو يحصّن نجمه المغربي رضا بلحيان في وجه إغراءات أندية إنكلترا وألمانيا",
+  "link": "https://www.almountakhab.com/node/13234555",
+  "desc": "أغلقت إدارة نادي لازيو الإيطالي الباب أمام رحيل الدولي المغربي رضا بلحيان خلال فترة الانتقالات الشتوية المقبلة، رداً على تقارير إعلامية تحدثت عن اهتمام جاد من أندية نيوكاستل الإنكليزي، وبوروسيا دورتموند ولايبزيغ الألمانيين بضم اللاعب.",
+  "date": "2026-12-27T14:36:37.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "feed": "gdn-cricket",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "South Africa v England: second Test, day two – live",
+  "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+  "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
+  "date": "2026-12-27T14:36:14.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
   "status": null
  },
  {
@@ -148,48 +247,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-Si2wP0ui6BfW4kPT",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Coventry City v Chelsea: Premier League – live",
-  "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-  "desc": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br>⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Michael.Butler@theguardian.com\">Email Michael</a></p><p><strong>Frank Lampard</strong>,",
-  "date": "2026-12-27T14:28:05.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "feed": "gdn-cricket",
-  "source": "The Guardian",
-  "weight": 3,
-  "title": "South Africa v England: second Test, day two – live",
-  "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-  "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T14:26:35.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": "cricket",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
   "status": null
  },
  {
@@ -16924,66 +16981,6 @@
   "status": null
  },
  {
-  "id": "guardian-1gXqpSVB2j8drW-E",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-  "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-  "desc": "<ul><li><p>‘Arsenal, Liverpool won and they spent money’</p></li><li><p>Backs Dominic Solanke to find goalscoring form</p></li></ul><p>Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum.<",
-  "date": "2026-12-25T22:30:05.000Z",
-  "tr": {
-   "ar": "دي زيربي يقول إن على توتنهام الإنفاق في يناير لمواكبة المنافسة",
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": null
- },
- {
-  "id": "guardian-7Hmm4Qlo8kG1QbeS",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-  "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-  "desc": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.”</em> The Swiss team that wear blue and white have earned a reputation for b",
-  "date": "2026-12-25T22:30:04.000Z",
-  "tr": {
-   "ar": "متحدون في النضال: كيف يحتل لوزان، وهو نادٍ آخر تابع لشركة إينيوس، أيضًا قاع الترتيب",
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-4yuXoE28lMzLNE8O",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "\"Il n'abandonne pas l'islam\": le message de soutien de Lovren à Salah, critiqué pour sa photo de Noël",
-  "link": "https://rmcsport.bfmtv.com/football/championnat-turquie/il-n-abandonne-pas-l-islam-le-message-de-soutien-de-lovren-a-salah-critique-pour-sa-photo-de-noel_AN-202612250308.html",
-  "desc": "Comme chaque année, Mohamed Salah a publié le 25 décembre une photo avec sa famille devant un sapin pour souhaiter un \"Joyeux Noël\" à ses fans. Une publication qui fait l’objet de critiques en raison de sa foi, musulmane. Insupportable pour son ex-équipier à Liverpool Dejan Lovren.",
-  "date": "2026-12-25T22:13:13.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16991,7 +16988,7 @@
   "title": "South Africa v England: second Test, day two – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
   "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T14:36:14.000Z",
+  "date": "2026-12-27T14:47:30.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
