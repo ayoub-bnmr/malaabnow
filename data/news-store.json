@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T15:09:44.001Z",
+  "date": "2026-12-27T15:12:27.997Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -28,7 +28,7 @@
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
   "desc": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-  "date": "2026-12-27T15:09:43.001Z",
+  "date": "2026-12-27T15:12:27.193Z",
   "tr": {
    "ar": "نجا دوناروما من الإحراج مرة أخرى مع فوز مانشستر سيتي على نيوكاسل",
    "fr": "Donnarumma évite une nouvelle fois la honte alors que Manchester City bat Newcastle"
@@ -51,7 +51,7 @@
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
   "desc": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-  "date": "2026-12-27T15:09:43.001Z",
+  "date": "2026-12-27T15:12:27.193Z",
   "tr": {
    "ar": "هال يواصل سلسلة انتصاراته على أرضه بهدف التعادل المثير للجدل ضد ليفربول",
    "fr": "Hull prolonge sa série d'invincibilité à domicile avec un but égalisateur controversé contre Liverpool"
@@ -121,6 +121,24 @@
   "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "hespress-sport-FG3wKtANvMYc31n6",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "نجم مغربي الأصل يثير اهتمام الإنجليز",
+  "link": "https://www.hespress.com/%d9%86%d8%ac%d9%85-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d8%a7%d9%84%d8%a3%d8%b5%d9%84-%d9%8a%d8%ab%d9%8a%d8%b1-%d8%a7%d9%87%d8%aa%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2-1862398.html",
+  "desc": "دخل المهاجم الألماني من أصل مغربي يونس ابن طالب دائرة الأسماء التي يراقبها نادي نيوكاسل يونايتد الإنجليزي تحسبا لفترة الانتقالات الشتوية، وفق تقارير إعلامية متخصصة في متابعة أخبار الدوري الألماني وسوق انتقالات اللاعبين نشرت يوم السبت. وأورد موقع “Bulinews”، نقلا عن “The Athletic”، أن النادي الإنجليزي يتابع مهاجم آينتراخت فرانكفورت منذ فترة لعبه في صفوف […] The post نجم مغربي الأصل يثير اهتمام الإن",
+  "date": "2026-12-27T15:01:07.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -16966,27 +16984,6 @@
   "status": null
  },
  {
-  "id": "bbc-cricket-hAsm3iR_BcOP9pdh",
-  "feed": "bbc-cricket",
-  "source": "BBC Sport",
-  "weight": 4,
-  "title": "Sydney Sixers beat Brisbane Heat by 27 runs - Big Bash scorecard",
-  "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243259?at_medium=RSS&at_campaign=rss",
-  "desc": "Latest scorecard as Sydney Sixers face Brisbane Heat in the Big Bash League.",
-  "date": "2026-12-26T00:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": "cricket",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16994,7 +16991,7 @@
   "title": "South Africa v England: second Test, day two – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
   "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T15:06:11.000Z",
+  "date": "2026-12-27T15:09:33.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
