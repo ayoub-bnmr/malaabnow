@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T14:47:54.936Z",
+  "date": "2026-12-27T14:55:29.550Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -28,7 +28,7 @@
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
   "desc": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-  "date": "2026-12-27T14:47:54.213Z",
+  "date": "2026-12-27T14:55:27.953Z",
   "tr": {
    "ar": "نجا دوناروما من الإحراج مرة أخرى مع فوز مانشستر سيتي على نيوكاسل",
    "fr": "Donnarumma évite une nouvelle fois la honte alors que Manchester City bat Newcastle"
@@ -51,7 +51,7 @@
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
   "desc": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-  "date": "2026-12-27T14:47:54.213Z",
+  "date": "2026-12-27T14:55:27.953Z",
   "tr": {
    "ar": "هال يواصل سلسلة انتصاراته على أرضه بهدف التعادل المثير للجدل ضد ليفربول",
    "fr": "Hull prolonge sa série d'invincibilité à domicile avec un but égalisateur controversé contre Liverpool"
@@ -59,6 +59,48 @@
   "trDesc": {
    "fr": "Hull a prolongé sa série d'invincibilité à domicile en Premier League cette saison après un match nul controversé 1-1 contre Liverpool."
   },
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "feed": "gdn-cricket",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "South Africa v England: second Test, day two – live",
+  "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+  "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
+  "date": "2026-12-27T14:47:30.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
+  "id": "guardian-Si2wP0ui6BfW4kPT",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Coventry City v Chelsea: Premier League – live",
+  "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+  "desc": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br>⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Michael.Butler@theguardian.com\">Email Michael</a></p><p><strong>Frank Lampard</strong>,",
+  "date": "2026-12-27T14:44:57.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -80,27 +122,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-Si2wP0ui6BfW4kPT",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Coventry City v Chelsea: Premier League – live",
-  "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-  "desc": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br>⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Michael.Butler@theguardian.com\">Email Michael</a></p><p><strong>Frank Lampard</strong>,",
-  "date": "2026-12-27T14:38:40.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -141,27 +162,6 @@
   "arNative": true,
   "nativeLang": null,
   "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "feed": "gdn-cricket",
-  "source": "The Guardian",
-  "weight": 3,
-  "title": "South Africa v England: second Test, day two – live",
-  "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-  "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T14:36:14.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": "cricket",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
   "kind": null,
   "status": null
  },
@@ -745,7 +745,7 @@
   "weight": 4,
   "title": "Altena's stunning free-kick earns Hearts derby win over Hibs",
   "link": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
-  "desc": "Jordi Altena's stunning second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
+  "desc": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
   "date": "2026-12-27T13:50:00.000Z",
   "tr": {
    "ar": null,
@@ -10312,6 +10312,27 @@
   "status": null
  },
  {
+  "id": "guardian-cmAEjTtgm4TBE-1L",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+  "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+  "desc": "<ul><li><p>Win keeps Hearts in third as Hibs stay joint-bottom</p></li><li><p>Saturday: Rangers win takes advantage of Celtic slip</p></li></ul><p>Jordi Altena scored a magnificent free-kick as <strong>Hearts</strong> closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to city rivals <strong>Hibernian.</strong></p><p>The Dutch right-back notched the only",
+  "date": "2026-12-26T17:19:19.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "almountakhab-0Sph6ZmCof-IVBhD",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -16963,24 +16984,6 @@
   "status": null
  },
  {
-  "id": "ennahar-sport-jP2E6so688kLC1Ig",
-  "feed": "ennahar-sport",
-  "source": "النهار",
-  "weight": 4,
-  "title": "حماش يمنح موافقته للإنتقال لـ فياريال",
-  "link": "https://www.ennaharonline.com/%d8%ad%d9%85%d8%a7%d8%b4-%d9%8a%d9%85%d9%86%d8%ad-%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%aa%d9%87-%d9%84%d9%84%d8%a5%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d9%84%d9%80-%d9%81%d9%8a%d8%a7%d8%b1%d9%8a%d8%a7%d9%84/",
-  "desc": "بات اللاعب ذو الأصول الجزائرية، إلياس حماش، قريبا من خوض تجربة احترافية جديدة في الدوري الإسباني، بعدما قطع نادي فياريال أشواطا متقدمة في مفاوضاته مع كامبور الهولندي. وسط موافقة اللاعب على الانتقال إلى صفوفه خلال الميركاتو الشتوي. وكشف موقع “VoetbalPrimeur” الهولندي، اليوم الجمعة، نقلا عن الصحفي المختص في سوق الانتقالات ماتيو موريتو، أن إدارة فياريال […] The post حماش يمنح موافقته للإنتقال لـ فيار",
-  "date": "2026-12-25T22:30:56.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16988,7 +16991,7 @@
   "title": "South Africa v England: second Test, day two – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
   "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T14:47:30.000Z",
+  "date": "2026-12-27T14:53:44.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
@@ -22417,6 +22420,24 @@
   "status": null
  },
  {
+  "id": "sky-arabic-sport-gTR2LATVmEGNv7sZ",
+  "feed": "sky-arabic-sport",
+  "source": "سكاي نيوز عربية",
+  "weight": 4,
+  "title": "وكلاء اللاعبين.. أباطرة المليارات في كرة القدم",
+  "link": "https://www.skynewsarabia.com/sport/1913966-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%A3%D8%A8%D8%A7%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85",
+  "desc": "تجاوزت عمولات وكلاء لاعبي كرة القدم في سوق الانتقالات الدولية للرجال 1.3 مليار دولار خلال عام 2026، في ثاني أعلى حصيلة منذ بدء الاتحاد الدولي لكرة القدم \"فيفا\" جمع البيانات عام 2017، مما يعكس النفوذ الاقتصادي المتزايد للوسطاء في صناعة اللعبة.",
+  "date": "2026-12-27T14:51:36.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "almountakhab-qYMaWOyeeagt4JZ0",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -23119,24 +23140,6 @@
   "status": null
  },
  {
-  "id": "almountakhab-YOq1KgHASvvbm94S",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "الجيش الملكي يفرض منطقه خارج الديار ويسقط المغرب التطواني بثنائية أنس باش",
-  "link": "https://www.almountakhab.com/node/13234535",
-  "desc": "نجح الجيش الملكي في انتزاع فوز ثمين ومستحق من قلب مدينة تطوان، بعدما تغلب على مضيفه المغرب التطواني بهدفين دون مقابل، في المواجهة التي احتضنها ملعب سانية الرمل مساء اليوم السبت، ضمن منافسات الدورة الثانية عشرة من البطولة الوطنية الاحترافية «إنوي» للقسم الأول…",
-  "date": "2026-12-26T20:42:31.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "cnn-arabic-sport-4_lcwSxdmNO_6-3z",
   "feed": "cnn-arabic-sport",
   "source": "CNN عربية",
@@ -23181,24 +23184,6 @@
   "link": "https://arabic.cnn.com/sport/article/2026/12/23/altercation-between-inter-milan-and-lazio-players",
   "desc": "شهد نهائي كأس السوبر الإيطالي بين لاتسيو ونظيره إنتر ميلان، الذي أُقيم في ملعب \"سان سيرو\"، الثلاثاء، مشاجرة بين لاعبي الفريقين.",
   "date": "2026-12-22T22:57:33.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "general",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "f24-arabic-sport-bg0QD1sOoxCk7Rlx",
-  "feed": "f24-arabic-sport",
-  "source": "فرانس 24",
-  "weight": 4,
-  "title": "في سابقة تاريخية... الجزائري مصطفى براف يتولى رئاسة اتحاد اللجان الأولمبية الوطنية كأول أفريقي",
-  "link": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261208-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A8%D8%B1%D9%91%D8%A7%D9%81-%D8%A3%D9%88%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A3%D9%86%D9%88%D9%83-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
-  "desc": "انتُخب الجزائري مصطفى برّاف، الثلاثاء، رئيسا لاتحاد اللجان الأولمبية الوطنية، ليصبح أول أفريقي يتولى هذا المنصب منذ تأسيس الاتحاد عام 1979. وتغلب على منافسه الإسباني أليخاندرو بلانكو، ليقود الاتحاد خلال الفترة الممتدة بين عامي 2026 و2030.",
-  "date": "2026-12-08T10:01:44.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "general",
