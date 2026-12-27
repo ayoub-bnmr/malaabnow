@@ -216,14 +216,14 @@
  "2026-12-27": {
   "bbc": 23,
   "marca": 23,
+  "standard": 25,
+  "sofoot-fr": 29,
+  "md-es": 30,
   "marca-es": 30,
   "rmc-fr": 30,
   "ansa-it": 26,
-  "md-es": 30,
   "guardian": 25,
-  "standard": 25,
   "f365": 25,
-  "sofoot-fr": 29,
   "maisfutebol-pt": 18,
   "sky": 5,
   "corrieresport-it": 30,
@@ -236,12 +236,13 @@
   "bbc-gossip": 23,
   "sport360": 8,
   "fotomac-tr": 30,
-  "hespress-sport": 12,
   "almountakhab": 29,
+  "hespress-sport": 12,
   "ennahar-sport": 9,
   "sky-arabic-sport": 9,
   "cnn-arabic-sport": 12,
   "f24-arabic-sport": 20,
+  "bbc-golf": 25,
   "bbc-rugby": 25,
   "gdn-rugby": 20,
   "gdn-cricket": 20,
@@ -255,7 +256,6 @@
   "bbc-f1": 24,
   "bbc-boxing": 22,
   "gdn-nba": 20,
-  "bbc-tennis": 25,
-  "bbc-golf": 25
+  "bbc-tennis": 25
  }
 }
