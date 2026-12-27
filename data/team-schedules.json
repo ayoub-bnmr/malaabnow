@@ -15728,8 +15728,16 @@
   "4691": {
    "name": "Zulte-Waregem",
    "league": "bel.1",
-   "fetchedAt": "2026-12-20T11:14:07.422Z",
+   "fetchedAt": "2026-12-27T20:31:02.031Z",
    "matches": [
+    {
+     "date": "2026-12-27T18:15Z",
+     "opponent": "KV Mechelen",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T17:15Z",
      "opponent": "Cercle Brugge KSV",
@@ -17092,8 +17100,16 @@
   "7879": {
    "name": "KV Mechelen",
    "league": "bel.1",
-   "fetchedAt": "2026-12-20T11:14:09.480Z",
+   "fetchedAt": "2026-12-27T20:31:02.446Z",
    "matches": [
+    {
+     "date": "2026-12-27T18:15Z",
+     "opponent": "Zulte-Waregem",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "Waasland-Beveren",
@@ -22968,5 +22984,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T20:20:55.721Z"
+ "updatedAt": "2026-12-27T20:31:02.797Z"
 }
