@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T14:18:43.661Z",
+  "date": "2026-12-27T14:27:14.169Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -28,7 +28,7 @@
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
   "desc": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-  "date": "2026-12-27T14:18:42.460Z",
+  "date": "2026-12-27T14:27:13.086Z",
   "tr": {
    "ar": "نجا دوناروما من الإحراج مرة أخرى مع فوز مانشستر سيتي على نيوكاسل",
    "fr": "Donnarumma évite une nouvelle fois la honte alors que Manchester City bat Newcastle"
@@ -51,7 +51,7 @@
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
   "desc": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-  "date": "2026-12-27T14:18:42.460Z",
+  "date": "2026-12-27T14:27:13.086Z",
   "tr": {
    "ar": "هال يواصل سلسلة انتصاراته على أرضه بهدف التعادل المثير للجدل ضد ليفربول",
    "fr": "Hull prolonge sa série d'invincibilité à domicile avec un but égalisateur controversé contre Liverpool"
@@ -64,6 +64,27 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-nOXMrEig3cuWGJlf",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
+  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-balde-rashford-b1310010.html",
+  "desc": "Keep up to date with all the latest news, rumours and gossip",
+  "date": "2026-12-27T14:20:19.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
   "status": null
  },
  {
@@ -80,6 +101,27 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-QFxVsRcS7sG7UYQ0",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Tottenham XI vs Brighton: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "link": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-brighton-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1310334.html",
+  "desc": "Roberto De Zerbi will have to make changes against his former club",
+  "date": "2026-12-27T14:17:36.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -253,27 +295,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-nOXMrEig3cuWGJlf",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
-  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-balde-rashford-b1310010.html",
-  "desc": "Keep up to date with all the latest news, rumours and gossip",
-  "date": "2026-12-27T14:03:24.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
   "status": null
  },
  {
@@ -1544,7 +1565,7 @@
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
   "weight": 3,
-  "title": "“Marco Silva percebeu que o melhor era não continuar no Sporting”",
+  "title": "\"Marco Silva percebeu que o melhor era não continuar no Sporting\"",
   "link": "https://maisfutebol.iol.pt/mf-total/entrevista/marco-silva-percebeu-que-o-melhor-era-nao-continuar-no-sporting",
   "desc": "<img src=\"https://img.iol.pt/image/id/6b307276d34e442fdd39ffae/250\"/> Dois Dérbis Eternos, uma final épica da Taça de Portugal, um despedimento insólito e os primeiros anos em Inglaterra: João Pedro Sousa testemunhou tudo isso enquanto adjunto de Marco Silva e onze anos depois conta ao Maisfutebol o que viveu em Alvalade",
   "date": "2026-12-27T12:24:00.000Z",
@@ -2294,7 +2315,7 @@
   "feed": "sky",
   "source": "Sky Sports",
   "weight": 4,
-  "title": "Hearts too strong for Hibs - reaction LIVE!",
+  "title": "Hearts 1-0 Hibernian: As it happened",
   "link": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
   "desc": "",
   "date": "2026-12-27T11:20:00.000Z",
@@ -16951,24 +16972,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-2x_juZ53ZpqP5vOy",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Euromilhões: a chave vencedora do sorteio desta sexta-feira",
-  "link": "https://maisfutebol.iol.pt/euromilhoes/jackpot/euromilhoes-a-chave-vencedora-do-sorteio-desta-sexta-feira-179823482",
-  "desc": "<img src=\"https://img.iol.pt/image/id/627570b70cf2ea367d3a5627/250\"/> Em jogo está um primeiro prémio de 54 milhões de euros",
-  "date": "2026-12-25T21:40:29.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16976,7 +16979,7 @@
   "title": "South Africa v England: second Test, day two – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
   "desc": "<p> Second Test over-by-over updates from 8am GMT<br> <a href=\"mailto:taha.hashim@theguardian.com\">You can email Taha</a> with your thoughts</p><p><strong>9th over: England 30-1 (Gay 11, Smith 9) </strong>Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and bunts the next ball down the ground for four.</p><p><strong>8th over: ",
-  "date": "2026-12-27T14:14:58.000Z",
+  "date": "2026-12-27T14:26:35.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
@@ -17081,7 +17084,7 @@
   "feed": "bbc-cricket",
   "source": "BBC Sport",
   "weight": 4,
-  "title": "India v Sri Lanka - 3rd T20 scorecard",
+  "title": "India v Sri Lanka - third T20 scorecard",
   "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237267?at_medium=RSS&at_campaign=rss",
   "desc": "Latest scorecard as India face Sri Lanka in the third T20 international in Pune.",
   "date": "2026-12-27T00:00:00.000Z",
@@ -18751,24 +18754,6 @@
   "status": null
  },
  {
-  "id": "bbc-rugby-916B2swNIjawukx9",
-  "feed": "bbc-rugby",
-  "source": "BBC Sport",
-  "weight": 4,
-  "title": "Clark to stay at Gloucester until 2030",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmd66q1ed9dyo?at_medium=RSS&at_campaign=rss",
-  "desc": "Gloucester Rugby lock Arthur Clark signs a new deal that will keep him at the club until 2030.",
-  "date": "2026-12-23T14:37:08.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "rugby",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
   "id": "bbc-rugby-BbVFhf-fhL1ujanU",
   "feed": "bbc-rugby",
   "source": "BBC Sport",
@@ -19119,6 +19104,24 @@
   "link": "https://www.theguardian.com/sport/2026/dec/11/rugby-player-welfare-brain-injury-case-collapse",
   "desc": "<ul><li><p>World Rugby unable to support players during case</p></li><li><p>‘Some players don’t want to live,’ says representative</p></li></ul><p>A former rugby player at the heart of the collapsed legal action over brain injuries says his priority is the safety and welfare of the 530 men and women who have been struck out from the case as they come to terms with the judicial decision.</p><p>On F",
   "date": "2026-12-11T18:33:49.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "rugby",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
+  "id": "gdn-rugby-XPT1SfP_kNByGWMh",
+  "feed": "gdn-rugby",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "Concussion case timeline: six years on from Thompson’s claim, how it lurched from hope to crisis",
+  "link": "https://www.theguardian.com/sport/2026/dec/11/concussion-case-timeline-six-years-on-from-thompsons-claim-how-it-lurched-from-hope-to-crisis",
+  "desc": "<p>How the former rugby players’ legal action took root in 2020, gathered momentum and support, then stalled and collapsed in court</p> <a href=\"https://www.theguardian.com/sport/2026/dec/11/concussion-case-timeline-six-years-on-from-thompsons-claim-how-it-lurched-from-hope-to-crisis\">Continue reading...</a>",
+  "date": "2026-12-11T18:28:32.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "rugby",
@@ -22405,6 +22408,24 @@
   "status": null
  },
  {
+  "id": "ennahar-sport-zop6BxKN0gDmEoqL",
+  "feed": "ennahar-sport",
+  "source": "النهار",
+  "weight": 4,
+  "title": "نعمون: “سئمنا من الإشاعات ولقاء “السياسي” لاستعادة الصدارة”",
+  "link": "https://www.ennaharonline.com/%d9%86%d8%b9%d9%85%d9%88%d9%86-%d8%b3%d8%a6%d9%85%d9%86%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%a5%d8%b4%d8%a7%d8%b9%d8%a7%d8%aa-%d9%88%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3/",
+  "desc": "عبّر المدير الرياضي لشباب بلوزداد، جابر نعمون، عن استياءه الشديد من الإشاعات المتكررة التي تلاحق بالفريق قبل كل مباراة رسمية يخوضها. وعقب الفوز الصعب أمس السبت أمام أولمبيك أقبو، قال نعمون: “لم نخض أي مباراة من دون أن تسبقها إشاعات، كل أيام الأسبوع تمر بشكل عادي. وليلة المباراة تطلق أخبار وإشاعات، ونحن نعرف مصدرها للأسف”. […] The post نعمون: “سئمنا من الإشاعات ولقاء “السياسي” لاستعادة الصدارة” app",
+  "date": "2026-12-27T14:16:49.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "almountakhab-VUjRD5HgOMFsHkVk",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -22959,24 +22980,6 @@
   "arNative": true,
   "nativeLang": null,
   "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "ennahar-sport-_BhZDQcVm5L61bJO",
-  "feed": "ennahar-sport",
-  "source": "النهار",
-  "weight": 4,
-  "title": "مازة في زيارة خاصة إلى فيتنام",
-  "link": "https://www.ennaharonline.com/%d9%85%d8%a7%d8%b2%d8%a9-%d9%81%d9%8a-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%ae%d8%a7%d8%b5%d8%a9-%d8%a5%d9%84%d9%89-%d9%81%d9%8a%d8%aa%d9%86%d8%a7%d9%85/",
-  "desc": "استغل الدولي الجزائري ولاعب باير ليفركوزن الألماني، إبراهيم مازة، فترة التوقف الشتوي لمنافسات الدوري الألماني، من أجل زيارة عائلته في فيتنام. البلد الذي تنحدر منه والدته، في رحلة عائلية حملت معها أجواء كروية مميزة. وحظيت عودة صاحب الـ21 عاماً إلى فيتنام باهتمام وسائل الإعلام المحلية، بعدما ظهر في مباراة لكرة القدم السباعية. جمعته بعدد من […] The post مازة في زيارة خاصة إلى فيتنام appeared first on",
-  "date": "2026-12-26T22:23:12.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
   "kind": null,
   "status": null
  },

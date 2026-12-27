@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T14:18:43.661Z",
+  "date": "2026-12-27T14:27:14.169Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-OwZzWlFjplvL1Dgo",
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "source": "Sky Sports",
-  "date": "2026-12-27T14:18:42.460Z",
+  "date": "2026-12-27T14:27:13.086Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,15 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-27T14:18:42.460Z",
+  "date": "2026-12-27T14:27:13.086Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-nOXMrEig3cuWGJlf",
+  "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
+  "source": "The Standard",
+  "date": "2026-12-27T14:20:19.000Z",
   "images": {},
   "pin": false
  },
@@ -138,6 +146,14 @@
   "title": "Premier League : Mikel Arteta, l’entraîneur d’Arsenal explique pourquoi il privilégie l’efficacité au spectacle",
   "source": "So Foot",
   "date": "2026-12-27T14:18:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-QFxVsRcS7sG7UYQ0",
+  "title": "Tottenham XI vs Brighton: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "source": "The Standard",
+  "date": "2026-12-27T14:17:36.000Z",
   "images": {},
   "pin": false
  },
@@ -210,14 +226,6 @@
   "title": "Mikel Arteta names ‘best’ season as Arsenal manager - and it’s not Premier League title-winning campaign",
   "source": "The Standard",
   "date": "2026-12-27T14:04:12.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-nOXMrEig3cuWGJlf",
-  "title": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
-  "source": "The Standard",
-  "date": "2026-12-27T14:03:24.000Z",
   "images": {},
   "pin": false
  },
@@ -759,7 +767,7 @@
  },
  {
   "id": "maisfutebol-pt-ZtqE7CS_PbEagsJZ",
-  "title": "“Marco Silva percebeu que o melhor era não continuar no Sporting”",
+  "title": "\"Marco Silva percebeu que o melhor era não continuar no Sporting\"",
   "source": "Maisfutebol",
   "date": "2026-12-27T12:24:00.000Z",
   "images": {},
@@ -1079,7 +1087,7 @@
  },
  {
   "id": "sky-ZY3yS608XvBjKSsD",
-  "title": "Hearts too strong for Hibs - reaction LIVE!",
+  "title": "Hearts 1-0 Hibernian: As it happened",
   "source": "Sky Sports",
   "date": "2026-12-27T11:20:00.000Z",
   "images": {},
@@ -7302,18 +7310,10 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-2x_juZ53ZpqP5vOy",
-  "title": "Euromilhões: a chave vencedora do sorteio desta sexta-feira",
-  "source": "Maisfutebol",
-  "date": "2026-12-25T21:40:29.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "title": "South Africa v England: second Test, day two – live",
   "source": "The Guardian",
-  "date": "2026-12-27T14:14:58.000Z",
+  "date": "2026-12-27T14:26:35.000Z",
   "images": {},
   "pin": false
  },
@@ -7359,7 +7359,7 @@
  },
  {
   "id": "bbc-cricket-BF-8L2ADTXdtWYn5",
-  "title": "India v Sri Lanka - 3rd T20 scorecard",
+  "title": "India v Sri Lanka - third T20 scorecard",
   "source": "BBC Sport",
   "date": "2026-12-27T00:00:00.000Z",
   "images": {},
@@ -8102,14 +8102,6 @@
   "pin": false
  },
  {
-  "id": "bbc-rugby-916B2swNIjawukx9",
-  "title": "Clark to stay at Gloucester until 2030",
-  "source": "BBC Sport",
-  "date": "2026-12-23T14:37:08.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-rugby-BbVFhf-fhL1ujanU",
   "title": "How the Welsh teams line up for Boxing Day derbies",
   "source": "BBC Sport",
@@ -8266,6 +8258,14 @@
   "title": "‘There’s no help for us’: safety the priority for 530 claimants in wake of brain injury case collapse",
   "source": "The Guardian",
   "date": "2026-12-11T18:33:49.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-rugby-XPT1SfP_kNByGWMh",
+  "title": "Concussion case timeline: six years on from Thompson’s claim, how it lurched from hope to crisis",
+  "source": "The Guardian",
+  "date": "2026-12-11T18:28:32.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-zop6BxKN0gDmEoqL",
+  "title": "نعمون: “سئمنا من الإشاعات ولقاء “السياسي” لاستعادة الصدارة”",
+  "source": "النهار",
+  "date": "2026-12-27T14:16:49.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-VUjRD5HgOMFsHkVk",
   "title": "ماريسكا يلمح إلى إمكانية إراحة دوناروما بعد خطئه الفادح الجديد أمام نيوكاسل",
   "source": "المنتخب",
@@ -9970,14 +9978,6 @@
   "title": "مانشستر سيتي يهزم نيوكاسل ويستعيد وصافة الدوري الإنجليزي",
   "source": "سكاي نيوز عربية",
   "date": "2026-12-26T22:45:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-_BhZDQcVm5L61bJO",
-  "title": "مازة في زيارة خاصة إلى فيتنام",
-  "source": "النهار",
-  "date": "2026-12-26T22:23:12.000Z",
   "images": {},
   "pin": false
  },
