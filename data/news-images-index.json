@@ -113,7 +113,31 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T16:42:22.733Z",
+  "date": "2026-12-27T16:48:19.435Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-s09_NMWUCtwsVzHo",
+  "title": "DIRECT. Mercato: le Bayern pense à Marcus Rashford",
+  "source": "RMC Sport",
+  "date": "2026-12-27T16:43:50.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-LvnwzBz9IUuP_U3F",
+  "title": "Michail Antonio vuelve a la élite del fútbol inglés 753 días después de su brutal accidente de coche",
+  "source": "Marca",
+  "date": "2026-12-27T16:41:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-cricket-tG1a-aYr9ZP-bjpu",
+  "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+  "source": "BBC Sport",
+  "date": "2026-12-27T16:40:12.000Z",
   "images": {},
   "pin": false
  },
@@ -126,10 +150,10 @@
   "pin": false
  },
  {
-  "id": "rmc-fr-s09_NMWUCtwsVzHo",
-  "title": "DIRECT. Mercato: le Bayern pense à Marcus Rashford",
-  "source": "RMC Sport",
-  "date": "2026-12-27T16:39:20.000Z",
+  "id": "guardian-Vcl5D8u3qyUg5AKq",
+  "title": "Manchester United v Nottingham Forest: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T16:39:01.000Z",
   "images": {},
   "pin": false
  },
@@ -174,14 +198,6 @@
   "pin": false
  },
  {
-  "id": "guardian-Vcl5D8u3qyUg5AKq",
-  "title": "Manchester United v Nottingham Forest: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T16:28:01.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "rmc-fr-rCxatevLOqBvonOA",
   "title": "Manchester United",
   "source": "RMC Sport",
@@ -194,6 +210,14 @@
   "title": "Manchester United-Nottingham Forest: par peur des supporters, les Red Devils sont arrivés avec quatre heures d'avance à Old Trafford",
   "source": "RMC Sport",
   "date": "2026-12-27T16:27:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-H9ka6mveiIMoVxeG",
+  "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+  "source": "BBC Sport",
+  "date": "2026-12-27T16:20:12.000Z",
   "images": {},
   "pin": false
  },
@@ -687,7 +711,7 @@
  },
  {
   "id": "sky-nZDzrOsfbhUKscMg",
-  "title": "Man Utd vs Forest LIVE!",
+  "title": "Man Utd putting Forest under some early pressure LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-27T14:55:00.000Z",
   "images": {},
@@ -783,7 +807,7 @@
  },
  {
   "id": "sofoot-fr-HqJ275OQs1N9pLvA",
-  "title": "Premier League : Mikel Arteta, l’entraîneur d’Arsenal explique pourquoi il privilégie l’efficacité au spectacle",
+  "title": "Premier League : Mikel Arteta, l’entraîneur d’Arsenal, explique pourquoi il privilégie l’efficacité au spectacle",
   "source": "So Foot",
   "date": "2026-12-27T14:18:39.000Z",
   "images": {},
@@ -7286,30 +7310,6 @@
   "pin": false
  },
  {
-  "id": "marca-es-paEwudf_zDUSi0fs",
-  "title": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
-  "source": "Marca",
-  "date": "2026-12-26T08:36:15.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-GfjDqCVpOiW7Vw0p",
-  "title": "بطولة شمال إفريقيا لرفع الأثقال.. الجزائر ترفع رصيدها إلى 20 ميدالية",
-  "source": "النهار",
-  "date": "2026-12-26T08:34:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-5KvloXlZCQNZDKSr",
-  "title": "El Real Madrid felicita la Navidad y mira hacia un 2027 ambicioso: \"Nuestro escudo nos obliga a luchar hasta el final\"",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-26T08:33:24.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-cricket-tG1a-aYr9ZP-bjpu",
   "title": "Captain's dream Atkinson a true all-rounder - Agnew",
   "source": "BBC Sport",
@@ -9726,6 +9726,22 @@
   "pin": false
  },
  {
+  "id": "almountakhab-JN3k-YoPPxGOV1X9",
+  "title": "نيوكاسل يجدّد اهتمامه بالخنوس والقيود المالية ترْهن صفقة يناير",
+  "source": "المنتخب",
+  "date": "2026-12-27T16:48:12.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-i3TATxoSnDvphbFE",
+  "title": "صحيفة ABC\" تؤكد أن \"بيرنابيو\" لم يعد محسوما لتنظيم نهائي مونديال 2030",
+  "source": "المنتخب",
+  "date": "2026-12-27T16:42:51.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "ennahar-sport-IIa0yRjKbqPNtHLs",
   "title": "إدارة غلطة سراي التركي تستذكر نجمها الجزائري سفيان فيغولي",
   "source": "النهار",
@@ -10026,22 +10042,6 @@
   "title": "ببصمة أيوب بوعدي.. مانشستر سيتي يخطف فوزاً ثميناً من نيوكاستل",
   "source": "المنتخب",
   "date": "2026-12-26T22:17:40.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-6_V1Gk-Th3ucwE_B",
-  "title": "\"ديربي سايس\" ينتهي بالتعادل السلبي",
-  "source": "هسبريس",
-  "date": "2026-12-26T22:15:03.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-sHIIADsrlVhGJaT4",
-  "title": "صراع تكتيكي بلا أهداف.. «الكوديم» و«الماص» يقتسمان النقاط في ديربي الحذر",
-  "source": "المنتخب",
-  "date": "2026-12-26T22:08:46.000Z",
   "images": {},
   "pin": false
  },
