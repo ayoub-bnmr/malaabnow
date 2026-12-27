@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T15:29:36.548Z",
+  "date": "2026-12-27T15:32:32.270Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-OwZzWlFjplvL1Dgo",
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "source": "Sky Sports",
-  "date": "2026-12-27T15:29:35.423Z",
+  "date": "2026-12-27T15:32:31.406Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,47 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-27T15:29:35.423Z",
+  "date": "2026-12-27T15:32:31.406Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-t2lmTa3bTflg-vIU",
+  "title": "Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick",
+  "source": "The Standard",
+  "date": "2026-12-27T15:29:48.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "title": "South Africa v England: second Test, day two – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T15:28:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-75T5h-EwsX0lqAzb",
+  "title": "El Barça elige sus 5 mejores momentos de 2026: el show de Szczesny, el fichaje de Rodri...",
+  "source": "Marca",
+  "date": "2026-12-27T15:28:12.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-Vcl5D8u3qyUg5AKq",
+  "title": "Manchester United v Nottingham Forest: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T15:27:17.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-Si2wP0ui6BfW4kPT",
+  "title": "Coventry City v Chelsea: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T15:27:05.000Z",
   "images": {},
   "pin": false
  },
@@ -166,10 +206,10 @@
   "pin": false
  },
  {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "title": "South Africa v England: second Test, day two – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T15:19:39.000Z",
+  "id": "standard-yH9FC-mmmZooO5Mk",
+  "title": "Man Utd XI vs Nottingham Forest: Starting lineup, confirmed team news, injury latest for Premier League today",
+  "source": "The Standard",
+  "date": "2026-12-27T15:22:03.000Z",
   "images": {},
   "pin": false
  },
@@ -178,14 +218,6 @@
   "title": "El Madrid y Vinicius, renovación con consecuencias",
   "source": "Marca",
   "date": "2026-12-27T15:17:29.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-Si2wP0ui6BfW4kPT",
-  "title": "Coventry City v Chelsea: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T15:08:36.000Z",
   "images": {},
   "pin": false
  },
@@ -743,7 +775,7 @@
  },
  {
   "id": "md-es-Y9IEo5Vg0HLIkGdC",
-  "title": "0-1: Coventry City - Chelsea, en directo",
+  "title": "0-3: Coventry City - Chelsea, en directo",
   "source": "Mundo Deportivo",
   "date": "2026-12-27T13:00:00.000Z",
   "images": {},
@@ -7278,42 +7310,10 @@
   "pin": false
  },
  {
-  "id": "sofoot-fr-oAzyoJBoDfZD2MD2",
-  "title": "Mercato : Pourquoi l’OM ne doit pas recruter en janvier",
-  "source": "So Foot",
-  "date": "2026-12-26T05:00:32.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-vhyb4a5lqFkwRj58",
-  "title": "Top 50 : les presque buts de légende (5 à 2)",
-  "source": "So Foot",
-  "date": "2026-12-26T05:00:18.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hurriyet-tr-Im99n9hEIOemsw7I",
-  "title": "Dursun Özbek'den Gardi'ye tam yetki: Galatasaray'da eş zamanlı iki transfer harekatı başladı!",
-  "source": "Hürriyet",
-  "date": "2026-12-26T04:32:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hurriyet-tr-JtTG8cDi0WuiL2s5",
-  "title": "Süper Lig'in 14 termanitörü!",
-  "source": "Hürriyet",
-  "date": "2026-12-26T04:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "title": "South Africa v England: second Test, day two – live",
   "source": "The Guardian",
-  "date": "2026-12-27T15:28:14.000Z",
+  "date": "2026-12-27T15:32:12.000Z",
   "images": {},
   "pin": false
  },
