@@ -18712,8 +18712,16 @@
   "12215": {
    "name": "Santa Clara",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T22:36:50.238Z",
+   "fetchedAt": "2026-12-27T17:44:29.177Z",
    "matches": [
+    {
+     "date": "2026-12-27T15:30Z",
+     "opponent": "Estrela",
+     "home": true,
+     "gf": 4,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T20:30Z",
      "opponent": "Vitória de Guimaraes",
@@ -21153,8 +21161,16 @@
   "21610": {
    "name": "Estrela",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T20:28:44.741Z",
+   "fetchedAt": "2026-12-27T17:44:29.567Z",
    "matches": [
+    {
+     "date": "2026-12-27T15:30Z",
+     "opponent": "Santa Clara",
+     "home": false,
+     "gf": 0,
+     "ga": 4,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T18:00Z",
      "opponent": "Maritimo",
@@ -22928,5 +22944,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T17:34:04.756Z"
+ "updatedAt": "2026-12-27T17:44:29.917Z"
 }
