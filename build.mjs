@@ -760,6 +760,10 @@ async function main() {
   // shrank through the evening. The page itself still shows the newest 40.
   news = [...byId.values()]
     .filter((n) => new Date(n.date).getTime() > cutoff)
+    // The watch-promise rule holds for the store too: a story already in it that offers
+    // a stream is dropped here and deleted below, or it would come back every build for
+    // the three weeks the store keeps it.
+    .filter((n) => !WATCH_PROMISE.test(`${n.title || ''} ${n.desc || ''}`))
     .sort((a, b) => new Date(b.date) - new Date(a.date))
     .slice(0, 900);
   console.log('news pool:', news.length, 'stored');
@@ -869,6 +873,12 @@ async function main() {
       kind: n.kind || null, status: n.status || null,
     }));
     fs.writeFileSync(NEWS_STORE, JSON.stringify(keep));
+    // one last sweep: anything the store still holds that promises a stream is removed
+    // from the file itself, so it cannot reappear in a later build.
+    try {
+      const kept = JSON.parse(fs.readFileSync(NEWS_STORE, 'utf8')).filter((n) => !WATCH_PROMISE.test(`${n.title || ''} ${n.desc || ''}`));
+      fs.writeFileSync(NEWS_STORE, JSON.stringify(kept, null, 1));
+    } catch (e) { console.error('news store sweep failed', e.message); }
   } catch (e) { console.error('news store save failed', e.message); }
 
   // other sports: same public feed, different paths
