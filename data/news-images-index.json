@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T11:30:32.387Z",
+  "date": "2026-12-27T11:40:38.480Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-27T11:30:31.644Z",
+  "date": "2026-12-27T11:40:37.882Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,47 @@
   "id": "sky-OwZzWlFjplvL1Dgo",
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "source": "Sky Sports",
-  "date": "2026-12-27T11:30:31.644Z",
+  "date": "2026-12-27T11:40:37.882Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-gywwIR5qfS-WsMwS",
+  "title": "El Sporting ya supera las 15.000 entradas para la visita del Barça",
+  "source": "Marca",
+  "date": "2026-12-27T11:33:51.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hurriyet-tr-q8-r0jhO_6eIFsns",
+  "title": "Fenerbahçe transferi 'içeriden' yapıyor! Kerem Aktürkoğlu sürprizi",
+  "source": "Hürriyet",
+  "date": "2026-12-27T11:32:27.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-9ck8_K_fXbEw9n8M",
+  "title": "\"Nous ne lui avons pas facilité la tâche\": Totti explique pourquoi Luis Enrique n'a pas réussi à la Roma",
+  "source": "RMC Sport",
+  "date": "2026-12-27T11:31:16.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-0wrMvZnJxRs9rQoP",
+  "title": "Luis Enrique entraîneur du PSG",
+  "source": "RMC Sport",
+  "date": "2026-12-27T11:31:16.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-lhHsnjZioWRw8KFQ",
+  "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+  "source": "The Guardian",
+  "date": "2026-12-27T11:29:46.000Z",
   "images": {},
   "pin": false
  },
@@ -138,6 +178,14 @@
   "title": "El Villarreal regresa este lunes a los entrenamientos con una sesión de puertas abiertas",
   "source": "Mundo Deportivo",
   "date": "2026-12-27T11:27:55.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "title": "South Africa v England: second Test, day two – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T11:27:39.000Z",
   "images": {},
   "pin": false
  },
@@ -174,6 +222,14 @@
   "pin": false
  },
  {
+  "id": "standard-nOXMrEig3cuWGJlf",
+  "title": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
+  "source": "The Standard",
+  "date": "2026-12-27T11:25:09.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-fX-N3lz_6JTpJcLH",
   "title": "Juan Carlos Arana, nuevo jugador del Oviedo",
   "source": "Marca",
@@ -182,10 +238,18 @@
   "pin": false
  },
  {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "title": "South Africa v England: second Test, day two – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T11:22:25.000Z",
+  "id": "bbc-cricket-1ywr_M6QklqYbhXY",
+  "title": "Injured Carey helps keep Australia in third Test against NZ",
+  "source": "BBC Sport",
+  "date": "2026-12-27T11:22:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hespress-sport-LRLkCX8zXEIBkiDv",
+  "title": "\"البريميرليغ\" يستقبل أول مدرب إفريقي",
+  "source": "هسبريس",
+  "date": "2026-12-27T11:21:51.000Z",
   "images": {},
   "pin": false
  },
@@ -199,7 +263,7 @@
  },
  {
   "id": "sky-ZY3yS608XvBjKSsD",
-  "title": "Hearts vs Hibernian team news LIVE!",
+  "title": "Hearts make three changes as Mayor starts for Hibs LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-27T11:20:00.000Z",
   "images": {},
@@ -210,14 +274,6 @@
   "title": "مدرب الهلال السعودي يخضع لجراحة عاجلة",
   "source": "سكاي نيوز عربية",
   "date": "2026-12-27T11:17:35.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-lhHsnjZioWRw8KFQ",
-  "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-  "source": "The Guardian",
-  "date": "2026-12-27T11:17:27.000Z",
   "images": {},
   "pin": false
  },
@@ -474,14 +530,6 @@
   "title": "Donnarumma massacrato in Inghilterra: \"Errori ridicoli\". Maresca: \"Presi gol stupidi\"",
   "source": "Corriere dello Sport",
   "date": "2026-12-27T10:40:16.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-nOXMrEig3cuWGJlf",
-  "title": "Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
-  "source": "The Standard",
-  "date": "2026-12-27T10:37:54.000Z",
   "images": {},
   "pin": false
  },
@@ -7262,58 +7310,10 @@
   "pin": false
  },
  {
-  "id": "standard-Szwiu_rArCHmoP29",
-  "title": "Mikel Arteta has already decided on three Arsenal moves amid Vinicius Jr transfer ‘U’turn’",
-  "source": "The Standard",
-  "date": "2026-12-25T14:11:57.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-cAE37RVBBY3i-uxU",
-  "title": "الولاية الرابعة للقجع.. من تثبيت المكتسبات إلى صناعة مجد كروي مغربي مستدام",
-  "source": "المنتخب",
-  "date": "2026-12-25T14:01:12.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sport1-de-C6LDteyZHBJfXlNo",
-  "title": "„Eine Zäsur“: Bayern-Boss Hainer bedauert Adidas-Aus beim DFB",
-  "source": "SPORT1",
-  "date": "2026-12-25T13:57:44.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-rQ8uPeShKFrI8Dab",
-  "title": "Vinicius, Endrick, Rodrygo...Quelles sont les rumeurs du mercato de ce 25 décembre ?",
-  "source": "RMC Sport",
-  "date": "2026-12-25T13:55:14.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-zDJFbZQYHHFthxSS",
-  "title": "اتحاد العاصمة يواجه مولودية الجزائر في “داربي” لا يقبل القسمة على اثنين",
-  "source": "النهار",
-  "date": "2026-12-25T13:53:23.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-7BBRRRVo7wLf4sA9",
-  "title": "Boxing Day, le sfide da non perdere a Santo Stefano: il City prova a restare in scia all'Arsenal",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-25T13:52:18.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "title": "South Africa v England: second Test, day two – live",
   "source": "The Guardian",
-  "date": "2026-12-27T11:27:39.000Z",
+  "date": "2026-12-27T11:38:44.000Z",
   "images": {},
   "pin": false
  },
