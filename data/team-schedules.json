@@ -8357,7 +8357,7 @@
   "363": {
    "name": "Chelsea",
    "league": "eng.1",
-   "fetchedAt": "2026-12-21T22:39:50.457Z",
+   "fetchedAt": "2026-12-27T16:08:07.659Z",
    "matches": [
     {
      "date": "2026-12-21T20:00Z",
@@ -9620,8 +9620,16 @@
   "388": {
    "name": "Coventry City",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T11:14:04.854Z",
+   "fetchedAt": "2026-12-27T16:08:07.170Z",
    "matches": [
+    {
+     "date": "2026-12-27T14:00Z",
+     "opponent": "Chelsea",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T15:00Z",
      "opponent": "AFC Bournemouth",
@@ -22904,5 +22912,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T16:00:32.316Z"
+ "updatedAt": "2026-12-27T16:08:08.010Z"
 }
