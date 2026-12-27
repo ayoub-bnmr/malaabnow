@@ -7936,8 +7936,16 @@
   "360": {
    "name": "Manchester United",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T19:08:13.461Z",
+   "fetchedAt": "2026-12-27T18:36:46.047Z",
    "matches": [
+    {
+     "date": "2026-12-27T16:30Z",
+     "opponent": "Nottingham Forest",
+     "home": true,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T16:30Z",
      "opponent": "Arsenal",
@@ -9763,7 +9771,7 @@
   "393": {
    "name": "Nottingham Forest",
    "league": "eng.1",
-   "fetchedAt": "2026-12-20T16:47:18.215Z",
+   "fetchedAt": "2026-12-27T18:36:45.586Z",
    "matches": [
     {
      "date": "2026-12-20T14:00Z",
@@ -22944,5 +22952,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T18:26:19.919Z"
+ "updatedAt": "2026-12-27T18:36:46.397Z"
 }
