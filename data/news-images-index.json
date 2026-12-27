@@ -113,7 +113,7 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T13:48:43.539Z",
+  "date": "2026-12-27T13:54:25.017Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +121,7 @@
   "id": "sky-OwZzWlFjplvL1Dgo",
   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
   "source": "Sky Sports",
-  "date": "2026-12-27T13:48:42.766Z",
+  "date": "2026-12-27T13:54:23.796Z",
   "images": {},
   "pin": false
  },
@@ -129,7 +129,39 @@
   "id": "sky-KYfxzrhAqRjAFk23",
   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
   "source": "Sky Sports",
-  "date": "2026-12-27T13:48:42.766Z",
+  "date": "2026-12-27T13:54:23.795Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-bg_SOXdCJv12FxVC",
+  "title": "Modena-Palermo 1-1, distanze invariate in vetta alla Serie B",
+  "source": "ANSA",
+  "date": "2026-12-27T13:52:57.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-4_VmxuAw-OGdI3bW",
+  "title": "El Atlético regresa mañana al trabajo",
+  "source": "Marca",
+  "date": "2026-12-27T13:50:36.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-xOyE14zHddhexDfM",
+  "title": "South Africa v England: second Test, day two – live",
+  "source": "The Guardian",
+  "date": "2026-12-27T13:47:34.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "football-italia-x2YxwlV0M_zFitlH",
+  "title": "Juventus drop ‘untouchable’ tag on Yildiz as PSG circle",
+  "source": "Football Italia",
+  "date": "2026-12-27T13:45:25.000Z",
   "images": {},
   "pin": false
  },
@@ -138,6 +170,14 @@
   "title": "Calcio: Modena-Palermo 1-1, distanze inviarieta in vetta alla B",
   "source": "ANSA",
   "date": "2026-12-27T13:43:16.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-JZoa9MS-2xSLxaZj",
+  "title": "الإعلام الرياضي الوطني يفقد محمد زمان أحد رواده بعد مسيرة حافلة في الصحافة والتعليق",
+  "source": "المنتخب",
+  "date": "2026-12-27T13:40:55.000Z",
   "images": {},
   "pin": false
  },
@@ -154,14 +194,6 @@
   "title": "Chelsea tipped to sign Arsenal star after Mikel Arteta transfer decision",
   "source": "The Standard",
   "date": "2026-12-27T13:35:01.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-cricket-xOyE14zHddhexDfM",
-  "title": "South Africa v England: second Test, day two – live",
-  "source": "The Guardian",
-  "date": "2026-12-27T13:34:47.000Z",
   "images": {},
   "pin": false
  },
@@ -887,7 +919,7 @@
  },
  {
   "id": "sky-ZY3yS608XvBjKSsD",
-  "title": "Hearts take the lead with stunning free-kick vs Hibs LIVE!",
+  "title": "Hearts take lead with stunning free-kick vs Hibs LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-27T11:20:00.000Z",
   "images": {},
@@ -7278,42 +7310,10 @@
   "pin": false
  },
  {
-  "id": "marca-es-tHVrsQAljBH8_cA8",
-  "title": "El fútbol tiene un problema con los nacidos en diciembre",
-  "source": "Marca",
-  "date": "2026-12-25T20:57:11.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-mPE4JVjfQDIvfVMg",
-  "title": "Leonardo Jardim futur sélectionneur de l’Algérie ?",
-  "source": "So Foot",
-  "date": "2026-12-25T20:49:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-WgchCzFAWbzo0iqs",
-  "title": "11 ناديًا يطارد شياخة !",
-  "source": "النهار",
-  "date": "2026-12-25T20:39:06.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-DjlQlNEZkPBDNhcI",
-  "title": "أوناس يحسم موقفه من مدرب “الخضر” المقبل ويكشف حقيقة اعتزاله دوليًا",
-  "source": "النهار",
-  "date": "2026-12-25T20:29:49.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-xOyE14zHddhexDfM",
   "title": "South Africa v England: second Test, day two – live",
   "source": "The Guardian",
-  "date": "2026-12-27T13:47:34.000Z",
+  "date": "2026-12-27T13:52:23.000Z",
   "images": {},
   "pin": false
  },
