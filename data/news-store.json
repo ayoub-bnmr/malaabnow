@@ -7,7 +7,7 @@
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "link": "https://www.skysports.com/football/news/12691/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
   "desc": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-  "date": "2026-12-27T18:36:54.925Z",
+  "date": "2026-12-27T18:39:46.396Z",
   "tr": {
    "ar": "ريال مدريد ومانشستر يونايتد يحرزان تقدمًا في صفقة جي جي غابرييل",
    "fr": "Le Real Madrid et Manchester United progressent dans les négociations concernant le transfert de JJ Gabriel"
@@ -138,6 +138,24 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "almountakhab-ZZg71JNBATZ1VMzC",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "مزراوي يثبت مكانته ويغادر مقعد النازلين",
+  "link": "https://www.almountakhab.com/node/13234564",
+  "desc": "أوقف نادي مانشستر يونايتد نزيف أزمة النتائج السلبية بفوز مثير على نوتينغام فوريست بثنائية نظيفة سحبت في مراحل الشوط الثاني عن طريق كل من تيليمانس في الدقيقة 47 ، وراشفورد في الدقيقة 51 .",
+  "date": "2026-12-27T18:29:13.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -16975,24 +16993,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "corrieresport-it-C-_f0ptIyCnhFgDA",
-  "feed": "corrieresport-it",
-  "source": "Corriere dello Sport",
-  "weight": 3,
-  "title": "Mazzarri non è più l'allenatore dell'Iraklis: ufficiale la separazione",
-  "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/26-153520167/mazzarri_non_pi_l_allenatore_dell_iraklis_ufficiale_la_separazione/",
-  "desc": "L'ex tecnico del Napoli lascia il club greco dopo aver conquistato 13 punti in 15 partite di campionato",
-  "date": "2026-12-26T11:21:07.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "it",
   "arOwnSport": false,
   "kind": "general",
   "status": null
