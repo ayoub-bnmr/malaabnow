@@ -2263,17 +2263,17 @@ ${adSlot(lang, 'top')}
     // being sold, so a keeper story offers gloves and a transfer story offers nothing.
     // Never more than three links, and every one is labelled as an affiliate link.
     const AFFILIATE = [
-      { url: 'https://s.click.aliexpress.com/e/_caX3HB5e', kw: ['حارس', 'حراس', 'goalkeeper', 'keeper', 'gardien', 'portiere'],
+      { url: 'https://s.click.aliexpress.com/e/_caX3HB5e', kw: ['حارس', 'حراس', 'قفاز', 'قفازات', 'goalkeeper', 'keeper', 'gloves', 'gardien', 'portiere', 'guanti'],
         t: { ar: 'قفازات حارس المرمى (لاتكس 4 مم)', fr: 'Gants de gardien (latex 4 mm)', en: 'Goalkeeper gloves (4 mm latex)' } },
-      { url: 'https://s.click.aliexpress.com/e/_casFBiUY', kw: ['حذاء', 'أحذية', 'boots', 'chaussures', 'crampons', 'cleats'],
+      { url: 'https://s.click.aliexpress.com/e/_casFBiUY', kw: ['حذاء', 'أحذية', 'boot', 'boots', 'chaussures', 'crampons', 'cleats', 'scarpe'],
         t: { ar: 'أحذية كرة القدم KELME للعشب الاصطناعي', fr: 'Chaussures de foot KELME (gazon synthétique)', en: 'KELME football boots (artificial grass)' } },
-      { url: 'https://s.click.aliexpress.com/e/_cacKwlqC', kw: ['حذاء', 'أحذية', 'boots', 'chaussures', 'crampons', 'cleats'],
+      { url: 'https://s.click.aliexpress.com/e/_cacKwlqC', kw: ['حذاء', 'أحذية', 'boot', 'boots', 'chaussures', 'crampons', 'cleats', 'scarpe'],
         t: { ar: 'أحذية كرة القدم FG/TF خفيفة', fr: 'Chaussures de foot FG/TF légères', en: 'Lightweight FG/TF football boots' } },
-      { url: 'https://s.click.aliexpress.com/e/_caYme4ti', kw: ['تدريب', 'تداريب', 'training', 'entrainement'],
+      { url: 'https://s.click.aliexpress.com/e/_caYme4ti', kw: ['تدريب', 'تداريب', 'تمارين', 'training', 'entrainement', 'allenamento'],
         t: { ar: 'سترات التدريب (6 أو 12 قطعة)', fr: "Chasubles d'entraînement (6/12)", en: 'Training bibs (6/12 pack)' } },
-      { url: 'https://s.click.aliexpress.com/e/_bRsRvVPS', kw: ['تدريب', 'تداريب', 'training', 'entrainement'],
+      { url: 'https://s.click.aliexpress.com/e/_bRsRvVPS', kw: ['تدريب', 'تداريب', 'تمارين', 'training', 'entrainement', 'allenamento'],
         t: { ar: 'كرة قدم مقاس 5 للمباريات والتداريب', fr: 'Ballon de foot taille 5 (match et entraînement)', en: 'Size 5 football (match and training)' } },
-      { url: 'https://s.click.aliexpress.com/e/_cagd2FEC', kw: ['جوارب', 'chaussettes', 'socks'],
+      { url: 'https://s.click.aliexpress.com/e/_cagd2FEC', kw: ['جوارب', 'chaussettes', 'socks', 'calzettoni'],
         t: { ar: 'جوارب كرة القدم المانعة للانزلاق', fr: 'Chaussettes de foot antidérapantes', en: 'Anti-slip football socks' } },
     ];
     const affiliateBlock = (lang, title) => {
