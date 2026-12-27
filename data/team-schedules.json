@@ -11450,8 +11450,16 @@
   "938": {
    "name": "Racing Genk",
    "league": "bel.1",
-   "fetchedAt": "2026-12-20T11:14:06.662Z",
+   "fetchedAt": "2026-12-27T17:13:12.911Z",
    "matches": [
+    {
+     "date": "2026-12-27T15:00Z",
+     "opponent": "Lommel SK",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T19:45Z",
      "opponent": "Royal Charleroi SC",
@@ -21931,8 +21939,16 @@
   "22269": {
    "name": "Lommel SK",
    "league": "bel.1",
-   "fetchedAt": "2026-12-20T11:14:05.397Z",
+   "fetchedAt": "2026-12-27T17:13:12.529Z",
    "matches": [
+    {
+     "date": "2026-12-27T15:00Z",
+     "opponent": "Racing Genk",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T19:45Z",
      "opponent": "RAAL La Louvière",
@@ -22912,5 +22928,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T17:02:52.268Z"
+ "updatedAt": "2026-12-27T17:13:13.261Z"
 }
