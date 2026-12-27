@@ -113,7 +113,47 @@
   "id": "sky-transfers-pCLqPt9kt_ZdJu3k",
   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
   "source": "Sky Sports",
-  "date": "2026-12-27T16:31:51.642Z",
+  "date": "2026-12-27T16:42:22.733Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "football-italia-NU5ykdzGHGrGxLLQ",
+  "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+  "source": "Football Italia",
+  "date": "2026-12-27T16:40:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-s09_NMWUCtwsVzHo",
+  "title": "DIRECT. Mercato: le Bayern pense à Marcus Rashford",
+  "source": "RMC Sport",
+  "date": "2026-12-27T16:39:20.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-wEwpDsn8oCL9UYdi",
+  "title": "Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick",
+  "source": "The Standard",
+  "date": "2026-12-27T16:34:09.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-nQReOyKNzPHotveI",
+  "title": "El 'cuento de Navidad' de Balbombe: debuta en Premier a los 27, tras 20 años en el Brentford",
+  "source": "Marca",
+  "date": "2026-12-27T16:32:58.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-F6olRYldrIMoqL_Z",
+  "title": "Auteur d’un triplé à Coventry, João Pedro marque l’histoire de Chelsea",
+  "source": "So Foot",
+  "date": "2026-12-27T16:31:15.000Z",
   "images": {},
   "pin": false
  },
@@ -647,7 +687,7 @@
  },
  {
   "id": "sky-nZDzrOsfbhUKscMg",
-  "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
+  "title": "Man Utd vs Forest LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-27T14:55:00.000Z",
   "images": {},
@@ -1119,7 +1159,7 @@
  },
  {
   "id": "sofoot-fr-gxNPDkcRxTM22H9L",
-  "title": "Eredivisie : Klaas-Jan Huntelaar donne des nouvelles rassurantes après avoir du mettre sa carrière de dirigeant en pause après un burn-out",
+  "title": "Eredivisie : Klaas-Jan Huntelaar donne des nouvelles rassurantes après avoir dû mettre sa carrière de dirigeant en pause après un burn-out",
   "source": "So Foot",
   "date": "2026-12-27T13:01:31.000Z",
   "images": {},
@@ -1466,14 +1506,6 @@
   "title": "España niega a Catar el hotel de lujo para Rakan Al-Thani",
   "source": "Marca",
   "date": "2026-12-27T11:57:47.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-s09_NMWUCtwsVzHo",
-  "title": "DIRECT. Mercato: le Bayern pense à Marcus Rashford",
-  "source": "RMC Sport",
-  "date": "2026-12-27T11:57:01.000Z",
   "images": {},
   "pin": false
  },
@@ -7278,34 +7310,10 @@
   "pin": false
  },
  {
-  "id": "sky-transfers-AvM1Y59tkQbyBLIp",
-  "title": "Spurs latest: 'Forwards need Maddison levels of confidence,' says De Zerbi",
-  "source": "Sky Sports",
-  "date": "2026-12-26T08:28:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-6ZJJko7p6merWNmq",
-  "title": "Why Donnarumma is struggling - and what Man City should do",
+  "id": "bbc-cricket-tG1a-aYr9ZP-bjpu",
+  "title": "Captain's dream Atkinson a true all-rounder - Agnew",
   "source": "BBC Sport",
-  "date": "2026-12-26T08:28:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-DEmRXwpiFa65fHnq",
-  "title": "Spurs latest: 'Forwards need Maddison levels of confidence,' says De Zerbi",
-  "source": "Sky Sports",
-  "date": "2026-12-26T08:28:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-F-ap0uS-iyMqo0Zi",
-  "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-  "source": "BBC Sport",
-  "date": "2026-12-26T08:27:40.000Z",
+  "date": "2026-12-27T16:40:12.000Z",
   "images": {},
   "pin": false
  },
@@ -7376,14 +7384,6 @@
  {
   "id": "bbc-cricket-BF-8L2ADTXdtWYn5",
   "title": "India v Sri Lanka - third T20 scorecard",
-  "source": "BBC Sport",
-  "date": "2026-12-27T00:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-cricket-LxsVu7tQTWdFgMLm",
-  "title": "Sydney Thunder beat Melbourne Renegades - Big Bash scorecard",
   "source": "BBC Sport",
   "date": "2026-12-27T00:00:00.000Z",
   "images": {},
