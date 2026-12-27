@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "network": "Adsterra (publisher ayoubbnmr, website ayoub-bnmr.github.io). These are that website's own units. Adsterra registers hosts, not paths, and allows one unit per format and size per website, so MalaabNow shares them with the tech site at the domain root: both sites are his and both pay into the same account. In-page banner and native only; popunder, social bar, smartlink and adult off at unit level.",
   "policy": "Switched on again on the owner's order of 27 December 2026, relayed as: the projects, and above all the sites, are the priority and they must carry ads, with blocking on - no stream, no gambling, no creative that imitates a system warning. Recorded fact: Adsterra offers the publisher no category blocking and no creative review before serving, so those three exclusions cannot be enforced inside the network. They are enforced here instead: every page is opened and the served creative is read by eye after each switch-on, and any unit showing a stream offer, gambling or a fake system warning is switched off at once and reported. In-page banners only (728x90 and 320x50): popunder, social bar, smartlink and adult stay off at unit level.",
   "review_log": "data/ad-review.jsonl",
@@ -39,6 +39,13 @@
       "state": "on",
       "by": "owner",
       "why": "owner order 27 Dec: the sites are the priority and must carry ads, with the three exclusions enforced by review"
+    },
+    {
+      "at": "2026-12-27T15:06:00Z",
+      "state": "off",
+      "by": "agent",
+      "why": "728x90 served the paid-gaming creative 'This is the FUTURE of gaming?' on /en/; gambling exclusion, owner order 27 Dec"
     }
-  ]
+  ],
+  "disabled_reason": "Switched off at 2026-12-27T15:06Z after the hourly creative review: the 728x90 unit served 'This is the FUTURE of gaming? CLICK HERE' on /en/ at 15:05:55Z. That is the same paid-gaming creative that was treated as gambling and taken down on 25 Dec; the owner's order of 27 Dec keeps gambling excluded, so the unit comes off until the network stops serving it. Screenshot: /downloads/cloud-browser-20261227-150555.png. Adsterra serves creatives by rotation per unit, so no per-creative block exists: the only reliable stop is the site switch. Units stay registered in the account."
 }
