@@ -87,7 +87,10 @@ jobs:
           AGE=999999
           if [ -n "$TS" ]; then AGE=$(( $(date -u +%s) - $(date -u -d "${TS}Z" +%s) )); fi
           HASAD=$(printf '%s' "$BODY" | grep -c 'atOptions' || true)
-          if [ "$CODE" = "200" ] && [ "$AGE" -lt 72000 ] && [ "$HASAD" = "0" ]; then
+          # PopAds (siteId 5332448) must be on every page; a site that is live and
+          # fresh but has no unit is rebuilt rather than left without the revenue.
+          HASPOP=$(printf '%s' "$BODY" | grep -c 'siteId",986' || true)
+          if [ "$CODE" = "200" ] && [ "$AGE" -lt 72000 ] && [ "$HASAD" = "0" ] && [ "$HASPOP" != "0" ]; then
             echo "alboutola: live and fresh (age ${AGE}s), not this run"; exit 0
           fi
           echo "alboutola: building (code=$CODE age=${AGE}s ad=$HASAD)"
@@ -116,7 +119,8 @@ jobs:
           AGE3=999999
           if [ -n "$TS3" ]; then AGE3=$(( $(date -u +%s) - $(date -u -d "${TS3}Z" +%s) )); fi
           HASAD3=$(printf '%s' "$BODY3" | grep -c 'atOptions' || true)
-          if [ "$CODE3" = "200" ] && [ "$AGE3" -lt 72000 ] && [ "$HASAD3" = "0" ]; then
+          HASPOP3=$(printf '%s' "$BODY3" | grep -c 'siteId",986' || true)
+          if [ "$CODE3" = "200" ] && [ "$AGE3" -lt 72000 ] && [ "$HASAD3" = "0" ] && [ "$HASPOP3" != "0" ]; then
             echo "other sites: live and fresh (age ${AGE3}s), not this run"; exit 0
           fi
           echo "other sites: building (code=$CODE3 age=${AGE3}s ad=$HASAD3)"

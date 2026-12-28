@@ -144,13 +144,12 @@ if (process.env.ADS_OFF === '1' || fs.existsSync(path.join(ROOT, 'ads-off.flag')
 // PopAds (siteId 5332448), the unit the revenue agent sent on 28 Dec. It is a
 // popunder network and the Adsterra units are in-page banners, so no page carries
 // two popunders. The snippet lives in content/popads.html so it can be rotated
-// without touching this template, and only the main site loads it: the sibling
-// builds (alboutola, canchalibre, golbrasil) run the same layout from their own
-// BASE_PATH and stay as they are until the owner asks for them.
+// without touching this template. The owner asked on 28 Dec for it on all four
+// sites that share this engine (MalaabNow, البطولة الآن, Cancha Libre, Gol Brasil);
+// they are all paths on the same host, which is the unit PopAds registers, so one
+// siteId serves them.
 let POPADS = '';
-if ((process.env.BASE_PATH || '') === '/malaabnow') {
-  try { POPADS = fs.readFileSync(path.join(ROOT, 'content/popads.html'), 'utf8').trim(); } catch {}
-}
+try { POPADS = fs.readFileSync(path.join(ROOT, 'content/popads.html'), 'utf8').trim(); } catch {}
 
 // Each unit runs inside its own frame. A third-party ad script that stalls or is
 // blocked must never stop the page from parsing: an inline <script src> above the
