@@ -110,6 +110,46 @@
   "pin": false
  },
  {
+  "id": "f365-X3VtG80Vr6I0IhlI",
+  "title": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
+  "source": "Football365",
+  "date": "2026-12-28T09:42:54.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-Bm1b5vx-oPlcLrt0",
+  "title": "Pochettino reforça confiança em Rashford: \"É um jogador especial\"",
+  "source": "Maisfutebol",
+  "date": "2026-12-28T09:33:09.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-UCtQJAlf310_exjN",
+  "title": "Vitinha pierde ante Lamine y paga su castigo: \"Muy educado, gracias\"",
+  "source": "Marca",
+  "date": "2026-12-28T09:32:27.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-2VMzt-VoamC7SH0o",
+  "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
+  "source": "The Standard",
+  "date": "2026-12-28T09:32:23.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-zLmXwF4gpT4koyEx",
+  "title": "El Eibar traspasa a Adu Ares al Krasnodar",
+  "source": "Marca",
+  "date": "2026-12-28T09:31:13.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-OqPxTM0uDkFbll5g",
   "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal",
   "source": "Marca",
@@ -122,6 +162,14 @@
   "title": "Marcus Rashford: FC Bayern München arbeitet an Transfer des Engländers",
   "source": "Der Spiegel",
   "date": "2026-12-28T09:27:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-P6UAFsKWbRgiCA8j",
+  "title": "Chelsea : hué par ses supporters, Fofana \"doit assumer ce qu'il a fait de mal\" demande Xabi Alonso",
+  "source": "RMC Sport",
+  "date": "2026-12-28T09:25:44.000Z",
   "images": {},
   "pin": false
  },
@@ -458,14 +506,6 @@
   "title": "Bayern-Star Kane neuer Instagram-König der Liga",
   "source": "SPORT1",
   "date": "2026-12-28T08:43:58.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-2VMzt-VoamC7SH0o",
-  "title": "Transfer news LIVE: Arsenal target Yildiz, Vini Jr update; Man Utd striker deal; Chelsea, Liverpool latest",
-  "source": "The Standard",
-  "date": "2026-12-28T08:42:04.000Z",
   "images": {},
   "pin": false
  },
@@ -913,7 +953,7 @@
   "id": "hurriyet-tr-fkNHK5njCNhYO4nn",
   "title": "Milot Rashica'ya Süper Lig'den talip çıktı!",
   "source": "Hürriyet",
-  "date": "2026-12-28T07:09:23.000Z",
+  "date": "2026-12-28T07:09:00.000Z",
   "images": {},
   "pin": false
  },
@@ -7270,50 +7310,10 @@
   "pin": false
  },
  {
-  "id": "rmc-fr-EQ6e_jDpfkzOJrTA",
-  "title": "Hull-Liverpool: mauvaise opération des Reds, qui concèdent un nul pour le Boxing Day",
-  "source": "RMC Sport",
-  "date": "2026-12-26T19:24:57.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-7thrfRk0hOVNKE8z",
-  "title": "Chi è Calabro, il nuovo allenatore del Lecce: dalla fede in padre Pio a quella tesi su Antonio Conte",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-26T19:24:56.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-4mQQRv9EMJQLg14_",
-  "title": "Premier League : Liverpool accroché à Hull",
-  "source": "So Foot",
-  "date": "2026-12-26T19:24:33.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-kDyZtOZWRh6CVHIQ",
-  "title": "نايف أكرد.. مارسيليا متخوف من رياح الميركاطو؟",
-  "source": "المنتخب",
-  "date": "2026-12-26T19:24:30.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-EWquQfBmdetYquBG",
-  "title": "VÍDEOS: Liverpool tropeça em Hull e perde terreno para os rivais",
-  "source": "Maisfutebol",
-  "date": "2026-12-26T19:24:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-dZquN_uRbJC9DJvm",
   "title": "South Africa v England: second men’s cricket Test, day three – live",
   "source": "The Guardian",
-  "date": "2026-12-28T09:29:44.000Z",
+  "date": "2026-12-28T09:41:49.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "almountakhab-f0tM5PMr73YHC3ao",
+  "title": "أشرف حكيمي يؤدي مناسك العمرة ويزور المدينة المنورة",
+  "source": "المنتخب",
+  "date": "2026-12-28T09:34:28.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-CCCXF0rrCAkjhbEp",
   "title": "نادي أولمبياكوس يتابع تعافي الكعبي",
   "source": "هسبريس",
@@ -10034,14 +10042,6 @@
   "title": "حدث السنة: مونديال 2026 بحضور مغربي وصدارة أفريقية غير مسبوقة",
   "source": "المنتخب",
   "date": "2026-12-27T15:55:08.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-BTWVxKvvf8d3aV-1",
-  "title": "علي معمر يتنازل عن التألق",
-  "source": "المنتخب",
-  "date": "2026-12-27T15:00:45.000Z",
   "images": {},
   "pin": false
  },
