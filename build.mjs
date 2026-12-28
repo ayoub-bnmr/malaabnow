@@ -1690,7 +1690,21 @@ ${adSlot(lang, 'top')}
 <section class="block">${tableHtml || `<p class="muted">—</p>`}</section>
 ${adSlot(lang, 'mid')}
 <section class="block"><h2>${esc(t(lang, 'fixtures'))} & ${esc(t(lang, 'results'))}</h2>
-${fixtures.length ? matchesByLeague(lang, fixtures) : `<p class="muted">${esc(t(lang, 'noMatches'))}</p>`}</section>`;
+${fixtures.length ? matchesByLeague(lang, fixtures) : `<p class="muted">${esc(t(lang, 'noMatches'))}</p>`}</section>
+${(() => {
+  // A league page is the hub a crawler walks through: the standings already link the
+  // clubs, and this list links the stories about those clubs. Without it the league
+  // pages and the article pages were two islands, which is what a new site cannot
+  // afford: Google needs a path from an indexed page to every page it should index.
+  const names = (tables[slug] || []).flatMap((g) => g.entries.map((e) => e.team)).filter(Boolean);
+  if (!names.length || !hasNews(lang)) return '';
+  const hits = feed.filter((x) => {
+    const xt = x.tr?.[lang] || x.title || '';
+    return names.some((tm) => { const nm = tn(lang, tm); return nm && nm.length > 3 && xt.includes(nm); });
+  }).slice(0, 12);
+  if (!hits.length) return '';
+  return `<section class="block"><h2>${esc(lang === 'ar' ? 'أخبار هذا الدوري' : 'News from this competition')}</h2><ul class="leagues">${hits.map((x) => `<li><a href="${u.article(lang, x.id)}">${esc(x.tr?.[lang] || x.title)}</a></li>`).join('')}</ul></section>`;
+})()}`;
       write(`${lang}/league/${slug}/index.html`, layout({
         lang, title: `${leagueName(lang, slug, L2.en)} — ${t(lang, 'standings')} · ${BRAND}`,
         desc: t(lang, 'metaLeague', leagueName(lang, slug, L2.en)),
@@ -2350,9 +2364,20 @@ ${(() => {
       if (nm && title.includes(nm) && (xTitle.includes(nm) || x.title.includes(t3.name))) sc += 2;
     }
     return { x, xTitle, sc };
-  }).sort((a, b) => b.sc - a.sc || new Date(b.x.date) - new Date(a.x.date)).slice(0, 3);
-  if (!rel.length) return '';
-  return `<section class="block"><h2>${esc(lang === 'ar' ? 'أخبار ذات صلة' : 'Related news')}</h2><ul class="leagues">${rel.map((r) => `<li><a href="${u.article(lang, r.x.id)}">${esc(r.xTitle)}</a></li>`).join('')}</ul></section>`;
+  }).sort((a, b) => b.sc - a.sc || new Date(b.x.date) - new Date(a.x.date));
+  // Two contextual links and two of the newest stories: the contextual pair serves the
+  // reader, the newest pair means every fresh article is linked from older ones the
+  // moment it publishes, which is the internal path a crawler follows.
+  const contextual = rel.filter((r) => r.sc > 0).slice(0, 2);
+  const fresh = feed.filter((x) => x.id !== n.id).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 4);
+  const picked = [];
+  const seen = new Set([n.id]);
+  for (const r of [...contextual, ...fresh.map((x) => ({ x, xTitle: x.tr?.[lang] || x.title }))]) {
+    if (seen.has(r.x.id) || picked.length >= 4) continue;
+    seen.add(r.x.id); picked.push(r);
+  }
+  if (!picked.length) return '';
+  return `<section class="block"><h2>${esc(lang === 'ar' ? 'أخبار ذات صلة' : 'Related news')}</h2><ul class="leagues">${picked.map((r) => `<li><a href="${u.article(lang, r.x.id)}">${esc(r.xTitle)}</a></li>`).join('')}</ul><p class="muted small"><a href="${u.news(lang)}">${esc(lang === 'ar' ? 'كل الأخبار' : 'All news')} →</a></p></section>`;
 })()}
 <p class="muted small">${esc(t(lang, 'legalNote'))}</p>
 </article>`;
