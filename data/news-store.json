@@ -1,18 +1,23 @@
 [
  {
-  "id": "md-es-lKOVRhXJ5GJpx6VK",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "¡Vinicius se ofrece al Barça!",
-  "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html",
-  "desc": "<b>Vinicius Junior</b> (26 años) ya no aguanta más en el <b>Real Madrid</b> y ha decidido irse, harto de los pitos del Bernabéu y del ostracismo en que le ha sumido <b>Mourinho</b>. Hasta tal punto está ‘quemado’ el brasileño que se ha ofrecido al <b>FC Barcelona</b> a través de un intermediario con mucha llegada al club azulgrana. Una auténtica bomba, pero es que ‘<b>Vini</b>’ ha llegado a la con",
-  "date": "2026-12-27T23:30:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
+  "id": "bbc-I6Ev8C15zRMXGlMb",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "Who has made Troy's Premier League team of the week?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+  "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+  "date": "2026-12-27T23:56:04.000Z",
+  "tr": {
+   "ar": "من الذي ضم تروي إلى تشكيلة الدوري الإنجليزي الممتاز لهذا الأسبوع؟",
+   "fr": "Qui a été sélectionné dans l'équipe de la semaine de Premier League de Troy ?"
+  },
+  "trDesc": {
+   "fr": "Après chaque journée de matchs de Premier League cette saison, Troy Deeney nous présente son équipe de la semaine. Êtes-vous d'accord avec ses choix ?"
+  },
+  "sport": null,
   "arNative": false,
-  "nativeLang": "es",
+  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -54,24 +59,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-v5Tuh9Jr9oZY8PUh",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Mbappé aproveita \"mini\" férias com Ester Expósito nas Maldivas",
-  "link": "https://maisfutebol.iol.pt/mf-social/kylian-mbappe/mbappe-aproveita-mini-ferias-com-ester-exposito-nas-maldivas",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b319cb2d34e442fdd3a000a/250\"/> Real Madrid só volta a jogar em 2027, com a receção ao Getafe (3 de janeiro)",
-  "date": "2026-12-27T23:24:56.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "guardian-ljfHrMQkxfQcHiHX",
   "feed": "guardian",
   "source": "The Guardian",
@@ -82,12 +69,30 @@
   "date": "2026-12-27T23:24:49.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Tony Popovic démissionne, laissant la Fédération australienne de football s'affairer pour trouver un nouvel entraîneur pour les Socceroos"
   },
   "trDesc": {},
   "sport": null,
   "arNative": false,
   "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-v5Tuh9Jr9oZY8PUh",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Mbappé aproveita miniférias com Ester Expósito nas Maldivas",
+  "link": "https://maisfutebol.iol.pt/mf-social/kylian-mbappe/mbappe-aproveita-mini-ferias-com-ester-exposito-nas-maldivas",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b319cb2d34e442fdd3a000a/250\"/> Real Madrid só volta a jogar em 2027, com a receção ao Getafe (3 de janeiro)",
+  "date": "2026-12-27T23:24:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -103,7 +108,7 @@
   "date": "2026-12-27T23:21:56.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Deux victoires et aucun match sans encaisser de but en neuf rencontres : Arsenal continue de donner de l'espoir aux autres clubs"
   },
   "trDesc": {},
   "sport": null,
@@ -124,12 +129,30 @@
   "date": "2026-12-27T23:21:05.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Comment Rashford a apporté quelque chose de différent à Manchester United dans le rôle de numéro 9"
   },
   "trDesc": {},
   "sport": null,
   "arNative": false,
   "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "md-es-lKOVRhXJ5GJpx6VK",
+  "feed": "md-es",
+  "source": "Mundo Deportivo",
+  "weight": 3,
+  "title": "¡Vinicius se ofrece al Barça!",
+  "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html",
+  "desc": "<b>Vinicius Junior</b> (26 años) ya no aguanta más en el <b>Real Madrid</b> y ha decidido irse, harto de los pitos del Bernabéu y del ostracismo en que le ha sumido <b>Mourinho</b>. Hasta tal punto está ‘quemado’ el brasileño que se ha ofrecido al <b>FC Barcelona</b> a través de un intermediario con mucha llegada al club azulgrana. Una auténtica bomba, pero es que ‘<b>Vini</b>’ ha llegado a la con",
+  "date": "2026-12-27T23:12:16.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -717,13 +740,34 @@
   "status": null
  },
  {
+  "id": "sky-eyUG2FnnjpKTlaw-",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+  "link": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+  "desc": "The top stories and transfer rumours from Monday's newspapers...",
+  "date": "2026-12-27T22:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": "rumour"
+ },
+ {
   "id": "md-es-iJUsb3Nm9Og4o7bG",
   "feed": "md-es",
   "source": "Mundo Deportivo",
   "weight": 3,
   "title": "Balde: \"Concéntrate, ignora el ruido\"",
   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267318/balde-concentrate-ignora-ruido.html",
-  "desc": "<b>Alejandro Balde</b>, lateral zurdo de 23 años del <b><a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html\">FC Barcelona</a></b>, finalizó sus vacaciones publicando un vídeo en las redes sociales con una secuencia de sus experiencias navideñas vividas en La Meca y Dubai, donde, por ejemplo, visitó el <b>Al Buqaish Zoo</b> y tuvo contacto con ",
+  "desc": "<b>Alejandro Balde</b>, lateral zurdo de 23 años del <b><a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267262/haaland-fichaje-sonado-verano.html\">FC Barcelona</a></b>, finalizó sus vacaciones publicando un vídeo en las redes sociales con una secuencia de sus experiencias navideñas vividas en La Meca y Dubai, donde, por ejemplo, visitó el <b>Al Buqaish Zoo</b> y tuvo conta",
   "date": "2026-12-27T21:56:37.000Z",
   "tr": {},
   "trDesc": {},
@@ -1833,7 +1877,7 @@
   "weight": 3,
   "title": "Josué Caicedo vuelve convencido de que el Barça ejecutará su compra",
   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267299/josue-caicedo-vuelve-convencido-barca-ejecutara-compra.html",
-  "desc": "Tras pasar las fiestas navideñas en su Quito natal, <b>Josué Caicedo</b> regresó a <b>Barcelona </b>con la intención de que el <b>Barça </b>haga efectiva la opción de compra por él. El lateral, que se perdió los últimos cinco partidos del año por una lesión muscular, está cedido en el <b>Barça Atlètic</b> por <b>Liga de Quito</b>. \"Sueño con quedarme en el Barcelona y sé que lo conseguiré. Poco a ",
+  "desc": "Tras pasar las fiestas navideñas en su Quito natal, <b>Josué Caicedo</b> regresó a <b>Barcelona </b>con la intención de que el <b><a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html\">Barça</a> </b>haga efectiva la opción de compra por él. El lateral, que se perdió los últimos cinco partidos del año por una lesión muscular,",
   "date": "2026-12-27T20:25:13.000Z",
   "tr": {},
   "trDesc": {},
@@ -16975,42 +17019,6 @@
   "status": null
  },
  {
-  "id": "cnn-arabic-sport-x8vHHrIuJHqv3Mhv",
-  "feed": "cnn-arabic-sport",
-  "source": "CNN عربية",
-  "weight": 4,
-  "title": "مرر الكرة إلى الخلف دون أن ينظر.. لاعب ليدز يتسبب بهدف عكسي غريب في الدوري الإنجليزي",
-  "link": "https://arabic.cnn.com/sport/article/2026/12/26/ilia-gruev-leeds-united-aston-villa-match",
-  "desc": "شهدت مباراة بين ليدز يونايتد ونظيره أستون فيلا، التي أُقيمت على أرض ملعب \"فيلا بارك\"، السبت، ضمن الدوري الإنجليزي الممتاز (البريميرليغ)، هدفاً عكسياً.",
-  "date": "2026-12-26T16:23:02.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "hespress-sport-IeeFJwm_BH5s_7OK",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "بلعروش يثير الجدل في \"بوخارست\"",
-  "link": "https://www.hespress.com/%d8%a8%d9%84%d8%b9%d8%b1%d9%88%d8%b4-%d9%8a%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d9%81%d9%8a-%d8%a8%d9%88%d8%ae%d8%a7%d8%b1%d8%b3%d8%aa-1861986.html",
-  "desc": "أثارت الوضعية الصحية للدولي المغربي علاء بلعروش، حارس مرمى دينامو بوخارست الروماني، جدلا في وسائل الإعلام المحلية، بعد تداول تقارير تحدثت عن تعرضه لتمزق عضلي سيبعده عن الملاعب لمدة شهرين على الأقل، قبل أن تظهر معطيات أخرى تنفي صحة هذه الأنباء وتؤكد أن إصابته لا تدعو إلى القلق. وكانت صحيفة “غازيتا سبورتوريلور” الرومانية قد كشفت، […] The post بلعروش يثير الجدل في \"بوخارست\" appeared first on Hespress",
-  "date": "2026-12-26T16:22:20.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17018,7 +17026,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-27T23:49:07.000Z",
+  "date": "2026-12-28T00:03:50.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
