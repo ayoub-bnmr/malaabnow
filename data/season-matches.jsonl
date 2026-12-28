@@ -1892,3 +1892,4 @@
 {"key":"2026-12-27|Sampdoria|Hellas Verona","date":"2026-12-27T18:30Z","home":"Sampdoria","away":"Hellas Verona","hs":"2","as":"3","competition":"ita.2","source":"match-archive","fetchedAt":"2026-12-27T20:31:54.952Z","id":"401899472"}
 {"key":"2026-12-27|Crystal Palace|Arsenal","date":"2026-12-27T19:00Z","home":"Crystal Palace","away":"Arsenal","hs":"1","as":"1","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-27T21:03:23.154Z","id":"401878735"}
 {"key":"2026-12-28|Western Sydney |Canberra United ","date":"2026-12-28T06:00Z","home":"Western Sydney ","away":"Canberra United ","hs":"1","as":"2","competition":"","source":"match-archive","fetchedAt":"2026-12-28T08:18:38.982Z","id":"401913213"}
+{"key":"2026-12-28|Sydney FC|Macarthur FC","date":"2026-12-28T08:00Z","home":"Sydney FC","away":"Macarthur FC","hs":"1","as":"1","competition":"aus.1","source":"match-archive","fetchedAt":"2026-12-28T10:02:51.057Z","id":"401892113"}
