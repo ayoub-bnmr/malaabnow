@@ -1,5 +1,23 @@
 [
  {
+  "id": "hespress-sport--BUEPF80F-E4WpCH",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "برمجة الجولة 13 في الدوري المغربي",
+  "link": "https://www.hespress.com/%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a9-13-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-1862548.html",
+  "desc": "أزاحت العصبة الوطنية لكرة القدم الاحترافية الستار عن البرنامج الرسمي لمباريات الجولة الثالثة عشرة من البطولة الاحترافية، التي ستجرى على مدى يومي السبت والأحد الثاني والثالث من شهر يناير المقبل، بمعدل أربع مباريات في كل يوم. وتفتتح منافسات هذه الجولة، يوم السبت، بمواجهة فريق حسنية أكادير وضيفه فريق اتحاد أمل تزنيت، على الساعة الرابعة عصرا، […] The post برمجة الجولة 13 في الدوري المغربي appeared fir",
+  "date": "2026-12-28T04:11:21.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "sky-arabic-sport-r7KQkZXV4XHGmYfz",
   "feed": "sky-arabic-sport",
   "source": "سكاي نيوز عربية",
@@ -17034,24 +17052,6 @@
   "status": null
  },
  {
-  "id": "marca-es-zrq9iXovCEKgS0L6",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Raúl Asencio se suma a la inauguración del Palco Sensorial del Estadio de Gran Canaria",
-  "link": "https://www.marca.com/futbol/las-palmas/2026/12/26/raul-asencio-suma-inauguracion-palco-sensorial-estadio-gran-canaria.html",
-  "desc": "El futbolista del Real Madrid acompañó a la Fundación Canaria de la RFIFLP en la apertura de un espacio adaptado para personas con sensibilidad sensorial y cognitiva",
-  "date": "2026-12-26T16:47:02.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17059,7 +17059,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with<a href=\"mailto:james.wallace.casual@theguardian.com\"> an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind h",
-  "date": "2026-12-28T04:14:52.000Z",
+  "date": "2026-12-28T04:22:08.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
