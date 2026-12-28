@@ -412,7 +412,7 @@
   "desc": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
   "date": "2026-12-27T23:01:18.000Z",
   "tr": {
-   "ar": null,
+   "ar": "هل كان يجب إلغاء هدف أرسنال بسبب لمسة يد؟",
    "fr": "Le but d'Arsenal aurait-il dû être invalidé pour cause de main ?"
   },
   "trDesc": {
@@ -497,7 +497,9 @@
    "ar": null,
    "fr": "Mikel Arteta déclare qu'Arsenal « doit se regarder dans le miroir » après le match nul contre Crystal Palace"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>«&nbsp;Nous n'avons pas assez bien défendu et ils ont marqué&nbsp;»</p></li><li><p>Frank s'en prend au premier but controversé d'Havertz</p></li></ul><p>Mikel Arteta a déclaré qu'Arsenal n'avait qu'à s'en prendre à lui-même après <a href=\"https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report\">avoir manqué la victoire</a> contre Crystal Palace, menacé de relégation, ce qui a réduit"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1200,7 +1202,7 @@
   "date": "2026-12-27T21:32:06.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le « redoutable » Joao Pedro fait son retour en beauté : Rogers l'avait-il prédit avec sa révélation FPL ?"
   },
   "trDesc": {},
   "sport": null,
@@ -1221,7 +1223,7 @@
   "date": "2026-12-27T21:30:29.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "« Je me déteste aujourd'hui » : Glasner « contrarié » par les buts de Manchester United"
   },
   "trDesc": {},
   "sport": null,
@@ -1242,7 +1244,7 @@
   "date": "2026-12-27T21:30:23.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Une victoire rare : mais qui a obtenu la meilleure note pour Manchester United contre Nottingham Forest ?"
   },
   "trDesc": {},
   "sport": null,
@@ -1299,7 +1301,7 @@
   "date": "2026-12-27T21:25:36.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Disasi permet à Crystal Palace de décrocher un point contre Arsenal après le but controversé d’Havertz"
   },
   "trDesc": {},
   "sport": null,
@@ -17044,7 +17046,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T00:50:00.000Z",
+  "date": "2026-12-28T01:00:02.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
