@@ -353,7 +353,7 @@
   "desc": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
   "date": "2026-12-27T23:01:46.000Z",
   "tr": {
-   "ar": null,
+   "ar": "\"نظام حكم الفيديو المساعد يحتاج إلى المزيد من الكاميرات\" - فرانك غير راضٍ ولكن هل كان هدف هافيرتز بلمسة يد؟",
    "fr": "« La VAR a besoin de plus de caméras » : Frank est mécontent, mais le but de Havertz était-il un but marqué de la main ?"
   },
   "trDesc": {
@@ -437,6 +437,29 @@
   "tr": {
    "ar": null,
    "fr": "Dowman pourrait s'avérer être la solution aux problèmes d'Arteta, mais l'avertissement de Carragher concernant la cantine semble fondé | Ed Aarons"
+  },
+  "trDesc": {
+   "fr": "<p>L’adolescent n’a pas pu saisir sa chance contre Crystal Palace, alors que les champions avaient besoin de trouver l’inspiration.</p><p>N’ayant jamais négligé le moindre détail après avoir célébré son septième anniversaire à la tête du club, Mikel Arteta a passé les deux dernières semaines à recueillir des avis sur la manière – selon ses propres termes – de faire passer Arsenal «&nbsp;au niveau supérieur&nbsp;». Il a d’abord consulté certains supporters lors d’un événement organisé avant Noël, puis"
+  },
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "guardian-atF9hIje5GMRj9FM",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+  "link": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+  "desc": "<ul><li><p>‘We didn’t defend well enough and they scored’</p></li><li><p>Frank hits out over Havertz’s controversial opener</p></li></ul><p>Mikel Arteta said that Arsenal only had themselves to blame after <a href=\"https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report\">failing to see out victory</a> against relegation-threatened Crystal Palace, cutting",
+  "date": "2026-12-27T22:43:46.000Z",
+  "tr": {
+   "ar": null,
+   "fr": "Mikel Arteta déclare qu'Arsenal « doit se regarder dans le miroir » après le match nul contre Crystal Palace"
   },
   "trDesc": {},
   "sport": null,
@@ -1060,7 +1083,7 @@
   "date": "2026-12-27T21:32:28.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "La tête de Disasi permet à Palace d'obtenir un match nul mérité contre Arsenal"
   },
   "trDesc": {},
   "sport": null,
@@ -1099,7 +1122,7 @@
   "date": "2026-12-27T21:32:23.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rashford marque un but spectaculaire et Manchester United bat Nottingham Forest"
   },
   "trDesc": {},
   "sport": null,
@@ -1120,7 +1143,7 @@
   "date": "2026-12-27T21:32:14.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Joao Pedro réalise un triplé et Chelsea s'impose à Coventry"
   },
   "trDesc": {},
   "sport": null,
@@ -1821,6 +1844,27 @@
   "nativeLang": null,
   "arOwnSport": true,
   "kind": null,
+  "status": null
+ },
+ {
+  "id": "guardian-KdxL_5vmzIoEbInj",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+  "link": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+  "desc": "<ul><li><p>‘He is a special player and I am happy to have him here’</p></li><li><p>Rashford scored in United’s win over Nottingham Forest</p></li></ul><p>Mauricio Pochettino has labelled Marcus Rashford a “special player” and expressed his hope that he will remain at Manchester United following Bayern Munich’s reported interest in signing the England forward in the transfer window next month.</p><",
+  "date": "2026-12-27T20:35:27.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
   "status": null
  },
  {
@@ -16993,42 +17037,6 @@
   "status": null
  },
  {
-  "id": "rmc-fr-ey5ymtETaRqas53X",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "Sans club mais pas encore à la retraite: mais que devient Edinson Cavani?",
-  "link": "https://rmcsport.bfmtv.com/football/sans-club-mais-pas-encore-a-la-retraite-mais-que-devient-edinson-cavani_AV-202612260186.html",
-  "desc": "Après avoir quitté Boca Juniors cet été suite à de nombreuses blessures, Edinson Cavani n'a depuis retrouvé aucun club. Ancienne idole du PSG, l'attaquant uruguayen de 39 ans n'a officiellement pas encore pris sa retraite et profite de ses proches loin du bruit ambiant du monde du football.",
-  "date": "2026-12-26T16:36:08.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "marca-es-LRS9VdZ8cNaOccyq",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Emery da vía libre a Garnacho: \"Se quiere ir, está claro\"",
-  "link": "https://www.marca.com/futbol/premier-league/2026/12/26/emery-da-via-libre-garnacho-quiere-claro.html",
-  "desc": "El entrenador del Aston Villa da por perdido al internacional argentino, con el que no cuenta",
-  "date": "2026-12-26T16:34:59.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17036,7 +17044,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T00:36:35.000Z",
+  "date": "2026-12-28T00:50:00.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
@@ -22465,6 +22473,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-POzzT4H5sE0OFlIS",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "الدكيك مرشح لجائزة \"أفضل مدرب\"",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d8%af%d9%83%d9%8a%d9%83-%d9%85%d8%b1%d8%b4%d8%ad-%d9%84%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a3%d9%81%d8%b6%d9%84-%d9%85%d8%af%d8%b1%d8%a8-1862457.html",
+  "desc": "حجز الإطار الوطني هشام الدكيك مكانه ضمن الأسماء المتنافسة على إحدى أبرز الجوائز الدولية في كرة القدم داخل القاعة، بعدما أُدرج اسمه في قائمة المرشحين لجائزة أفضل مدرب للمنتخبات الوطنية في العالم لسنة 2026 التي تنظمها منصة “Futsalplanet” ضمن نسختها السابعة والعشرين. ويضع هذا الترشيح مدرب المنتخب المغربي لكرة القدم داخل القاعة أمام فرصة جديدة […] The post الدكيك مرشح لجائزة \"أفضل مدرب\" appeared first",
+  "date": "2026-12-28T00:33:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-m29hXOaoJGQIxk0C",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -23067,24 +23093,6 @@
   "link": "https://www.almountakhab.com/node/13234561",
   "desc": "يبدو أن أولمبيك مارسيليا الفرنسي بصدد الكشف عن ظاهرة هجومية جديدة داخل مركز تكوينه، بعدما خطف المهاجم المغربي الشاب زياد باها (17 عاما) الأضواء بأرقامه التهديفية اللافتة رفقة فريق أقل من 19 عاما.",
   "date": "2026-12-27T17:08:43.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "hespress-sport-9ReDQWnjjG5wkvsb",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "عمولات وكلاء اللاعبين .. إمبراطورية مالية خلف كواليس كرة القدم",
-  "link": "https://www.hespress.com/%d8%b9%d9%85%d9%88%d9%84%d8%a7%d8%aa-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d9%84%d8%a7%d8%b9%d8%a8%d9%8a%d9%86-%d8%a5%d9%85%d8%a8%d8%b1%d8%a7%d8%b7%d9%88%d8%b1%d9%8a%d8%a9-%d9%85%d8%a7%d9%84-1862359.html",
-  "desc": "بلغت عمولات وكلاء لاعبي كرة القدم للرجال، برسم الانتقالات الدولية خلال سنة 2026، نحو مليار و329 مليون دولار، مسجلة ثاني أعلى حصيلة منذ شروع الاتحاد الدولي لكرة القدم (فيفا) في جمع هذه البيانات سنة 2017. وكشف تقرير صادر عن «فيفا»، في 17 دجنبر الجاري، أن قيمة العمولات التي دفعتها الأندية للوكلاء، خلال الفترة الممتدة من […] The post عمولات وكلاء اللاعبين .. إمبراطورية مالية خلف كواليس كرة القدم appea",
-  "date": "2026-12-27T17:00:09.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
