@@ -1,5 +1,23 @@
 [
  {
+  "id": "rmc-fr-VeJ_YpIRoZBHGgNc",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "Une joueuse de beach soccer brésilienne libérée après 16 mois de prison en Russie",
+  "link": "https://rmcsport.bfmtv.com/football/une-joueuse-de-beach-soccer-bresilienne-liberee-apres-16-mois-de-prison-en-russie_AD-202612280042.html",
+  "desc": "Star du beach soccer auriverde, Leticia Villar avait été incarcérée fin juillet 2025 en Russie, alors que la Brésilienne tentait d’entrer dans le pays avec 6 grammes de haschisch. Elle vient d'être libérée et extradée.",
+  "date": "2026-12-28T05:47:33.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "md-es-5-slN35pIKL_-_Nn",
   "feed": "md-es",
   "source": "Mundo Deportivo",
@@ -17025,27 +17043,6 @@
   "status": null
  },
  {
-  "id": "bbc-xn6PVRf0D2_chUj6",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Garnacho wants to leave Villa in January - Emery",
-  "link": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-  "desc": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-  "date": "2026-12-26T16:51:39.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17053,7 +17050,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with<a href=\"mailto:james.wallace.casual@theguardian.com\"> an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind h",
-  "date": "2026-12-28T05:39:00.000Z",
+  "date": "2026-12-28T05:50:21.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
