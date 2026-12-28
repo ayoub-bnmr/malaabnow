@@ -2694,13 +2694,19 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
   </div>
   <p class="muted" style="margin:18px 0 0">${LANGS.map((L) => `<a href="${u.home(L.code)}" hreflang="${L.code}" lang="${L.code}">${esc(L.name)}</a>`).join(' · ')}</p>
 </section>`;
+  // Old links still arrive with the site's former name in the path:
+  // /malaabnow/kooranow/<page>/ is what a 22 Dec crawl found, and /kooranow/<page>/
+  // is the pre-rename address. GitHub Pages cannot answer with a 301 for a path that
+  // has no file, so the 404 page itself puts the visitor (and Google's renderer) on
+  // the page that path names today instead of leaving them on a dead end.
+  const legacyHop = `<script>(function(){try{var p=location.pathname||'',b=${JSON.stringify(BASE || '')};var m=p.match(/\\/kooranow(\\/.*)?$/i);if(!m)return;var rest=(m[1]||'/').replace(/\\/{2,}/g,'/');if(rest.charAt(0)!=='/')rest='/'+rest;var t=b+rest;if(t.slice(-1)!=='/')t+='/';if(t!==p)location.replace(t);}catch(e){}})();</script>`;
   write('404.html', layout({
     lang: 'ar',
     title: `404 · ${BRAND}`,
     desc: `404 · ${BRAND}`,
     canonical: P('/'),
     body: nfBody,
-    extraHead: '<meta name="robots" content="noindex,follow">',
+    extraHead: '<meta name="robots" content="noindex,follow">' + legacyHop,
   }));
 
   const urls = written.filter((f) => f.endsWith('index.html')).map((f) => `/${f.replace(/index\.html$/, '')}`);

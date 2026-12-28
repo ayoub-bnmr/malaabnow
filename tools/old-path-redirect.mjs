@@ -97,6 +97,26 @@ for (const rel of files) {
   stubs++;
 }
 
+// A path the current build no longer has (a dropped language, a dropped team page) got
+// no stub above, so GitHub Pages answered it with the copied 404.html, which only led
+// back to the new site's 404 page. Search Console reported exactly that on 22 Dec for
+// /kooranow/de/team/al-nassr/. This fallback keeps the path and moves the /kooranow
+// segment out of it, so any old address lands on the page that carries that name now,
+// and only a path that is gone in both places ends on the 404 page.
+fs.writeFileSync(
+  path.join(OUT, '404.html'),
+  `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MalaabNow</title>
+<script>(function(){try{var p=location.pathname||'',m=p.match(/\\/kooranow(\\/.*)?$/i);if(!m){location.replace('${ORIGIN}${NEW_BASE}/');return;}var rest=(m[1]||'/').replace(/\\/{2,}/g,'/');if(rest.charAt(0)!=='/')rest='/'+rest;var t='${ORIGIN}${NEW_BASE}'+rest;if(t.slice(-1)!=='/')t+='/';location.replace(t);}catch(e){}})();</script>
+</head><body style="font-family:system-ui,sans-serif;background:#0b1220;color:#e8eefc;padding:2rem">
+<p>انتقل الموقع إلى عنوانه الجديد.</p>
+<p><a style="color:#5eead4" href="${ORIGIN}${NEW_BASE}/">اضغط هنا إن لم يتم التحويل تلقائياً</a></p>
+</body></html>
+`
+);
+
 // an installed old app must not keep running against dead paths: unregister and go
 fs.writeFileSync(
   path.join(OUT, 'sw.js'),
