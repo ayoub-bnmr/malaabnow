@@ -145,10 +145,12 @@
   "desc": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
   "date": "2026-12-27T23:21:56.000Z",
   "tr": {
-   "ar": null,
+   "ar": "فوزان وعدم الحفاظ على نظافة الشباك في تسع مباريات - يستمر أرسنال في منح الأندية الأخرى الأمل",
    "fr": "Deux victoires et aucun match sans encaisser de but en neuf rencontres : Arsenal continue de donner de l'espoir aux autres clubs"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Arsenal est en tête de la Premier League, mais neuf matchs sans « clean sheet » ont redonné espoir à ses rivaux dans la course au titre."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -169,7 +171,9 @@
    "ar": null,
    "fr": "Comment Rashford a apporté quelque chose de différent à Manchester United dans le rôle de numéro 9"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Dion Dublin évoque l'impressionnante performance de Marcus Rashford lorsqu'il a marqué son premier but de retour à Manchester United dans l'émission Match of the Day."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -316,7 +320,9 @@
    "ar": null,
    "fr": "« La VAR a besoin de plus de caméras » : Frank est mécontent, mais le but de Havertz était-il un but marqué de la main ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur de Crystal Palace, Thomas Frank, salue la performance de son équipe contre Arsenal, mais estime que le but du leader de la Premier League aurait dû être annulé pour cause de main."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -596,7 +602,7 @@
   "date": "2026-12-27T22:17:11.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Mikel Arteta fait le point sur la blessure de Myles Lewis-Skelly et explique la décision de sélection d’Arsenal"
   },
   "trDesc": {},
   "sport": null,
@@ -617,7 +623,7 @@
   "date": "2026-12-27T22:12:55.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Lamine Yamal et Inés García transforment une soirée aux Émirats arabes unis en un spectacle bizarre avec un ours en peluche géant"
   },
   "trDesc": {},
   "sport": null,
@@ -692,7 +698,7 @@
   "date": "2026-12-27T22:06:34.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal est exhorté à faire une offre de 100 millions d'euros pour une cible en janvier afin de résoudre le problème flagrant auquel Mikel Arteta est confronté"
   },
   "trDesc": {},
   "sport": null,
@@ -767,7 +773,7 @@
   "date": "2026-12-27T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Keane : Arsenal, « complaisant », se relâche et donne de l'espoir aux autres équipes"
   },
   "trDesc": {},
   "sport": null,
@@ -2455,6 +2461,27 @@
   "weight": 4,
   "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
   "link": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+  "desc": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
+  "date": "2026-12-27T19:36:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "sky-transfers-tmmDRGyVaFgT6RxK",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+  "link": "https://www.skysports.com/football/news/12691/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
   "desc": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
   "date": "2026-12-27T19:36:00.000Z",
   "tr": {
@@ -17000,27 +17027,6 @@
   "status": null
  },
  {
-  "id": "bbc-MfXExf7cxyghjvN-",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-  "desc": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-  "date": "2026-12-26T16:28:27.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17028,7 +17034,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T00:17:00.000Z",
+  "date": "2026-12-28T00:29:17.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",

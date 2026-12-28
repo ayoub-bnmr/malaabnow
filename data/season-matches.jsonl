@@ -64,6 +64,7 @@
 {"key":"2026-08-09|Royal Charleroi SC|Oud-Heverlee Leuven","date":"2026-08-09T14:00Z","home":"Royal Charleroi SC","away":"Oud-Heverlee Leuven","hs":"3","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:06.277Z"}
 {"key":"2026-08-09|Royal Charleroi SC|OH Leuven","date":"2026-08-09T14:00Z","home":"Royal Charleroi SC","away":"OH Leuven","hs":"3","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:08.706Z"}
 {"key":"2026-08-09|Heerenveen|FC Twente","date":"2026-08-09T14:45Z","home":"Heerenveen","away":"FC Twente","hs":"1","as":"0","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:01.342Z"}
+{"key":"2026-08-09|Rangers|Hibernian","date":"2026-08-09T15:00Z","home":"Rangers","away":"Hibernian","hs":"1","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-08-09|Anderlecht|RAAL La Louvière","date":"2026-08-09T16:30Z","home":"Anderlecht","away":"RAAL La Louvière","hs":"2","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:05.853Z"}
 {"key":"2026-08-09|FC Porto|Alverca","date":"2026-08-09T17:00Z","home":"FC Porto","away":"Alverca","hs":"2","as":"0","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:19.249Z"}
 {"key":"2026-08-09|Antwerp|Waasland-Beveren","date":"2026-08-09T17:15Z","home":"Antwerp","away":"Waasland-Beveren","hs":"2","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:09.092Z"}
@@ -92,6 +93,7 @@
 {"key":"2026-08-15|Alavés|Getafe","date":"2026-08-15T17:30Z","home":"Alavés","away":"Getafe","hs":"3","as":"0","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T20:08:36.879Z"}
 {"key":"2026-08-15|Al Ittihad|Al Kholood","date":"2026-08-15T18:00Z","home":"Al Ittihad","away":"Al Kholood","hs":"1","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.380Z"}
 {"key":"2026-08-15|Excelsior|PSV Eindhoven","date":"2026-08-15T18:00Z","home":"Excelsior","away":"PSV Eindhoven","hs":"1","as":"2","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:01.744Z"}
+{"key":"2026-08-15|Al Nassr|Al Fateh","date":"2026-08-15T18:00Z","home":"Al Nassr","away":"Al Fateh","hs":"3","as":"0","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-08-15|Gaziantep FK|Alanyaspor","date":"2026-08-15T18:30Z","home":"Gaziantep FK","away":"Alanyaspor","hs":"1","as":"1","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:20.445Z"}
 {"key":"2026-08-15|Genclerbirligi|Fenerbahce","date":"2026-08-15T18:30Z","home":"Genclerbirligi","away":"Fenerbahce","hs":"2","as":"1","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T13:26:30.414Z"}
 {"key":"2026-08-15|Racing Genk|KVC Westerlo","date":"2026-08-15T18:45Z","home":"Racing Genk","away":"KVC Westerlo","hs":"3","as":"2","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:06.662Z"}
@@ -202,6 +204,7 @@
 {"key":"2026-08-25|Abha|Al Khaleej","date":"2026-08-25T16:05Z","home":"Abha","away":"Al Khaleej","hs":"1","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.773Z"}
 {"key":"2026-08-25|Al Taawoun|Al Fayha","date":"2026-08-25T16:10Z","home":"Al Taawoun","away":"Al Fayha","hs":"0","as":"0","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.209Z"}
 {"key":"2026-08-25|Al Shabab|Al Riyadh","date":"2026-08-25T18:00Z","home":"Al Shabab","away":"Al Riyadh","hs":"3","as":"3","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.994Z"}
+{"key":"2026-08-25|Al Ettifaq|Al Nassr","date":"2026-08-25T18:00Z","home":"Al Ettifaq","away":"Al Nassr","hs":"2","as":"3","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-08-25|Valencia|Real Betis","date":"2026-08-25T19:00Z","home":"Valencia","away":"Real Betis","hs":"0","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-21T23:00:02.169Z"}
 {"key":"2026-08-26|Al Faisaly|Al Fateh","date":"2026-08-26T16:00Z","home":"Al Faisaly","away":"Al Fateh","hs":"1","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.597Z"}
 {"key":"2026-08-26|Al Diriyah|Al Kholood","date":"2026-08-26T18:00Z","home":"Al Diriyah","away":"Al Kholood","hs":"1","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:29.163Z"}
@@ -232,6 +235,7 @@
 {"key":"2026-08-29|Coventry City|Hull City","date":"2026-08-29T14:00Z","home":"Coventry City","away":"Hull City","hs":"0","as":"1","competition":"eng.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:10.291Z"}
 {"key":"2026-08-29|AFC Bournemouth|Everton","date":"2026-08-29T14:00Z","home":"AFC Bournemouth","away":"Everton","hs":"1","as":"1","competition":"eng.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:04.372Z"}
 {"key":"2026-08-29|RAAL La Louvière|KV Mechelen","date":"2026-08-29T14:00Z","home":"RAAL La Louvière","away":"KV Mechelen","hs":"2","as":"2","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:09.480Z"}
+{"key":"2026-08-29|Heart of Midlothian|St Johnstone","date":"2026-08-29T14:00Z","home":"Heart of Midlothian","away":"St Johnstone","hs":"2","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-08-29|Excelsior|Sparta Rotterdam","date":"2026-08-29T14:30Z","home":"Excelsior","away":"Sparta Rotterdam","hs":"2","as":"1","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:00.479Z"}
 {"key":"2026-08-29|Arouca|Maritimo","date":"2026-08-29T14:30Z","home":"Arouca","away":"Maritimo","hs":"2","as":"1","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:18.416Z"}
 {"key":"2026-08-29|Alverca|Santa Clara","date":"2026-08-29T14:30Z","home":"Alverca","away":"Santa Clara","hs":"1","as":"1","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:19.249Z"}
@@ -269,6 +273,7 @@
 {"key":"2026-08-30|SC Freiburg|Werder Bremen","date":"2026-08-30T13:30Z","home":"SC Freiburg","away":"Werder Bremen","hs":"4","as":"1","competition":"ger.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:18.033Z"}
 {"key":"2026-08-30|St Mirren|Motherwell","date":"2026-08-30T14:00Z","home":"St Mirren","away":"Motherwell","hs":"3","as":"3","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:02.588Z"}
 {"key":"2026-08-30|Antwerp|Sint-Truidense","date":"2026-08-30T14:00Z","home":"Antwerp","away":"Sint-Truidense","hs":"1","as":"4","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:07.817Z"}
+{"key":"2026-08-30|Dundee|Hibernian","date":"2026-08-30T14:00Z","home":"Dundee","away":"Hibernian","hs":"1","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-08-30|C.D. Nacional|Estrela","date":"2026-08-30T14:30Z","home":"C.D. Nacional","away":"Estrela","hs":"2","as":"3","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T17:43:41.608Z"}
 {"key":"2026-08-30|Telstar|Ajax Amsterdam","date":"2026-08-30T14:45Z","home":"Telstar","away":"Ajax Amsterdam","hs":"0","as":"4","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:13:59.302Z"}
 {"key":"2026-08-30|Real Madrid|Málaga","date":"2026-08-30T15:00Z","home":"Real Madrid","away":"Málaga","hs":"4","as":"0","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T22:09:02.100Z"}
@@ -312,6 +317,7 @@
 {"key":"2026-09-03|KAA Gent|OH Leuven","date":"2026-09-03T18:30Z","home":"KAA Gent","away":"OH Leuven","hs":"1","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:08.706Z"}
 {"key":"2026-09-03|KAA Gent|Oud-Heverlee Leuven","date":"2026-09-03T18:30Z","home":"KAA Gent","away":"Oud-Heverlee Leuven","hs":"1","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-21T00:15:51.435Z"}
 {"key":"2026-09-03|Anderlecht|KV Kortrijk","date":"2026-09-03T18:30Z","home":"Anderlecht","away":"KV Kortrijk","hs":"1","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-26T17:28:33.318Z"}
+{"key":"2026-09-03|Hibernian|Heart of Midlothian","date":"2026-09-03T18:45Z","home":"Hibernian","away":"Heart of Midlothian","hs":"1","as":"3","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-09-03|Real Sociedad|Celta Vigo","date":"2026-09-03T19:00Z","home":"Real Sociedad","away":"Celta Vigo","hs":"0","as":"0","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T17:37:33.445Z"}
 {"key":"2026-09-04|Abha|Al Ettifaq","date":"2026-09-04T16:00Z","home":"Abha","away":"Al Ettifaq","hs":"0","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:29.992Z"}
 {"key":"2026-09-04|Istanbul Basaksehir|Galatasaray","date":"2026-09-04T17:00Z","home":"Istanbul Basaksehir","away":"Galatasaray","hs":"2","as":"3","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:21.597Z"}
@@ -384,6 +390,8 @@
 {"key":"2026-09-06|KV Kortrijk|Zulte-Waregem","date":"2026-09-06T14:00Z","home":"KV Kortrijk","away":"Zulte-Waregem","hs":"0","as":"2","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:07.422Z"}
 {"key":"2026-09-06|Kasimpasa|Amed SFK","date":"2026-09-06T14:00Z","home":"Kasimpasa","away":"Amed SFK","hs":"2","as":"2","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:22.446Z"}
 {"key":"2026-09-06|Çorum FK|Eyupspor","date":"2026-09-06T14:00Z","home":"Çorum FK","away":"Eyupspor","hs":"3","as":"0","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:21.216Z"}
+{"key":"2026-09-06|St Johnstone|Hibernian","date":"2026-09-06T14:00Z","home":"St Johnstone","away":"Hibernian","hs":"2","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
+{"key":"2026-09-06|Heart of Midlothian|Dundee","date":"2026-09-06T14:00Z","home":"Heart of Midlothian","away":"Dundee","hs":"2","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-09-06|Santa Clara|Rio Ave","date":"2026-09-06T14:30Z","home":"Santa Clara","away":"Rio Ave","hs":"4","as":"0","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T22:36:50.238Z"}
 {"key":"2026-09-06|ADO Den Haag|Fortuna Sittard","date":"2026-09-06T14:45Z","home":"ADO Den Haag","away":"Fortuna Sittard","hs":"2","as":"3","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:00.092Z"}
 {"key":"2026-09-06|Colombe Sportiv Du Dja Et Lobo|Stade Malien","date":"2026-09-06T15:00Z","home":"Colombe Sportiv Du Dja Et Lobo","away":"Stade Malien","hs":"0","as":"0","competition":"1st Leg","source":"team-schedule","fetchedAt":"2026-12-21T00:15:56.655Z"}
@@ -824,6 +832,7 @@
 {"key":"2026-10-18|Kalamata|OFI Crete","date":"2026-10-18T13:00Z","home":"Kalamata","away":"OFI Crete","hs":"4","as":"3","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-21T00:15:56.222Z"}
 {"key":"2026-10-18|Bayer Leverkusen|SC Freiburg","date":"2026-10-18T13:30Z","home":"Bayer Leverkusen","away":"SC Freiburg","hs":"2","as":"1","competition":"ger.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:16.134Z"}
 {"key":"2026-10-18|Panetolikos|Olympiacos","date":"2026-10-18T14:00Z","home":"Panetolikos","away":"Olympiacos","hs":"0","as":"2","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-21T00:15:53.214Z"}
+{"key":"2026-10-18|Celtic|Heart of Midlothian","date":"2026-10-18T14:00Z","home":"Celtic","away":"Heart of Midlothian","hs":"7","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-10-18|Celta Vigo|Alavés","date":"2026-10-18T14:15Z","home":"Celta Vigo","away":"Alavés","hs":"2","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T17:37:33.445Z"}
 {"key":"2026-10-18|Panathinaikos|Asteras Tripoli","date":"2026-10-18T14:30Z","home":"Panathinaikos","away":"Asteras Tripoli","hs":"5","as":"1","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:25.796Z"}
 {"key":"2026-10-18|FC Groningen|Ajax Amsterdam","date":"2026-10-18T14:45Z","home":"FC Groningen","away":"Ajax Amsterdam","hs":"2","as":"5","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T15:34:27.578Z"}
@@ -855,6 +864,7 @@
 {"key":"2026-10-20|Al Taawoun|Al Qadsiah","date":"2026-10-20T15:10Z","home":"Al Taawoun","away":"Al Qadsiah","hs":"0","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.209Z"}
 {"key":"2026-10-20|Fenerbahce|Slavia Prague","date":"2026-10-20T16:45Z","home":"Fenerbahce","away":"Slavia Prague","hs":"2","as":"2","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T11:14:22.826Z"}
 {"key":"2026-10-20|Al Ettifaq|Al Ittihad","date":"2026-10-20T18:00Z","home":"Al Ettifaq","away":"Al Ittihad","hs":"1","as":"4","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.380Z"}
+{"key":"2026-10-20|Al Nassr|Neom SC","date":"2026-10-20T18:00Z","home":"Al Nassr","away":"Neom SC","hs":"1","as":"0","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-10-20|FC Porto|PSV Eindhoven","date":"2026-10-20T19:00Z","home":"FC Porto","away":"PSV Eindhoven","hs":"0","as":"1","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T21:49:14.962Z"}
 {"key":"2026-10-20|Manchester City|AEK Athens","date":"2026-10-20T19:00Z","home":"Manchester City","away":"AEK Athens","hs":"5","as":"1","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-21T00:15:54.361Z"}
 {"key":"2026-10-21|15 de Agosto|Simba SC","date":"2026-10-21T12:00Z","home":"15 de Agosto","away":"Simba SC","hs":"1","as":"6","competition":"1st Leg","source":"team-schedule","fetchedAt":"2026-12-20T11:14:32.584Z"}
@@ -936,6 +946,7 @@
 {"key":"2026-10-25|Colorado Rapids|Vancouver Whitecaps","date":"2026-10-25T01:30Z","home":"Colorado Rapids","away":"Vancouver Whitecaps","hs":"1","as":"0","competition":"usa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:35.956Z"}
 {"key":"2026-10-25|Fortuna Sittard|Excelsior","date":"2026-10-25T11:15Z","home":"Fortuna Sittard","away":"Excelsior","hs":"1","as":"0","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:00.092Z"}
 {"key":"2026-10-25|Internazionale|Fiorentina","date":"2026-10-25T11:30Z","home":"Internazionale","away":"Fiorentina","hs":"2","as":"1","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T11:13:56.613Z"}
+{"key":"2026-10-25|Hibernian|Celtic","date":"2026-10-25T12:00Z","home":"Hibernian","away":"Celtic","hs":"1","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-10-25|Racing Genk|Standard Liege","date":"2026-10-25T12:30Z","home":"Racing Genk","away":"Standard Liege","hs":"2","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:06.662Z"}
 {"key":"2026-10-25|Konyaspor|Genclerbirligi","date":"2026-10-25T13:00Z","home":"Konyaspor","away":"Genclerbirligi","hs":"2","as":"0","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:20.825Z"}
 {"key":"2026-10-25|Simba SC|15 de Agosto","date":"2026-10-25T13:00Z","home":"Simba SC","away":"15 de Agosto","hs":"3","as":"0","competition":"2nd Leg - Simba SC win 9-1 on aggregate","source":"team-schedule","fetchedAt":"2026-12-20T11:14:32.584Z"}
@@ -992,11 +1003,13 @@
 {"key":"2026-10-28|Celtic|Dundee United","date":"2026-10-28T19:45Z","home":"Celtic","away":"Dundee United","hs":"2","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:03.492Z"}
 {"key":"2026-10-28|Monza|Napoli","date":"2026-10-28T19:45Z","home":"Monza","away":"Napoli","hs":"1","as":"4","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T16:27:11.293Z"}
 {"key":"2026-10-28|St Johnstone|Motherwell","date":"2026-10-28T19:45Z","home":"St Johnstone","away":"Motherwell","hs":"2","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-26T17:16:53.982Z"}
+{"key":"2026-10-28|Heart of Midlothian|Rangers","date":"2026-10-28T20:00Z","home":"Heart of Midlothian","away":"Rangers","hs":"2","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-10-28|New England Revolution|Red Bull New York","date":"2026-10-28T23:30Z","home":"New England Revolution","away":"Red Bull New York","hs":"3","as":"2","competition":"usa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:36.344Z"}
 {"key":"2026-10-29|Vancouver Whitecaps|San Diego FC","date":"2026-10-29T02:30Z","home":"Vancouver Whitecaps","away":"San Diego FC","hs":"4","as":"1","competition":"usa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:35.956Z"}
 {"key":"2026-10-29|Al Khaleej|Al Hazem","date":"2026-10-29T14:35Z","home":"Al Khaleej","away":"Al Hazem","hs":"4","as":"2","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.773Z"}
 {"key":"2026-10-29|Frosinone|Lecce","date":"2026-10-29T17:30Z","home":"Frosinone","away":"Lecce","hs":"5","as":"1","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T11:13:56.232Z"}
 {"key":"2026-10-29|Al Riyadh|Al Qadsiah","date":"2026-10-29T18:00Z","home":"Al Riyadh","away":"Al Qadsiah","hs":"0","as":"6","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.994Z"}
+{"key":"2026-10-29|Al Nassr|Al Kholood","date":"2026-10-29T18:00Z","home":"Al Nassr","away":"Al Kholood","hs":"5","as":"3","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-10-29|Fiorentina|Atalanta","date":"2026-10-29T19:45Z","home":"Fiorentina","away":"Atalanta","hs":"2","as":"2","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T13:41:06.602Z"}
 {"key":"2026-10-30|Abha|Al Ittihad","date":"2026-10-30T12:30Z","home":"Abha","away":"Al Ittihad","hs":"1","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.380Z"}
 {"key":"2026-10-30|Al Diriyah|Neom SC","date":"2026-10-30T14:50Z","home":"Al Diriyah","away":"Neom SC","hs":"1","as":"2","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:29.163Z"}
@@ -1194,6 +1207,7 @@
 {"key":"2026-11-08|Atlético Madrid|Barcelona","date":"2026-11-08T20:00Z","home":"Atlético Madrid","away":"Barcelona","hs":"1","as":"2","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T17:37:34.076Z"}
 {"key":"2026-11-08|Estrela|Benfica","date":"2026-11-08T20:30Z","home":"Estrela","away":"Benfica","hs":"2","as":"3","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T20:28:44.741Z"}
 {"key":"2026-11-08|Rio Ave|Braga","date":"2026-11-08T20:30Z","home":"Rio Ave","away":"Braga","hs":"0","as":"1","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-21T21:19:16.692Z"}
+{"key":"2026-11-20|Al Ahli|Al Nassr","date":"2026-11-20T17:30Z","home":"Al Ahli","away":"Al Nassr","hs":"3","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-11-20|Bayern Munich|FC Cologne","date":"2026-11-20T19:30Z","home":"Bayern Munich","away":"FC Cologne","hs":"1","as":"1","competition":"ger.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:15.736Z"}
 {"key":"2026-11-20|Cercle Brugge KSV|KVC Westerlo","date":"2026-11-20T19:45Z","home":"Cercle Brugge KSV","away":"KVC Westerlo","hs":"1","as":"0","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:07.045Z"}
 {"key":"2026-11-20|Athletic Club|Espanyol","date":"2026-11-20T20:00Z","home":"Athletic Club","away":"Espanyol","hs":"0","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-21T23:00:01.728Z"}
@@ -1228,6 +1242,7 @@
 {"key":"2026-11-21|Kalamata|AEK Athens","date":"2026-11-21T17:30Z","home":"Kalamata","away":"AEK Athens","hs":"0","as":"1","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-21T00:15:56.222Z"}
 {"key":"2026-11-21|FC Utrecht|SC Cambuur","date":"2026-11-21T17:45Z","home":"FC Utrecht","away":"SC Cambuur","hs":"2","as":"3","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:00.963Z"}
 {"key":"2026-11-21|Feyenoord Rotterdam|Excelsior","date":"2026-11-21T17:45Z","home":"Feyenoord Rotterdam","away":"Excelsior","hs":"2","as":"3","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:01.744Z"}
+{"key":"2026-11-21|Dundee|Heart of Midlothian","date":"2026-11-21T17:45Z","home":"Dundee","away":"Heart of Midlothian","hs":"0","as":"8","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-11-21|New England Revolution|Philadelphia Union","date":"2026-11-21T19:00Z","home":"New England Revolution","away":"Philadelphia Union","hs":"2","as":"0","competition":"Game 1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:36.344Z"}
 {"key":"2026-11-21|Zulte-Waregem|Antwerp","date":"2026-11-21T19:45Z","home":"Zulte-Waregem","away":"Antwerp","hs":"2","as":"2","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:07.422Z"}
 {"key":"2026-11-21|KV Mechelen|Club Brugge","date":"2026-11-21T19:45Z","home":"KV Mechelen","away":"Club Brugge","hs":"1","as":"5","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:09.480Z"}
@@ -1273,6 +1288,7 @@
 {"key":"2026-11-23|Brentford|Everton","date":"2026-11-23T20:00Z","home":"Brentford","away":"Everton","hs":"4","as":"0","competition":"eng.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:12.230Z"}
 {"key":"2026-11-23|Levante|Elche","date":"2026-11-23T20:00Z","home":"Levante","away":"Elche","hs":"1","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T20:08:37.290Z"}
 {"key":"2026-11-24|Galatasaray|Aston Villa","date":"2026-11-24T17:45Z","home":"Galatasaray","away":"Aston Villa","hs":"1","as":"0","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T11:14:20.065Z"}
+{"key":"2026-11-24|Hibernian|Dundee","date":"2026-11-24T19:45Z","home":"Hibernian","away":"Dundee","hs":"2","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-11-24|Rangers|Aberdeen","date":"2026-11-24T20:00Z","home":"Rangers","away":"Aberdeen","hs":"3","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-20T14:46:28.704Z"}
 {"key":"2026-11-24|Feyenoord Rotterdam|FC Porto","date":"2026-11-24T20:00Z","home":"Feyenoord Rotterdam","away":"FC Porto","hs":"0","as":"1","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T15:34:28.044Z"}
 {"key":"2026-11-24|Real Madrid|PSV Eindhoven","date":"2026-11-24T20:00Z","home":"Real Madrid","away":"PSV Eindhoven","hs":"5","as":"1","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T21:49:14.962Z"}
@@ -1304,6 +1320,7 @@
 {"key":"2026-11-27|Nottingham Forest|Chelsea","date":"2026-11-27T20:00Z","home":"Nottingham Forest","away":"Chelsea","hs":"3","as":"2","competition":"eng.1","source":"team-schedule","fetchedAt":"2026-12-20T16:47:18.215Z"}
 {"key":"2026-11-27|Maritimo|C.D. Nacional","date":"2026-11-27T20:15Z","home":"Maritimo","away":"C.D. Nacional","hs":"1","as":"2","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T17:43:41.608Z"}
 {"key":"2026-11-28|Real Salt Lake|Vancouver Whitecaps","date":"2026-11-28T03:00Z","home":"Real Salt Lake","away":"Vancouver Whitecaps","hs":"0","as":"1","competition":"Game 2","source":"team-schedule","fetchedAt":"2026-12-20T11:14:35.956Z"}
+{"key":"2026-11-28|Al Hazem|Al Nassr","date":"2026-11-28T12:15Z","home":"Al Hazem","away":"Al Nassr","hs":"0","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-11-28|Young Africans|MC Alger","date":"2026-11-28T13:00Z","home":"Young Africans","away":"MC Alger","hs":"0","as":"1","competition":"caf.champions","source":"team-schedule","fetchedAt":"2026-12-20T11:14:33.527Z"}
 {"key":"2026-11-28|Samsunspor|Genclerbirligi","date":"2026-11-28T13:00Z","home":"Samsunspor","away":"Genclerbirligi","hs":"3","as":"1","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T13:26:30.414Z"}
 {"key":"2026-11-28|Real Betis|Rayo Vallecano","date":"2026-11-28T13:00Z","home":"Real Betis","away":"Rayo Vallecano","hs":"0","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-21T23:00:02.169Z"}
@@ -1366,6 +1383,7 @@
 {"key":"2026-11-29|SC Freiburg|RB Leipzig","date":"2026-11-29T14:30Z","home":"SC Freiburg","away":"RB Leipzig","hs":"2","as":"2","competition":"ger.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:16.897Z"}
 {"key":"2026-11-29|Atromitos|Panathinaikos","date":"2026-11-29T15:00Z","home":"Atromitos","away":"Panathinaikos","hs":"0","as":"4","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:24.454Z"}
 {"key":"2026-11-29|Antwerp|Anderlecht","date":"2026-11-29T15:00Z","home":"Antwerp","away":"Anderlecht","hs":"0","as":"1","competition":"bel.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:07.817Z"}
+{"key":"2026-11-29|Heart of Midlothian|Celtic","date":"2026-11-29T15:00Z","home":"Heart of Midlothian","away":"Celtic","hs":"3","as":"1","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.070Z"}
 {"key":"2026-11-29|Deportivo|Barcelona","date":"2026-11-29T15:15Z","home":"Deportivo","away":"Barcelona","hs":"1","as":"5","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T22:09:01.446Z"}
 {"key":"2026-11-29|OFI Crete|Levadiakos","date":"2026-11-29T15:30Z","home":"OFI Crete","away":"Levadiakos","hs":"1","as":"0","competition":"gre.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:25.378Z"}
 {"key":"2026-11-29|PEC Zwolle|AZ Alkmaar","date":"2026-11-29T15:45Z","home":"PEC Zwolle","away":"AZ Alkmaar","hs":"1","as":"1","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T21:49:15.688Z"}
@@ -1415,6 +1433,7 @@
 {"key":"2026-12-04|Al Khaleej|Al Ittihad","date":"2026-12-04T12:55Z","home":"Al Khaleej","away":"Al Ittihad","hs":"2","as":"2","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:28.380Z"}
 {"key":"2026-12-04|Al Ahli|Al Faisaly","date":"2026-12-04T15:15Z","home":"Al Ahli","away":"Al Faisaly","hs":"2","as":"1","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:27.597Z"}
 {"key":"2026-12-04|Galatasaray|Caykur Rizespor","date":"2026-12-04T17:00Z","home":"Galatasaray","away":"Caykur Rizespor","hs":"3","as":"2","competition":"tur.1","source":"team-schedule","fetchedAt":"2026-12-20T18:48:05.185Z"}
+{"key":"2026-12-04|Al Nassr|Al Qadsiah","date":"2026-12-04T17:30Z","home":"Al Nassr","away":"Al Qadsiah","hs":"1","as":"0","competition":"ksa.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.936Z"}
 {"key":"2026-12-04|Telstar|FC Groningen","date":"2026-12-04T19:00Z","home":"Telstar","away":"FC Groningen","hs":"1","as":"1","competition":"ned.1","source":"team-schedule","fetchedAt":"2026-12-20T11:13:59.302Z"}
 {"key":"2026-12-04|MC Alger|Zamalek","date":"2026-12-04T19:00Z","home":"MC Alger","away":"Zamalek","hs":"0","as":"1","competition":"caf.champions","source":"team-schedule","fetchedAt":"2026-12-20T11:14:33.527Z"}
 {"key":"2026-12-04|Bayern Munich|SC Paderborn 07","date":"2026-12-04T19:30Z","home":"Bayern Munich","away":"SC Paderborn 07","hs":"1","as":"0","competition":"ger.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:17.652Z"}
@@ -1499,6 +1518,7 @@
 {"key":"2026-12-07|Venezia|Sassuolo","date":"2026-12-07T17:30Z","home":"Venezia","away":"Sassuolo","hs":"2","as":"1","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T16:27:10.846Z"}
 {"key":"2026-12-07|Fiorentina|Cagliari","date":"2026-12-07T19:45Z","home":"Fiorentina","away":"Cagliari","hs":"3","as":"1","competition":"ita.1","source":"team-schedule","fetchedAt":"2026-12-20T13:41:06.602Z"}
 {"key":"2026-12-07|Sevilla|Málaga","date":"2026-12-07T20:00Z","home":"Sevilla","away":"Málaga","hs":"6","as":"1","competition":"esp.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:13.032Z"}
+{"key":"2026-12-07|Hibernian|Rangers","date":"2026-12-07T20:00Z","home":"Hibernian","away":"Rangers","hs":"1","as":"2","competition":"sco.1","source":"team-schedule","fetchedAt":"2026-12-28T00:30:09.503Z"}
 {"key":"2026-12-07|Alverca|Moreirense","date":"2026-12-07T20:15Z","home":"Alverca","away":"Moreirense","hs":"4","as":"2","competition":"por.1","source":"team-schedule","fetchedAt":"2026-12-20T11:14:19.249Z"}
 {"key":"2026-12-08|Viking FK|Feyenoord Rotterdam","date":"2026-12-08T17:45Z","home":"Viking FK","away":"Feyenoord Rotterdam","hs":"3","as":"2","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T15:34:28.044Z"}
 {"key":"2026-12-08|AEK Athens|Galatasaray","date":"2026-12-08T20:00Z","home":"AEK Athens","away":"Galatasaray","hs":"3","as":"3","competition":"uefa.champions","source":"team-schedule","fetchedAt":"2026-12-20T11:14:20.065Z"}
