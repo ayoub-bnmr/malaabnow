@@ -16,12 +16,11 @@
   "state": "off"
  },
  "UCNMg6XDhRZI2QzL4pWOvP_w": {
-  "at": 1798432823312,
-  "state": "error",
-  "code": 429
+  "at": 1798433453127,
+  "state": "off"
  },
  "__quota": {
   "day": "2026-12-28",
-  "units": 5200
+  "units": 5300
  }
 }
