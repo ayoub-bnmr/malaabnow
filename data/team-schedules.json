@@ -15101,8 +15101,16 @@
   "3699": {
    "name": "Gil Vicente",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T11:14:19.639Z",
+   "fetchedAt": "2026-12-28T20:53:16.375Z",
    "matches": [
+    {
+     "date": "2026-12-28T18:45Z",
+     "opponent": "Arouca",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T18:00Z",
      "opponent": "Alverca",
@@ -19729,8 +19737,16 @@
   "15784": {
    "name": "Arouca",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T11:14:18.416Z",
+   "fetchedAt": "2026-12-28T20:53:15.973Z",
    "matches": [
+    {
+     "date": "2026-12-28T18:45Z",
+     "opponent": "Gil Vicente",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T20:30Z",
      "opponent": "Casa Pia",
@@ -23453,5 +23469,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-28T20:46:21.740Z"
+ "updatedAt": "2026-12-28T20:53:16.726Z"
 }
