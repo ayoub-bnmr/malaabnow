@@ -141,6 +141,17 @@ try { ADS = JSON.parse(fs.readFileSync(path.join(ROOT, 'ads.json'), 'utf8')); } 
 if (process.env.ADS_OFF === '1' || fs.existsSync(path.join(ROOT, 'ads-off.flag'))) {
   ADS = { ...ADS, enabled: false };
 }
+// PopAds (siteId 5332448), the unit the revenue agent sent on 28 Dec. It is a
+// popunder network and the Adsterra units are in-page banners, so no page carries
+// two popunders. The snippet lives in content/popads.html so it can be rotated
+// without touching this template, and only the main site loads it: the sibling
+// builds (alboutola, canchalibre, golbrasil) run the same layout from their own
+// BASE_PATH and stay as they are until the owner asks for them.
+let POPADS = '';
+if ((process.env.BASE_PATH || '') === '/malaabnow') {
+  try { POPADS = fs.readFileSync(path.join(ROOT, 'content/popads.html'), 'utf8').trim(); } catch {}
+}
+
 // Each unit runs inside its own frame. A third-party ad script that stalls or is
 // blocked must never stop the page from parsing: an inline <script src> above the
 // content froze everything below it in webviews (Facebook's in-app browser). The
@@ -269,6 +280,7 @@ ${hasNews(lang) ? `<link rel="alternate" type="application/rss+xml" title="${BRA
 ${ADSENSE_CLIENT ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escAttr(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>` : ''}
 ${extraHead}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+${POPADS}
 </head>
 <body class="${bodyClass}" data-lang="${lang}">
 <a class="skip" href="#main">${esc(t(lang, 'matches'))}</a>
