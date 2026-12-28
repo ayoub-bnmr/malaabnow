@@ -52,5 +52,20 @@
       "by": "owner",
       "why": "direct owner order: never remove the ads again; the halal/gambling rule was deleted from the rules file the same day"
     }
-  ]
+  ],
+  "networks": {
+    "adsterra": {
+      "role": "in-page banners (728x90, 320x50) inside aside.ad, framed",
+      "state": "on"
+    },
+    "popads": {
+      "siteId": 5332448,
+      "role": "popunder loader, inline script in the page head (content/popads.html)",
+      "installed": "2026-12-28T21:12Z",
+      "by": "revenue agent snippet relayed by main; installed in the page template so every page carries it",
+      "why": "Adsterra fills 0 because the owner's order closed the misleading categories; PopAds is the second network the revenue agent sent",
+      "scope": "main site only (BASE_PATH=/malaabnow); the sibling builds keep their own heads",
+      "note": "no page carries two popunders: the Adsterra units are in-page banners, not popunder"
+    }
+  }
 }
