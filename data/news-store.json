@@ -1,5 +1,41 @@
 [
  {
+  "id": "maisfutebol-pt-58f9juuYih5JbjXd",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "OFICIAL: Irankunda e Circati ficam sem selecionador na Austrália",
+  "link": "https://maisfutebol.iol.pt/australia/internacional/oficial-irankunda-e-circati-ficam-sem-selecionador-na-australia",
+  "desc": "<img src=\"https://img.iol.pt/image/id/66f14000d34ea1acf26ea442/250\"/> Tony Popovic deixa o comando dos Socceroos para abraçar um novo desafio no futebol de clubes",
+  "date": "2026-12-28T00:13:35.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-6ERuof7N1e4x5WmJ",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Bélgica: Tiago Araújo marca no triunfo do Gent sobre o Royal Antuérpia",
+  "link": "https://maisfutebol.iol.pt/belgica/tiago-araujo/belgica-tiago-araujo-marca-no-triunfo-do-gent-sobre-o-royal-antuerpia",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b31a655d34e08e17ee2ea14/250\"/> Gent regressa às vitórias para a Liga mais de um mês depois e sobe ao terceiro lugar da Liga",
+  "date": "2026-12-28T00:12:11.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "bbc-I6Ev8C15zRMXGlMb",
   "feed": "bbc",
   "source": "BBC Sport",
@@ -68,10 +104,12 @@
   "desc": "<ul><li><p>Coach was contracted until after now-postponed Asian Cup</p></li><li><p>Socceroos next play in March; World Cup qualifying starts in September</p></li></ul><p>Socceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling to find his replacement.</p><p>Popovic was contracted until after the Asian Cup, which was originally scheduled for Jan",
   "date": "2026-12-27T23:24:49.000Z",
   "tr": {
-   "ar": null,
+   "ar": "يتنحى توني بوبوفيتش عن منصبه تاركًا الاتحاد الأسترالي لكرة القدم يبحث عن مدرب جديد لمنتخب السوكيروس",
    "fr": "Tony Popovic démissionne, laissant la Fédération australienne de football s'affairer pour trouver un nouvel entraîneur pour les Socceroos"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Le contrat de l'entraîneur courait jusqu'après la Coupe d'Asie, désormais reportée.</p></li><li><p>Les Socceroos joueront leur prochain match en mars&nbsp;; les qualifications pour la Coupe du monde débuteront en septembre.</p></li></ul><p>L’entraîneur des Socceroos, Tony Popovic, a démissionné pour occuper un poste dans un club de football, laissant Football Australia s’efforcer de trouver son remplaçant.</p><p>Popovic était sous contrat jusqu'après la Coupe d'Asie, qui était initialement prévue pour janvier."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -276,7 +314,7 @@
   "date": "2026-12-27T23:01:46.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "« La VAR a besoin de plus de caméras » : Frank est mécontent, mais le but de Havertz était-il un but marqué de la main ?"
   },
   "trDesc": {},
   "sport": null,
@@ -297,7 +335,7 @@
   "date": "2026-12-27T23:01:18.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le but d'Arsenal aurait-il dû être invalidé pour cause de main ?"
   },
   "trDesc": {},
   "sport": null,
@@ -354,7 +392,7 @@
   "date": "2026-12-27T22:44:30.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dowman pourrait s'avérer être la solution aux problèmes d'Arteta, mais l'avertissement de Carragher concernant la cantine semble fondé | Ed Aarons"
   },
   "trDesc": {},
   "sport": null,
@@ -501,7 +539,7 @@
   "date": "2026-12-27T22:23:42.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Thomas Frank s'en prend à la VAR alors que le « but de la main » d'Arsenal est validé : « C'est évident »"
   },
   "trDesc": {},
   "sport": null,
@@ -16983,42 +17021,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-fYXH6qRByJyx6JVs",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "VÍDEO: adepto do Arsenal põe a mesa e passa consoada junto da estátua de Henry",
-  "link": "https://maisfutebol.iol.pt/incrivel/insolito/incrivel-adepto-poe-a-mesa-e-passa-consoada-com-a-estatua-de-henry",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b2fea26d34e442fdd39ff6c/250\"/> Um Natal diferente, junto ao Emirates",
-  "date": "2026-12-26T16:24:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-4Qf-DEGT5O1ECKJx",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Mendes ofrece a Balde al Liverpool",
-  "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266983/mendes-ofrece-balde-liverpool.html",
-  "desc": "El futuro de <b><a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267023/flick-frena-salida-balde-enero.html\">Alejandro Balde</a></b> (23 años) es una de las carpetas abiertas en el <b>FC Barcelona</b> y los próximos días apuntan ser decisivos para decidir su continuidad como azulgrana o si busca un nuevo destino en el mercado invernal. El lateral izquierdo está disfrutando ",
-  "date": "2026-12-26T16:23:34.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17026,7 +17028,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T00:03:50.000Z",
+  "date": "2026-12-28T00:17:00.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
