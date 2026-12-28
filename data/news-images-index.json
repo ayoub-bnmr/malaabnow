@@ -7313,7 +7313,7 @@
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "source": "The Guardian",
-  "date": "2026-12-28T02:56:08.000Z",
+  "date": "2026-12-28T03:00:15.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "sky-arabic-sport-r7KQkZXV4XHGmYfz",
+  "title": "ألوكو.. كيف دخل مدرب نيجيري تاريخ \"البريميرليغ\"؟",
+  "source": "سكاي نيوز عربية",
+  "date": "2026-12-28T02:55:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-POzzT4H5sE0OFlIS",
   "title": "الدكيك مرشح لجائزة \"أفضل مدرب\"",
   "source": "هسبريس",
@@ -9754,6 +9762,14 @@
   "title": "البطولة الإحترافية 1.. البياض سيد مواجهة الدفاع الجديدي ونهضة بركان",
   "source": "المنتخب",
   "date": "2026-12-27T22:28:35.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f24-arabic-sport-WfthPPJNG7RN-ixG",
+  "title": "الدوري الإنكليزي: أرسنال يتعثر أمام كريستال بالاس ومانشستر يونايتد يبتعد عن مراكز الهبوط",
+  "source": "فرانس 24",
+  "date": "2026-12-27T22:26:57.000Z",
   "images": {},
   "pin": false
  },
@@ -10030,22 +10046,6 @@
   "pin": false
  },
  {
-  "id": "sky-arabic-sport-gTR2LATVmEGNv7sZ",
-  "title": "وكلاء اللاعبين.. أباطرة المليارات في كرة القدم",
-  "source": "سكاي نيوز عربية",
-  "date": "2026-12-27T14:51:36.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-qYMaWOyeeagt4JZ0",
-  "title": "لازيو يحصّن نجمه المغربي رضا بلحيان في وجه إغراءات أندية إنكلترا وألمانيا",
-  "source": "المنتخب",
-  "date": "2026-12-27T14:36:37.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "cnn-arabic-sport-4_lcwSxdmNO_6-3z",
   "title": "الأهلي يعتذر عن المشاركة في كأس السوبر.. ويوجه رسالة للاتحاد المصري",
   "source": "CNN عربية",
@@ -10058,6 +10058,14 @@
   "title": "ماذا فعل رونالدو مع لاعبي الأهلي بعد نهائي كأس السوبر.. وكيف ردوا عليه؟",
   "source": "CNN عربية",
   "date": "2026-12-23T20:17:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f24-arabic-sport-bg0QD1sOoxCk7Rlx",
+  "title": "في سابقة تاريخية... الجزائري مصطفى براف يتولى رئاسة اتحاد اللجان الأولمبية الوطنية كأول أفريقي",
+  "source": "فرانس 24",
+  "date": "2026-12-08T10:01:44.000Z",
   "images": {},
   "pin": false
  }
