@@ -1,5 +1,23 @@
 [
  {
+  "id": "rmc-fr-LihcnbiaBQSPWmJn",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "Guinée: le sélectionneur Paulo Duarte quitte son poste \"en raison de plusieurs mois de salaires impayés\"",
+  "link": "https://rmcsport.bfmtv.com/football/guinee-le-selectionneur-paulo-duarte-quitte-son-poste-en-raison-de-plusieurs-mois-de-salaires-impayes_AN-202612280059.html",
+  "desc": "Nommé à la tête de la Guinée en août 2025, Paulo Duarte a annoncé ce dimanche son départ, invoquant \"plusieurs mois de salaires impayés\". Le technicien portugais part \"la conscience tranquille\".",
+  "date": "2026-12-28T06:13:16.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "standard-3N_hS6Q1h0rAWmyu",
   "feed": "standard",
   "source": "The Standard",
@@ -17019,27 +17037,6 @@
   "status": null
  },
  {
-  "id": "football-italia-B7N4Q8LxKRJ2tkxT",
-  "feed": "football-italia",
-  "source": "Football Italia",
-  "weight": 2,
-  "title": "Serie A’s five best comebacks of 2026",
-  "link": "https://football-italia.net/serie-as-five-best-comebacks-of-2026/",
-  "desc": "No lead in Serie A felt safe in 2026, and some of the year’s most...",
-  "date": "2026-12-26T17:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17047,7 +17044,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with<a href=\"mailto:james.wallace.casual@theguardian.com\"> an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind h",
-  "date": "2026-12-28T06:07:22.000Z",
+  "date": "2026-12-28T06:11:18.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
