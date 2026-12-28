@@ -110,6 +110,38 @@
   "pin": false
  },
  {
+  "id": "maisfutebol-pt-_JXtvVAz-fyheB18",
+  "title": "EuroDreams: a chave vencedora do sorteio desta segunda-feira",
+  "source": "Maisfutebol",
+  "date": "2026-12-28T20:38:06.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-iXeOMbtPMqfHRlLP",
+  "title": "El Everton viene con todo a por Roberto Fernández",
+  "source": "Marca",
+  "date": "2026-12-28T20:32:01.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-2dckUc3bKXyNXnTP",
+  "title": "La course au 1000 buts de Ronaldo est-elle fantastique ou pathétique ?",
+  "source": "RMC Sport",
+  "date": "2026-12-28T20:29:58.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-Kkpg992uBeXHiaJt",
+  "title": "\"Un grand rendez-vous nous est volé\": les ultras de Concarneau boycottent l'affiche de Coupe de France face au PSG",
+  "source": "RMC Sport",
+  "date": "2026-12-28T20:24:31.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "sofoot-fr-Ikct7hpdqpaZwKf4",
   "title": "PSG : Tentative de cambriolage chez Marquinhos ?",
   "source": "So Foot",
@@ -138,6 +170,22 @@
   "title": "Marítimo-Sp. Braga, 0-2 (crónica)",
   "source": "Maisfutebol",
   "date": "2026-12-28T20:13:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hespress-sport-0kinKQT5mryGu3dP",
+  "title": "\"غلوب سوكر\" تتوج مبابي ورونالدو",
+  "source": "هسبريس",
+  "date": "2026-12-28T20:11:38.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-nsU1ea65atlwEaga",
+  "title": "1(2)-1(1): La crueldad de los penaltis se lleva por delante al Espanyol",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-28T20:10:26.000Z",
   "images": {},
   "pin": false
  },
@@ -1031,7 +1079,7 @@
  },
  {
   "id": "md-es-trBK8j78ofqIVIJ5",
-  "title": "Lamine Yamal, MVP de la temporada 25-26",
+  "title": "Lamine Yamal, MVP de la temporada 2025-26 en los Globe Soccer",
   "source": "Mundo Deportivo",
   "date": "2026-12-28T17:37:58.000Z",
   "images": {},
@@ -7262,54 +7310,6 @@
   "pin": false
  },
  {
-  "id": "guardian-8YrggSd_GZv6qHDj",
-  "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-  "source": "The Guardian",
-  "date": "2026-12-27T16:07:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-vmkU8nDmfTR4qxmP",
-  "title": "II Liga: FC Porto B recupera de duas desvantagens e vence AVS",
-  "source": "Maisfutebol",
-  "date": "2026-12-27T16:05:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-Aylu3i7Eg6cA3WdZ",
-  "title": "Media plantilla del Eibar queda libre en seis meses",
-  "source": "Marca",
-  "date": "2026-12-27T16:04:55.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-LlO8kZLKEqiDyAM5",
-  "title": "\"Marítimo está a crescer e quer continuar a fazê-lo, mas com vitórias\"",
-  "source": "Maisfutebol",
-  "date": "2026-12-27T16:03:11.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-IIa0yRjKbqPNtHLs",
-  "title": "إدارة غلطة سراي التركي تستذكر نجمها الجزائري سفيان فيغولي",
-  "source": "النهار",
-  "date": "2026-12-27T16:03:11.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "f365-fbPMUK-OWb-vUQaf",
-  "title": "Carragher directly tells Arteta signing that can win Arsenal Champions League",
-  "source": "Football365",
-  "date": "2026-12-27T16:00:34.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-rugby-i6ROG4OaUCUGON9m",
   "title": "McParland hat-trick helps Northampton past Harlequins",
   "source": "BBC Sport",
@@ -7319,7 +7319,7 @@
  },
  {
   "id": "gdn-rugby-odCuTX3wbHMu148M",
-  "title": "James Pater steers Northampton past Harlequins in Twickenham thriller",
+  "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
   "source": "The Guardian",
   "date": "2026-12-28T19:15:43.000Z",
   "images": {},
@@ -9726,6 +9726,38 @@
   "pin": false
  },
  {
+  "id": "f24-arabic-sport-vWMHAp55yAv9Y79N",
+  "title": "كريستيانو رونالدو يعرب عن شعوره بالضغط على بعد ثمانية أهداف من تحقيق إنجاز تاريخي",
+  "source": "فرانس 24",
+  "date": "2026-12-28T20:41:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-AB385_z4nUqgJ_vN",
+  "title": "أروكا البرتغالي يمدّد عقد نايس جوهرة إلى غاية 2030",
+  "source": "النهار",
+  "date": "2026-12-28T20:38:36.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-JDbSooTtlafKB-31",
+  "title": "فيفا\" يقلب موازين الميركاطو بتعديلات قانونية ومالية غير مسبوقة",
+  "source": "المنتخب",
+  "date": "2026-12-28T20:37:23.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hespress-sport-YEy1WDYKXHM-7_OX",
+  "title": "أشرف حكيمي يحصد جائزة أفضل مدافع في العالم بحفل \"غلوب سوكر\"",
+  "source": "هسبريس",
+  "date": "2026-12-28T20:31:12.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-0kinKQT5mryGu3dP",
   "title": "\"غلوب سوكر\" تتوج مبابي ورونالدو",
   "source": "هسبريس",
@@ -9958,14 +9990,6 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-MFgi5ymZT10j9U9v",
-  "title": "تحطيم 3 أرقام وطنية في بطولة السباحة بوهران",
-  "source": "النهار",
-  "date": "2026-12-28T12:07:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "almountakhab-77gObKs4xI-pAPqr",
   "title": "عيسى ديوب يتألق دفاعا وهجوما في تعادل إيبسويتش تاون وبرينتفورد",
   "source": "المنتخب",
@@ -10018,30 +10042,6 @@
   "title": "عمر الهلالي يعتز برفضه برشلونة مرتين",
   "source": "المنتخب",
   "date": "2026-12-28T10:04:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-f0tM5PMr73YHC3ao",
-  "title": "أشرف حكيمي يؤدي مناسك العمرة ويزور المدينة المنورة",
-  "source": "المنتخب",
-  "date": "2026-12-28T09:34:28.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-CCCXF0rrCAkjhbEp",
-  "title": "نادي أولمبياكوس يتابع تعافي الكعبي",
-  "source": "هسبريس",
-  "date": "2026-12-28T08:26:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-zEpeQgidPGJ6wm0x",
-  "title": "بنسلام ينافس على نيل جائزة عالمية",
-  "source": "هسبريس",
-  "date": "2026-12-28T06:29:13.000Z",
   "images": {},
   "pin": false
  },
