@@ -1,5 +1,23 @@
 [
  {
+  "id": "sky-arabic-sport-r7KQkZXV4XHGmYfz",
+  "feed": "sky-arabic-sport",
+  "source": "سكاي نيوز عربية",
+  "weight": 4,
+  "title": "ألوكو.. كيف دخل مدرب نيجيري تاريخ \"البريميرليغ\"؟",
+  "link": "https://www.skynewsarabia.com/sport/1914047-%D8%A3%D9%84%D9%88%D9%83%D9%88-%D8%AF%D8%AE%D9%84-%D9%85%D8%AF%D8%B1%D8%A8-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%BA",
+  "desc": "أبدى النيجيري سوني ألوكو المدير الفني المؤقت لإيبسويتش تاون، سعادته بأداء لاعبيه خلال التعادل السلبي مع برينتفورد في الدوري الإنجليزي الممتاز، السبت، مشيدا بجهودهم التي قادت الفريق للحفاظ على نظافة شباكه للمرة الأولى هذا الموسم.",
+  "date": "2026-12-28T02:55:33.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "ansa-it-nRpYFqTR111-ohXe",
   "feed": "ansa-it",
   "source": "ANSA",
@@ -17034,24 +17052,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-9mqRrI9ixT2PUBMa",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "VÍDEO: Dembélé anda disfarçado em Meca mas... acaba por ser descoberto",
-  "link": "https://maisfutebol.iol.pt/internacional/ousmane-dembele/video-dembele-anda-disfarcado-em-meca-mas-acaba-por-ser-descoberto",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b2feaf7d34e08e17ee2e931/250\"/> Internacionais francês tentou ser discreto, porém, não passou despercebido aos adeptos",
-  "date": "2026-12-26T16:43:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17059,7 +17059,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T03:00:15.000Z",
+  "date": "2026-12-28T03:05:19.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
