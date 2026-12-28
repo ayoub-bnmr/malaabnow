@@ -1,5 +1,23 @@
 [
  {
+  "id": "sofoot-fr-PYXpcGcp8G861TZc",
+  "feed": "sofoot-fr",
+  "source": "So Foot",
+  "weight": 3,
+  "title": "Top 50 – les presque buts de légende (1er) : quand Coupet écœure Rivaldo",
+  "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-1er-quand-coupet-ecoeure-rivaldo",
+  "desc": "Un gardien, une tête, une barre.",
+  "date": "2026-12-28T05:00:33.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-es-IvtAug6BIJ2vXoJ_",
   "feed": "marca-es",
   "source": "Marca",
@@ -17023,27 +17041,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sky-nrtSQn4GV0rRZoK5",
-  "feed": "sky",
-  "source": "Sky Sports",
-  "weight": 4,
-  "title": "Mahou stunner earns Aberdeen points in five-goal thriller at St Johnstone",
-  "link": "https://www.skysports.com/football/st-johnstone-vs-aberdeen/report/558452",
-  "desc": "Hicham Mahou's ferocious strike 13 minutes from time snatched Aberdeen a thrilling 3-2 win at St Johnstone.",
-  "date": "2026-12-26T16:50:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
