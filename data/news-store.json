@@ -1,5 +1,23 @@
 [
  {
+  "id": "ansa-it-nRpYFqTR111-ohXe",
+  "feed": "ansa-it",
+  "source": "ANSA",
+  "weight": 3,
+  "title": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+  "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_210e8e16-0186-4f9e-be43-197788023e24.html",
+  "desc": "Il portoghese: 'Decisione difficile, ma ormai diversi i mesi non corrisposti'",
+  "date": "2026-12-28T01:00:06.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "it",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-es-B0KMhGoDWiY6IsMw",
   "feed": "marca-es",
   "source": "Marca",
@@ -494,7 +512,7 @@
   "desc": "<ul><li><p>‘We didn’t defend well enough and they scored’</p></li><li><p>Frank hits out over Havertz’s controversial opener</p></li></ul><p>Mikel Arteta said that Arsenal only had themselves to blame after <a href=\"https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report\">failing to see out victory</a> against relegation-threatened Crystal Palace, cutting",
   "date": "2026-12-27T22:43:46.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ميكيل أرتيتا يقول إن أرسنال \"بحاجة إلى النظر في المرآة\" بعد التعادل مع كريستال بالاس",
    "fr": "Mikel Arteta déclare qu'Arsenal « doit se regarder dans le miroir » après le match nul contre Crystal Palace"
   },
   "trDesc": {
@@ -874,7 +892,9 @@
    "ar": null,
    "fr": "Keane : Arsenal, « complaisant », se relâche et donne de l'espoir aux autres équipes"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Roy Keane a accusé Arsenal de « se relâcher » et de « donner de l'espoir aux autres équipes » après avoir laissé filer son avance lors d'un match nul 1-1 contre Crystal Palace."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -895,7 +915,9 @@
    "ar": null,
    "fr": "Presse : L'Inter Milan va-t-il offrir à Donnarumma une porte de sortie vers Manchester City ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les principaux articles et rumeurs de transferts des journaux de lundi…"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -973,7 +995,9 @@
    "ar": null,
    "fr": "Le but d'Arsenal était une main - Frank"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur de Crystal Palace, Thomas Frank, déclare qu'il était « évident » que le but d'Arsenal avait été marqué après une main et se réjouit que son équipe se soit battue pour obtenir le match nul à Selhurst Park."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1340,7 +1364,7 @@
   "date": "2026-12-27T21:22:06.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Crystal Palace 1-1 Arsenal : Axel Disasi, le héros, alors que les Gunners sont frustrés à Selhurst Park"
   },
   "trDesc": {},
   "sport": null,
@@ -1361,7 +1385,7 @@
   "date": "2026-12-27T21:21:15.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Havertz profite du dernier coup de pouce de la VAR à Arsenal, mais l'attaquant n'est toujours pas à la hauteur"
   },
   "trDesc": {},
   "sport": null,
@@ -1382,7 +1406,7 @@
   "date": "2026-12-27T21:21:11.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Mikel Arteta a une nouvelle priorité pour Arsenal, alors qu'un problème récurrent menace de compromettre la défense du titre"
   },
   "trDesc": {},
   "sport": null,
@@ -1403,7 +1427,7 @@
   "date": "2026-12-27T21:11:37.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rashford met fin à deux ans d'attente pour marquer un but avec Manchester United, mais le cap n'est pas encore franchi"
   },
   "trDesc": {},
   "sport": null,
@@ -17018,27 +17042,6 @@
   "status": null
  },
  {
-  "id": "standard-Qu5wytgzElR3IX0p",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return",
-  "link": "https://www.standard.co.uk/sport/football/liverpool-fc-injury-news-leoni-return-hull-b1310276.html",
-  "desc": "Reds defender has been out for over a year with a serious injury",
-  "date": "2026-12-26T16:42:44.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-OyRyO8iqaWMns_fj",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17046,7 +17049,7 @@
   "title": "Australia v New Zealand: third men’s Test, day three – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) </strong>Cummins with the Members Stand behind him. Keepe",
-  "date": "2026-12-28T01:00:02.000Z",
+  "date": "2026-12-28T01:02:08.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
