@@ -10405,7 +10405,7 @@
   "437": {
    "name": "FC Porto",
    "league": "uefa.champions",
-   "fetchedAt": "2026-12-21T23:40:21.964Z",
+   "fetchedAt": "2026-12-28T22:59:30.657Z",
    "matches": [
     {
      "date": "2026-12-09T20:00Z",
@@ -14450,8 +14450,24 @@
   "3472": {
    "name": "C.D. Nacional",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T17:43:41.608Z",
+   "fetchedAt": "2026-12-28T22:59:30.211Z",
    "matches": [
+    {
+     "date": "2026-12-28T20:45Z",
+     "opponent": "FC Porto",
+     "home": false,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-20T15:30Z",
+     "opponent": "Moreirense",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-13T15:30Z",
      "opponent": "Casa Pia",
@@ -23469,5 +23485,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-28T22:51:05.757Z"
+ "updatedAt": "2026-12-28T22:59:31.007Z"
 }
