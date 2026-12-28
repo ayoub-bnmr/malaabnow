@@ -2369,7 +2369,8 @@ ${(() => {
   // reader, the newest pair means every fresh article is linked from older ones the
   // moment it publishes, which is the internal path a crawler follows.
   const contextual = rel.filter((r) => r.sc > 0).slice(0, 2);
-  const fresh = feed.filter((x) => x.id !== n.id).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 4);
+  const fresh = feed.filter((x) => x.id !== n.id && (x.sport || 'football') === 'football')
+    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 4);
   const picked = [];
   const seen = new Set([n.id]);
   for (const r of [...contextual, ...fresh.map((x) => ({ x, xTitle: x.tr?.[lang] || x.title }))]) {
