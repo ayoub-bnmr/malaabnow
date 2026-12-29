@@ -773,7 +773,7 @@
   "desc": "The top stories and transfer rumours from Tuesday's newspapers...",
   "date": "2026-12-28T22:15:00.000Z",
   "tr": {
-   "ar": null,
+   "ar": "الصحف: شيركي يفكر في مستقبله مع مانشستر سيتي",
    "fr": "Presse : Cherki réfléchit à son avenir à Manchester City"
   },
   "trDesc": {
@@ -2222,9 +2222,11 @@
   "date": "2026-12-28T19:25:37.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Les propriétaires d'Everton au cœur de la crise - mais Moyes doit également assumer sa part de responsabilité"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les propriétaires absents d'Everton sont au cœur de la dernière crise du club, mais l'entraîneur David Moyes ne peut pas se soustraire à ses responsabilités, affirme Phil McNulty, rédacteur en chef de la rubrique football."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -2243,9 +2245,11 @@
   "date": "2026-12-28T19:25:13.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Aperçu de l'EFL : Adieu ou bon débarras à 2026 ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "BBC Sport met en évidence cinq points à surveiller lors du dernier match de la Ligue anglaise de football de 2026."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -2300,7 +2304,7 @@
   "date": "2026-12-28T19:20:45.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Marino prêt à répondre à l'appel de l'Italie ou de l'Allemagne, alors qu'Everton s'intéresse à lui"
   },
   "trDesc": {},
   "sport": null,
@@ -2321,7 +2325,7 @@
   "date": "2026-12-28T19:15:43.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "L'adolescent Pater permet à Northampton de battre les Harlequins lors d'un match passionnant à Twickenham"
   },
   "trDesc": {},
   "sport": "rugby",
@@ -16916,7 +16920,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T01:39:07.000Z",
+  "date": "2026-12-29T01:58:50.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
