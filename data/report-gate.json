@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T22:04:01.788Z",
+ "at": "2026-12-29T22:11:06.643Z",
  "ok": 154,
- "bad": 22,
+ "bad": 23,
  "matches": {
   "401874777": {
    "ok": true,
@@ -396,8 +396,13 @@
    "problems": []
   },
   "401879672": {
-   "ok": true,
-   "problems": []
+   "ok": false,
+   "problems": [
+    {
+     "rule": 6,
+     "detail": "Portsmouth made 6 substitutions, limit is 5"
+    }
+   ]
   },
   "401879673": {
    "ok": true,
@@ -412,6 +417,10 @@
    "problems": []
   },
   "401879676": {
+   "ok": true,
+   "problems": []
+  },
+  "401879677": {
    "ok": true,
    "problems": []
   },
