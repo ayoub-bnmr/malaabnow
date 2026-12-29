@@ -1311,7 +1311,7 @@
   "desc": "Reds fumed after Gomez was ordered off the pitch before Hull equaliser",
   "date": "2026-12-28T20:45:20.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ليفربول يحصل على تقييم جديد للجدل الدائر حول هال بينما تعرض أندوني إيراولا وجو غوميز للانتقاد",
    "fr": "Liverpool obtient un nouvel examen de la controverse concernant Hull alors qu'Andoni Iraola et Joe Gomez sont critiqués"
   },
   "trDesc": {},
@@ -3116,7 +3116,7 @@
   "date": "2026-12-28T18:13:40.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Ranieri évoque la possibilité d'un nouveau poste d'entraîneur, l'Italie sur la bonne voie et les tensions à l'AS Rome"
   },
   "trDesc": {},
   "sport": null,
@@ -3209,7 +3209,7 @@
   "date": "2026-12-28T18:05:30.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Trescothick, optimiste, estime que l'Angleterre peut encore accomplir « quelque chose d'exceptionnel » contre l'Afrique du Sud"
   },
   "trDesc": {},
   "sport": "cricket",
@@ -3230,7 +3230,7 @@
   "date": "2026-12-28T18:04:37.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Ian Wright accuse Max Dowman de ne pas faire « l'essentiel » alors que le trio d'Arsenal est critiqué"
   },
   "trDesc": {},
   "sport": null,
@@ -3323,9 +3323,11 @@
   "date": "2026-12-28T18:00:26.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Aux États-Unis, la Coupe du monde 2026 semble déjà n'être guère plus qu'un événement éphémère | Alexander Abnos"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<p>Je chéris les souvenirs et les objets-souvenirs (même l'herbe morte), et je dois croire qu'un groupe de nouveaux fans de football a été créé, mais leur impact sur le football dans ce pays est encore difficile à percevoir.</p><p>Je sais, logiquement, que la Coupe du monde&nbsp;2026 a eu lieu. Les souvenirs restent&nbsp;: celui d'avoir regardé le match Angleterre-Mexique dans un bar bondé sur la place animée de Pioneer Square, à Seattle&nbsp;; celui de Country Roads&nbsp;; celui d'avoir écrit et enregistré un podcast"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -16922,7 +16924,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T02:37:26.000Z",
+  "date": "2026-12-29T02:56:25.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
