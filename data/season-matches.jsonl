@@ -1909,3 +1909,4 @@
 {"key":"2026-12-28|Tijuana|Puebla","date":"2026-12-28T21:00Z","home":"Tijuana","away":"Puebla","hs":"1","as":"0","competition":"","source":"match-archive","fetchedAt":"2026-12-29T04:45:22.054Z","id":"401942565"}
 {"key":"2026-12-29|Melbourne Victory|Wellington Phoenix","date":"2026-12-29T08:45Z","home":"Melbourne Victory","away":"Wellington Phoenix","hs":"1","as":"2","competition":"aus.1","source":"match-archive","fetchedAt":"2026-12-29T10:49:03.561Z","id":"401892112"}
 {"key":"2026-12-29|Londrina|Operário MS","date":"2026-12-29T13:00Z","home":"Londrina","away":"Operário MS","hs":"1","as":"1","competition":"","source":"match-archive","fetchedAt":"2026-12-29T16:21:36.453Z","id":"401950492"}
+{"key":"2026-12-29|Wrexham|Blackburn Rovers","date":"2026-12-29T18:00Z","home":"Wrexham","away":"Blackburn Rovers","hs":"0","as":"1","competition":"eng.2","source":"match-archive","fetchedAt":"2026-12-29T19:56:01.712Z","id":"401879666"}
