@@ -1907,3 +1907,4 @@
 {"key":"2026-12-28|Gil Vicente|Arouca","date":"2026-12-28T18:45Z","home":"Gil Vicente","away":"Arouca","hs":"1","as":"1","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-28T20:47:10.305Z","id":"401885355"}
 {"key":"2026-12-28|FC Porto|C.D. Nacional","date":"2026-12-28T20:45Z","home":"FC Porto","away":"C.D. Nacional","hs":"3","as":"1","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-28T22:51:58.677Z","id":"401885352"}
 {"key":"2026-12-28|Tijuana|Puebla","date":"2026-12-28T21:00Z","home":"Tijuana","away":"Puebla","hs":"1","as":"0","competition":"","source":"match-archive","fetchedAt":"2026-12-29T04:45:22.054Z","id":"401942565"}
+{"key":"2026-12-29|Melbourne Victory|Wellington Phoenix","date":"2026-12-29T08:45Z","home":"Melbourne Victory","away":"Wellington Phoenix","hs":"1","as":"2","competition":"aus.1","source":"match-archive","fetchedAt":"2026-12-29T10:49:03.561Z","id":"401892112"}
