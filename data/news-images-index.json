@@ -110,6 +110,22 @@
   "pin": false
  },
  {
+  "id": "marca-xyYxTewWcDM9E1bL",
+  "title": "The third death of the New York Cosmos",
+  "source": "Marca",
+  "date": "2026-12-29T17:48:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-qWNUKO681MHj6I4F",
+  "title": "Entrou no tribunal novo pedido de insolvência contra a SAD da U. Leiria",
+  "source": "Maisfutebol",
+  "date": "2026-12-29T17:46:37.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "maisfutebol-pt-nrZQwGoiZFLwh6R_",
   "title": "Del Piero anda aborrecido e propõe futebol de dez para dez: \"Não estou louco\"",
   "source": "Maisfutebol",
@@ -126,10 +142,26 @@
   "pin": false
  },
  {
+  "id": "almountakhab-yhE9DFpu8fyUd67M",
+  "title": "رئيس بوطافوغو يتمسك بحكيم زياش رغم الهبوط وضائقة النادي المالية",
+  "source": "المنتخب",
+  "date": "2026-12-29T17:34:50.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "football-italia-4UwgmLVExQ6YFefG",
   "title": "Official: Frosinone buy Abraham from Hammarby for circa €4m",
   "source": "Football Italia",
   "date": "2026-12-29T17:34:13.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "hespress-sport-wd9AckyIfBjWlFlx",
+  "title": "الدار البيضاء تتأخر في التصنيف الرياضي",
+  "source": "هسبريس",
+  "date": "2026-12-29T17:31:16.000Z",
   "images": {},
   "pin": false
  },
@@ -159,7 +191,7 @@
  },
  {
   "id": "f365-Tnfba_x9CKp5kSS5",
-  "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+  "title": "Premier League signings of the season: Aston Villa and Leeds with two players each",
   "source": "Football365",
   "date": "2026-12-29T17:22:22.000Z",
   "images": {},
@@ -282,14 +314,6 @@
   "title": "Official: Fiorentina hire Antonello as new CEO from January 4",
   "source": "Football Italia",
   "date": "2026-12-29T17:06:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-cricket-56q7igaCuGpV79E-",
-  "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
-  "source": "The Guardian",
-  "date": "2026-12-29T17:06:36.000Z",
   "images": {},
   "pin": false
  },
@@ -7286,30 +7310,6 @@
   "pin": false
  },
  {
-  "id": "sport1-de-vAo8iTYRAdzxfIBS",
-  "title": "DFB verliert U21-Nationalspieler Ibrahimovic an den Kosovo",
-  "source": "SPORT1",
-  "date": "2026-12-28T13:01:14.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-qTUsCWMBYjeAOyv5",
-  "title": "فتح أبواب موقف سيارات ملعب “نيلسون مانديلا” أمام أنصار شباب بلوزداد",
-  "source": "النهار",
-  "date": "2026-12-28T13:01:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-tGRgkRmBWRnFam1I",
-  "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-  "source": "The Guardian",
-  "date": "2026-12-28T13:00:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-golf-HTqZkhvhVJCMrLp9",
   "title": "The sport where cheating is never par for the course | Letter",
   "source": "The Guardian",
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "ennahar-sport-8oMiU9LgZKJh3NGr",
+  "title": "9 بطاقات حمراء تلاحق النصرية.. حصيلة انضباطية ثقيلة في مرحلة الذهاب",
+  "source": "النهار",
+  "date": "2026-12-29T17:42:47.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-yhE9DFpu8fyUd67M",
   "title": "رئيس بوطافوغو يتمسك بحكيم زياش رغم الهبوط وضائقة النادي المالية",
   "source": "المنتخب",
@@ -10034,14 +10042,6 @@
   "title": "هل يتجه المكتب المديري للرجاء نحو استقالة جماعية؟",
   "source": "المنتخب",
   "date": "2026-12-28T21:36:09.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-_4LJfapDUMj-a26W",
-  "title": "ميركاطو الشتاء يهدد بقاء مدافع الأسود بمارسيليا",
-  "source": "المنتخب",
-  "date": "2026-12-28T21:26:24.000Z",
   "images": {},
   "pin": false
  },
