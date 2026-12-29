@@ -832,7 +832,7 @@
   "desc": "",
   "date": "2026-12-28T22:01:34.000Z",
   "tr": {
-   "ar": null,
+   "ar": "يستعيد فينيسيوس جونيور نشاطه من خلال لعب كرة القدم على الشاطئ مع غرباء",
    "fr": "Vinicius Jr retrouve son mojo en jouant au football sur la plage avec des inconnus"
   },
   "trDesc": {},
@@ -2472,9 +2472,11 @@
   "date": "2026-12-28T19:06:37.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Sonny, le Stokesien, montre qu'il peut supporter la pression"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Alors que l'Angleterre luttait lors du troisième jour du deuxième test contre l'Afrique du Sud, Sonny Baker a montré qu'il pouvait supporter la pression, écrit Stephan Shemilt."
+  },
   "sport": "cricket",
   "arNative": false,
   "nativeLang": null,
@@ -2493,7 +2495,7 @@
   "date": "2026-12-28T19:06:14.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Intermédiaire : « Milan insiste pour Endrick, mais le Real Madrid refuse de discuter d’une vente »"
   },
   "trDesc": {},
   "sport": null,
@@ -2730,7 +2732,7 @@
   "date": "2026-12-28T18:47:44.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dovbyk visé par Valence en prêt gratuit avec option d'achat à 17 millions d'euros"
   },
   "trDesc": {},
   "sport": null,
@@ -2967,7 +2969,7 @@
   "date": "2026-12-28T18:30:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Centre des transferts EN DIRECT ! Prendre sa retraite après 1 000 buts ? Ronaldo fait le point sur son avenir"
   },
   "trDesc": {},
   "sport": null,
@@ -16920,7 +16922,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T01:58:50.000Z",
+  "date": "2026-12-29T02:37:26.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
