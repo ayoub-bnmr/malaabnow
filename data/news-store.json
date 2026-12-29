@@ -57,6 +57,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-Uvdf47ynGgz2bbSf",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "سعيد شيبا يدرب الكوكب المراكشي",
+  "link": "https://www.hespress.com/%d8%b3%d8%b9%d9%8a%d8%af-%d8%b4%d9%8a%d8%a8%d8%a7-%d9%8a%d8%af%d8%b1%d8%a8-%d8%a7%d9%84%d9%83%d9%88%d9%83%d8%a8-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%83%d8%b4%d9%8a-1863315.html",
+  "desc": "توصلت إدارة نادي الكوكب المراكشي إلى اتفاق نهائي مع الإطار الوطني سعيد شيبا لتولي مهمة تدريب الفريق الأول، خلفا ليوسف السفري، الذي استقال من منصبه أول أمس الأحد. وعلمت “هسبورت” من مصدر مطلع أن شيبا سيقود العارضة الفنية للفريق المراكشي خلال المرحلة المقبلة، بعدما حسم الطرفان تفاصيل الاتفاق. وجاء رحيل السفري على خلفية الأجواء التي […] The post سعيد شيبا يدرب الكوكب المراكشي appeared first on Hespres",
+  "date": "2026-12-29T00:25:12.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-wKQpP66VfD3vuKu3",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -267,7 +285,7 @@
   "desc": "<ul><li><p>Arbeloa winless in nine as relegation threat grows</p></li><li><p>Pereira kept up Wolves and Forest in previous roles</p></li></ul><p>Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble.</p><p>Arbeloa is clinging on to his job after nine league games without a win and, although ",
   "date": "2026-12-28T23:18:38.000Z",
   "tr": {
-   "ar": null,
+   "ar": "فولهام يضع عينه على فيتور بيريرا ليكون بديلًا لأربيلوا الذي يتعرض للانتقادات",
    "fr": "Fulham envisage de recruter Vítor Pereira pour remplacer Arbeloa, qui est sous le feu des critiques"
   },
   "trDesc": {
@@ -348,7 +366,7 @@
   "date": "2026-12-28T23:03:16.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "D'Arsenal à Arsenal : classement des lignes d'attaque championnes de Premier League au cours de ce siècle"
   },
   "trDesc": {},
   "sport": null,
@@ -423,7 +441,7 @@
   "date": "2026-12-28T22:51:16.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Cause du décès d'Ana Gabriela Quiñones : qu'est-il arrivé à l'épouse de Julián Quiñones ?"
   },
   "trDesc": {},
   "sport": null,
@@ -480,7 +498,7 @@
   "date": "2026-12-28T22:43:06.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Mbappé et Ester Expósito font à nouveau parler d’eux après que des paparazzi les ont surpris en train de quitter leur hôtel aux Maldives ensemble"
   },
   "trDesc": {},
   "sport": null,
@@ -627,7 +645,7 @@
   "date": "2026-12-28T22:29:41.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Actualités des transferts EN DIRECT : Arsenal s'intéresse à Yildiz, bon coup pour Nusa ; accord pour un attaquant à Manchester United ; dernières nouvelles concernant Chelsea et Liverpool"
   },
   "trDesc": {},
   "sport": null,
@@ -1983,7 +2001,7 @@
   "feed": "marca-es",
   "source": "Marca",
   "weight": 3,
-  "title": "Ibai Gómez es un técnico feliz: \"En Zaragoza he encontrado mi lugar\"",
+  "title": "Ibai es un técnico feliz: \"En Zaragoza he encontrado mi lugar\"",
   "link": "https://www.marca.com/futbol/zaragoza/2026/12/28/ibai-gomez-zaragoza-he-encontrado-mi-lugar.html",
   "desc": "El técnico ha repasado la actualidad en Radio MARCA Zaragoza",
   "date": "2026-12-28T19:43:21.000Z",
@@ -14545,7 +14563,9 @@
    "ar": null,
    "fr": "« Je me déteste aujourd'hui » : Glasner « contrarié » par les buts de Manchester United"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur de Nottingham Forest, Oliver Glasner, déclare qu'il est responsable des buts marqués par Manchester United lors de la défaite 2-0 de dimanche à Old Trafford."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -14566,7 +14586,9 @@
    "ar": null,
    "fr": "Une victoire rare : mais qui a obtenu la meilleure note pour Manchester United contre Nottingham Forest ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Youri Tielemans et Marcus Rashford ont marqué lors de la victoire de Manchester United contre Nottingham Forest. Voici les notes des joueurs à Old Trafford."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -16879,27 +16901,6 @@
   "status": null
  },
  {
-  "id": "standard-yezGwUSGrsqz8o2M",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Xabi Alonso reacts to Wesley Fofana cameo in Chelsea win with scathing verdict",
-  "link": "https://www.standard.co.uk/sport/football/wesley-fofana-chelsea-fc-xabi-alonso-b1310349.html",
-  "desc": "Blues defender has been heavily criticised since comments about Liverpool penalty miss surfaced online",
-  "date": "2026-12-27T18:08:24.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-UITMuhk3uhNC1P_9",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16907,7 +16908,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T00:35:13.000Z",
+  "date": "2026-12-29T00:50:01.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
