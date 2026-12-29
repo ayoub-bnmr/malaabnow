@@ -1,5 +1,23 @@
 [
  {
+  "id": "hespress-sport-hIjfniJpfdHtF97F",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "تقرير يتوقع انتقال عبقار من \"خيتافي\"",
+  "link": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%b9%d8%a8%d9%82%d8%a7%d8%b1-%d9%85%d9%86-%d8%ae%d9%8a%d8%aa%d8%a7%d9%81%d9%8a-1863239.html",
+  "desc": "باتت مسيرة الدولي المغربي عبد الكبير عبقار مع نادي خيتافي الإسباني مرشحة للتوقف، بعدما كشفت صحيفة “آس” الإسبانية أن إدارة النادي تسعى إلى تسريح المدافع المغربي خلال فترة الانتقالات الشتوية المقبلة، وعرض خدماته على عدد من الأندية. وأوضحت الصحيفة أن خيتافي مستعد لتحمل جزء من راتب اللاعب، بهدف تسهيل رحيله وتوسيع دائرة الأندية المهتمة بالتعاقد […] The post تقرير يتوقع انتقال عبقار من \"خيتافي\" appeared",
+  "date": "2026-12-29T02:50:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "marca-xZ1oty1Esr_VzRyB",
   "feed": "marca",
   "source": "Marca",
@@ -1841,7 +1859,7 @@
   "desc": "All the team news and predictions ahead of the Premier League clash between Hull and Leeds.",
   "date": "2026-12-28T19:56:50.000Z",
   "tr": {
-   "ar": null,
+   "ar": "توقعات هال سيتي ضد ليدز يونايتد: \"النمور\" يواصلون سجلهم المنقطع النظير في المباريات على أرضهم",
    "fr": "Pronostic Hull - Leeds : Les Tigers vont poursuivre leur série d'invincibilité à domicile"
   },
   "trDesc": {},
@@ -16901,24 +16919,6 @@
   "status": null
  },
  {
-  "id": "almountakhab-MugdqT_HfNv-cYkU",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "البطولة الإحترافية 1.. أمل تزنيت يقلب الطاولة على الرجاء.. من تأخر إلى انتصار",
-  "link": "https://www.almountakhab.com/node/13234563",
-  "desc": "حقق أمل تزنيت فوزا ثمينا على حساب الرجاء الرياضي بهدفين لواحد، في المباراة التي جمعت بينهما على أرضية ملعب البشير بالمحمدية، برسم الدورة 12 من البطولة الاحترافية الأولى، في مواجهة كشفت عن تباين واضح في أداء الفريقين، خصوصا خلال الشوط الثاني الذي عرف تحولا في…",
-  "date": "2026-12-27T18:08:52.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-UITMuhk3uhNC1P_9",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16926,7 +16926,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. B",
-  "date": "2026-12-29T03:19:47.000Z",
+  "date": "2026-12-29T03:41:13.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
