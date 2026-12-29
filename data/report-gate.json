@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T22:55:04.873Z",
+ "at": "2026-12-29T23:06:07.818Z",
  "ok": 156,
- "bad": 23,
+ "bad": 24,
  "matches": {
   "401874777": {
    "ok": true,
@@ -596,6 +596,15 @@
   "401884700": {
    "ok": true,
    "problems": []
+  },
+  "401885350": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Gonçalo Inácio not in the Benfica squad"
+    }
+   ]
   },
   "401885351": {
    "ok": false,

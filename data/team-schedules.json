@@ -12911,7 +12911,7 @@
   "1929": {
    "name": "Benfica",
    "league": "uefa.europa",
-   "fetchedAt": "2026-12-21T21:19:17.108Z",
+   "fetchedAt": "2026-12-29T23:06:03.090Z",
    "matches": [
     {
      "date": "2026-12-10T20:00Z",
@@ -12966,7 +12966,7 @@
   "2250": {
    "name": "Sporting CP",
    "league": "uefa.champions",
-   "fetchedAt": "2026-12-22T23:19:45.283Z",
+   "fetchedAt": "2026-12-29T23:06:02.681Z",
    "matches": [
     {
      "date": "2026-12-08T20:00Z",
@@ -23525,5 +23525,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-29T22:55:00.035Z"
+ "updatedAt": "2026-12-29T23:06:03.440Z"
 }

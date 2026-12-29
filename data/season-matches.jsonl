@@ -1953,3 +1953,4 @@
 {"key":"2026-12-29|Reading|Peterborough United","date":"2026-12-29T20:00Z","home":"Reading","away":"Peterborough United","hs":"1","as":"2","competition":"","source":"match-archive","fetchedAt":"2026-12-29T22:04:46.233Z","id":"401880026"}
 {"key":"2026-12-29|Everton|Manchester City","date":"2026-12-29T20:15Z","home":"Everton","away":"Manchester City","hs":"0","as":"0","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-29T22:11:45.826Z","id":"401879192"}
 {"key":"2026-12-29|Southampton|West Ham United","date":"2026-12-29T20:15Z","home":"Southampton","away":"West Ham United","hs":"0","as":"3","competition":"eng.2","source":"match-archive","fetchedAt":"2026-12-29T22:11:45.827Z","id":"401879670"}
+{"key":"2026-12-29|Benfica|Sporting CP","date":"2026-12-29T20:45Z","home":"Benfica","away":"Sporting CP","hs":"3","as":"1","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-29T22:55:44.205Z","id":"401885350"}
