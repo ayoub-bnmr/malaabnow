@@ -1656,7 +1656,7 @@
   "desc": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
   "date": "2026-12-28T20:08:37.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ليفربول وتشيلسي يراقبان كاريراس - شائعات الثلاثاء",
    "fr": "Liverpool et Chelsea ont les yeux rivés sur Carreras – Les rumeurs du mardi"
   },
   "trDesc": {
@@ -3346,9 +3346,11 @@
   "date": "2026-12-28T18:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Pronostics PL : Quel sera le résultat de votre équipe en milieu de semaine ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Notre meilleur pronostiqueur, Lewis Jones, alias Jones Knows, propose son analyse et ses conseils de paris pour la Premier League."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -3403,7 +3405,7 @@
   "date": "2026-12-28T17:57:15.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Tottenham XI contre Brighton : informations confirmées sur l'équipe, composition probable, dernières informations sur les blessures pour la Premier League"
   },
   "trDesc": {},
   "sport": null,
@@ -3424,7 +3426,7 @@
   "date": "2026-12-28T17:54:04.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Ipswich en discussions avancées avec Carlos Corberán pour qu'il devienne entraîneur principal"
   },
   "trDesc": {},
   "sport": null,
@@ -3463,7 +3465,7 @@
   "date": "2026-12-28T17:53:13.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Selon des informations, Amad Diallo serait dans le viseur de l'AC Milan après avoir été écarté par Manchester United"
   },
   "trDesc": {},
   "sport": null,
@@ -16923,8 +16925,8 @@
   "weight": 3,
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-  "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T02:56:25.000Z",
+  "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. B",
+  "date": "2026-12-29T03:19:47.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
@@ -22353,6 +22355,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-hIjfniJpfdHtF97F",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "تقرير يتوقع انتقال عبقار من \"خيتافي\"",
+  "link": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%b9%d8%a8%d9%82%d8%a7%d8%b1-%d9%85%d9%86-%d8%ae%d9%8a%d8%aa%d8%a7%d9%81%d9%8a-1863239.html",
+  "desc": "باتت مسيرة الدولي المغربي عبد الكبير عبقار مع نادي خيتافي الإسباني مرشحة للتوقف، بعدما كشفت صحيفة “آس” الإسبانية أن إدارة النادي تسعى إلى تسريح المدافع المغربي خلال فترة الانتقالات الشتوية المقبلة، وعرض خدماته على عدد من الأندية. وأوضحت الصحيفة أن خيتافي مستعد لتحمل جزء من راتب اللاعب، بهدف تسهيل رحيله وتوسيع دائرة الأندية المهتمة بالتعاقد […] The post تقرير يتوقع انتقال عبقار من \"خيتافي\" appeared",
+  "date": "2026-12-29T02:50:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-Uvdf47ynGgz2bbSf",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -23045,24 +23065,6 @@
   "link": "https://www.almountakhab.com/node/13234578",
   "desc": "صعّد عدد من منخرطي نادي الرجاء الرياضي من موقفهم تجاه المكتب المديري، برئاسة جواد الزيات، مطالبين إياه بتقديم استقالة جماعية، على خلفية ما وصفوه بتراجع المردود الرياضي وغياب الاستقرار التقني والإداري، وضعف الحكامة والتواصل، واتساع الهوة بين الوعود المقدمة…",
   "date": "2026-12-28T11:20:14.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "almountakhab-t9Gx39bPqq17OpGa",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "أمل تزنيت يصدم الرجاء وجولة التعادلات تخلط أوراق البطولة",
-  "link": "https://www.almountakhab.com/node/13234577",
-  "desc": "لم تكن الجولة الثانية عشرة من البطولة الاحترافية عادية في حسابات المتنافسين، بعدما حملت معها مفاجآت ونتائج أربكت أوراق عدد من الأندية، وفي مقدمتها الرجاء الرياضي الذي تلقى ضربة موجعة بسقوطه أمام اتحاد أمل تزنيت بهدفين لواحد، في واحدة من أبرز مفاجآت الدورة،…",
-  "date": "2026-12-28T11:07:51.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
