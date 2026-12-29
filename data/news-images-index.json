@@ -113,7 +113,87 @@
   "id": "standard-mlCi1-6kybQCwGeO",
   "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
   "source": "The Standard",
-  "date": "2026-12-29T07:30:19.000Z",
+  "date": "2026-12-29T07:43:10.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-5kD4AXNGyzuVn0oi",
+  "title": "El Aynaoui, Dovbyk e Robinio Vaz: le cifre dei prestiti sono un vero tesoretto per la Roma",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-29T07:42:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-EGr_-zGjhkQNg5oE",
+  "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
+  "source": "Football365",
+  "date": "2026-12-29T07:42:08.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-YvLHIbuQXbnv_bJS",
+  "title": "Dybala e Pellegrini sono già in scadenza: l’anno del Centenario della Roma nel 2027 per tornare finalmente al top",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-29T07:41:36.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-M--DkWjjLybgyvKW",
+  "title": "Tottenham XI vs Brighton: Predicted lineup, confirmed team news, injury latest for Premier League today",
+  "source": "The Standard",
+  "date": "2026-12-29T07:40:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-vsNZkXe179bJvsx2",
+  "title": "Federico Chiesa ancora nel mirino della Roma insieme a Gittens? Le strategie di mercato di D’Amico e Gasperini",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-29T07:38:30.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-JDgu7WsWoPon-DDx",
+  "title": "Deket alla Lazio: il vincolo sull’età, la decisione di Lotito e la concorrenza tra Serie A e mezza Europa. A che punto è la trattativa",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-29T07:32:05.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-VtqD7BMig7-KR9SV",
+  "title": "The amateur goalkeepers with millions of online fans",
+  "source": "BBC Sport",
+  "date": "2026-12-29T07:32:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-j3v_W08-GeJlTYWE",
+  "title": "\"La marca Athletic fue pionera hace 25 años\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-29T07:30:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-cricket-4z71tCjJe5ClJvAV",
+  "title": "Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test",
+  "source": "The Guardian",
+  "date": "2026-12-29T07:27:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-BD5VVoZvJpQChome",
+  "title": "La Lazio che vince non si tocca, la società cambia linea: i giocatori incedibili e quelli pronti a partire",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-29T07:26:43.000Z",
   "images": {},
   "pin": false
  },
@@ -130,6 +210,22 @@
   "title": "PSG: \"J'ai une micro responsabilité dans la Ligue des champions\", l'anecdote folle de l'humoriste Kheiron sur la métamorphose de Dembélé",
   "source": "RMC Sport",
   "date": "2026-12-29T07:17:26.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es--HAM3vwzr-pb9oZF",
+  "title": "\"Ese es el problema que tiene ahora Vinicius\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-29T07:16:07.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-SZI_Z4xim4YVlx13",
+  "title": "El Athletic de Terzic entrena los días de Nochevieja y Año Nuevo",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-29T07:15:00.000Z",
   "images": {},
   "pin": false
  },
@@ -1647,7 +1743,7 @@
  },
  {
   "id": "sofoot-fr-3x1woGZVEhgAHpZ6",
-  "title": "Mercato : Kevin de Bruyne prêt à quitter Naples pour le PSV Eindhoven ?",
+  "title": "Mercato : Kevin De Bruyne prêt à quitter Naples pour le PSV Eindhoven ?",
   "source": "So Foot",
   "date": "2026-12-28T18:52:37.000Z",
   "images": {},
@@ -2479,7 +2575,7 @@
  },
  {
   "id": "sofoot-fr-NgeZVHOdW4P0cdT2",
-  "title": "AC Milan : Luka Modric veut que le club se qualifie en Ligue des champions avant d’envisager une prolongation",
+  "title": "AC Milan : Luka Modrić veut que le club se qualifie en Ligue des champions avant d’envisager une prolongation",
   "source": "So Foot",
   "date": "2026-12-28T16:28:25.000Z",
   "images": {},
@@ -7214,98 +7310,10 @@
   "pin": false
  },
  {
-  "id": "marca-es-5Zu6SdmxYmUREN4R",
-  "title": "España, al asalto de los Globe Soccer Awards",
-  "source": "Marca",
-  "date": "2026-12-27T20:01:19.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-BJrIHGYeobVVEqm9",
-  "title": "Mauricio Pochettino addresses Manchester United transfer enquiry with striker ‘open’ to deal",
-  "source": "The Standard",
-  "date": "2026-12-27T19:56:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "football-italia-2Z4jQlKOIv_Is-qd",
-  "title": "Galliani tells Mancini: ‘You must think about winning Euro 2028 from morning to night’",
-  "source": "Football Italia",
-  "date": "2026-12-27T19:56:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-zSOWjng0ZH8pnZQe",
-  "title": "Coupe de France : Le prix des places pour Concarneau-PSG provoque la colère des supporters",
-  "source": "So Foot",
-  "date": "2026-12-27T19:55:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-EHEy3NeASsDwjna7",
-  "title": "Aitona (Lleida) homenajea a Àlex Campos",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-27T19:54:16.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-Vmy1CrZNcrYXOTXS",
-  "title": "Brian Fariñas, dall’autostrada per Girona alla maglia numero 4 del Barcellona",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-27T19:49:44.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-Heu1LOufQtd7P2TB",
-  "title": "Crystal Palace vs Arsenal LIVE: Premier League latest score, match stream, goal updates and fan reaction",
-  "source": "The Standard",
-  "date": "2026-12-27T19:47:04.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-1yAj2qr27Z8bS5cD",
-  "title": "ميلان يتحرك لضم آيت نوري.. وجوفنتوس يراقبه",
-  "source": "النهار",
-  "date": "2026-12-27T19:42:27.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-h4XDTMteUdjg7pO6",
-  "title": "Luca Williams-Barnett, la fascia col 10 di Ronaldinho e i video di Gascoigne",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-27T19:40:26.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ansa-it-xty9UEpJxsHWW5Ky",
-  "title": "Figc: la verità di Scaroni 'Marotta? Da lui mi aspettavo scelta diversa'",
-  "source": "ANSA",
-  "date": "2026-12-27T19:38:55.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-SQnxMIYjTmVpxkwt",
-  "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+  "id": "gdn-cricket-CM0OWbc5kVDodlXx",
+  "title": "South Africa v England: second men’s cricket Test, day four – live",
   "source": "The Guardian",
-  "date": "2026-12-27T19:37:18.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-7PwelZbDmt9wiH0w",
-  "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
-  "source": "Sky Sports",
-  "date": "2026-12-27T19:36:00.000Z",
+  "date": "2026-12-29T07:46:38.000Z",
   "images": {},
   "pin": false
  },
@@ -7314,14 +7322,6 @@
   "title": "Australia v New Zealand: third men’s Test, day four – as it happened",
   "source": "The Guardian",
   "date": "2026-12-29T07:27:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-cricket-CM0OWbc5kVDodlXx",
-  "title": "South Africa v England: second men’s cricket Test, day four – live",
-  "source": "The Guardian",
-  "date": "2026-12-29T07:27:34.000Z",
   "images": {},
   "pin": false
  },
@@ -7590,14 +7590,6 @@
   "pin": false
  },
  {
-  "id": "bbc-cricket-cF9rPELj69EHLPmr",
-  "title": "Sussex sign New Zealand seamer Randell",
-  "source": "BBC Sport",
-  "date": "2026-12-23T14:29:51.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-cricket-SVwT8m6NyCZMmeA5",
   "title": "Carse avoids further sanction after regulator reprimand",
   "source": "BBC Sport",
@@ -7626,6 +7618,14 @@
   "title": "When is England's tour of Bangladesh this winter?",
   "source": "BBC Sport",
   "date": "2026-12-08T13:48:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-cricket-TGJmn9nfyDJctBDS",
+  "title": "What are ECB central contracts and how do they work?",
+  "source": "BBC Sport",
+  "date": "2026-10-19T10:01:26.000Z",
   "images": {},
   "pin": false
  },
