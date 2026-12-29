@@ -326,7 +326,7 @@
   "desc": "Manchester United have been made aware of the transfer fee that Arsenal want for Myles Lewis-Skelly in the January transfer window.",
   "date": "2026-12-28T23:06:19.000Z",
   "tr": {
-   "ar": null,
+   "ar": "أرسنال يقرر المبلغ الذي يريد أن يدفعه مانشستر يونايتد مقابل مايلز لويس-سكيلي",
    "fr": "Arsenal décide du montant que Manchester United devra payer pour Myles Lewis-Skelly"
   },
   "trDesc": {},
@@ -774,9 +774,11 @@
   "date": "2026-12-28T22:15:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Presse : Cherki réfléchit à son avenir à Manchester City"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les articles principaux et les rumeurs de transferts des journaux de mardi..."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -831,7 +833,7 @@
   "date": "2026-12-28T22:01:34.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Vinicius Jr retrouve son mojo en jouant au football sur la plage avec des inconnus"
   },
   "trDesc": {},
   "sport": null,
@@ -960,7 +962,7 @@
   "date": "2026-12-28T21:27:34.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "’« Encore huit et tu prends ta retraite ! »: Cristiano Ronaldo révèle la supplique de son épouse Georgina Rodriguez alors qu'il poursuit son objectif de 1 000 buts"
   },
   "trDesc": {},
   "sport": null,
@@ -1197,7 +1199,7 @@
   "date": "2026-12-28T21:00:29.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "L'Espagnol Luis de la Fuente : « Je ne crois pas à la chance – c'est un mot que les médiocres utilisent » | Sid Lowe"
   },
   "trDesc": {},
   "sport": null,
@@ -16908,7 +16910,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T00:50:01.000Z",
+  "date": "2026-12-29T01:11:51.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
