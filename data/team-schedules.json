@@ -7547,8 +7547,16 @@
   "331": {
    "name": "Brighton & Hove Albion",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T17:07:47.824Z",
+   "fetchedAt": "2026-12-29T21:29:04.495Z",
    "matches": [
+    {
+     "date": "2026-12-29T19:30Z",
+     "opponent": "Tottenham Hotspur",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Fulham",
@@ -9112,7 +9120,7 @@
   "367": {
    "name": "Tottenham Hotspur",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T17:07:49.407Z",
+   "fetchedAt": "2026-12-29T21:29:04.068Z",
    "matches": [
     {
      "date": "2026-12-26T15:00Z",
@@ -23485,5 +23493,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-29T21:22:07.829Z"
+ "updatedAt": "2026-12-29T21:29:04.845Z"
 }
