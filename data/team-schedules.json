@@ -7404,8 +7404,16 @@
   "306": {
    "name": "Hull City",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T19:44:13.110Z",
+   "fetchedAt": "2026-12-29T21:42:53.006Z",
    "matches": [
+    {
+     "date": "2026-12-29T19:30Z",
+     "opponent": "Leeds United",
+     "home": true,
+     "gf": 0,
+     "ga": 5,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T17:30Z",
      "opponent": "Liverpool",
@@ -7984,8 +7992,16 @@
   "357": {
    "name": "Leeds United",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T14:42:22.017Z",
+   "fetchedAt": "2026-12-29T21:42:53.394Z",
    "matches": [
+    {
+     "date": "2026-12-29T19:30Z",
+     "opponent": "Hull City",
+     "home": false,
+     "gf": 5,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T12:30Z",
      "opponent": "Aston Villa",
@@ -23493,5 +23509,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-29T21:29:04.845Z"
+ "updatedAt": "2026-12-29T21:42:53.744Z"
 }
