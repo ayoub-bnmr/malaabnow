@@ -1,5 +1,44 @@
 [
  {
+  "id": "marca-E-k0d56eE_spQ4Yk",
+  "feed": "marca",
+  "source": "Marca",
+  "weight": 2,
+  "title": "How many children does Julián Quiñones have: the family in mourning over the death of his wife Ana Gabriela Quiñones",
+  "link": "https://www.marca.com/en/football/2026/12/29/how-many-children-does-julian-quinones-have-the-family-in-mourning-over-the-death-of-his-wife-ana-gabriela-quinones.html",
+  "desc": "The Tri striker and Ana Gabriela had been married for four years.",
+  "date": "2026-12-29T04:54:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "hurriyet-tr-BL_mGfuDq8Z0ITYh",
+  "feed": "hurriyet-tr",
+  "source": "Hürriyet",
+  "weight": 3,
+  "title": "Can Uzun transferinde kıran kırana pazarlık! Frankfurt'tan Fenerbahçe'ye mesaj var",
+  "link": "https://www.hurriyet.com.tr/sporarena/can-uzun-transferinde-kiran-kirana-pazarlik-frankfurttan-fenerbahceye-mesaj-var-43430165",
+  "desc": "Almanya Bundesliga ekiplerinden Eintracht Frankfurt, Can Uzun'la ilgilenen Fenerbahçe'ye mesaj yolladı. Sarı-lacivertliler, 35 milyon euro bonservis bedeli talep eden Alman ekibinin inadını kırarak bu bedeli 25 milyon euroya düşürmek için uğraşıyor. İşte detaylar...",
+  "date": "2026-12-29T04:50:50.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "tr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "hurriyet-tr-LAxltam8hhD5iXFr",
   "feed": "hurriyet-tr",
   "source": "Hürriyet",
@@ -16877,48 +16916,6 @@
   "status": null
  },
  {
-  "id": "standard-wEwpDsn8oCL9UYdi",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick",
-  "link": "https://www.standard.co.uk/sport/football/joao-pedro-alonso-update-chelsea-fc-injury-latest-b1310341.html",
-  "desc": "Brazilian was in clear pain after lashing home third goal of the afternoon",
-  "date": "2026-12-27T18:10:35.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-zcFhAxyeKJiDiOZn",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Joao Pedro proves importance to Chelsea - but issues are highlighted ahead of pivotal run",
-  "link": "https://www.standard.co.uk/sport/football/chelsea-fc-analysis-joao-pedro-b1310331.html",
-  "desc": "Joao Pedro enjoyed a perfect return to the Chelsea XI - scoring a hat-trick in victory over Coventry",
-  "date": "2026-12-27T18:10:18.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-UITMuhk3uhNC1P_9",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16926,7 +16923,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. B",
-  "date": "2026-12-29T04:39:43.000Z",
+  "date": "2026-12-29T04:57:48.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
