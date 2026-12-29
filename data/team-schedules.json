@@ -9279,8 +9279,16 @@
   "368": {
    "name": "Everton",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T17:07:49.003Z",
+   "fetchedAt": "2026-12-29T22:24:27.771Z",
    "matches": [
+    {
+     "date": "2026-12-29T20:15Z",
+     "opponent": "Manchester City",
+     "home": true,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Sunderland",
@@ -9700,8 +9708,16 @@
   "382": {
    "name": "Manchester City",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T22:30:17.291Z",
+   "fetchedAt": "2026-12-29T22:24:27.351Z",
    "matches": [
+    {
+     "date": "2026-12-29T20:15Z",
+     "opponent": "Everton",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T20:00Z",
      "opponent": "Newcastle United",
@@ -23509,5 +23525,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-29T22:11:01.970Z"
+ "updatedAt": "2026-12-29T22:24:28.121Z"
 }
