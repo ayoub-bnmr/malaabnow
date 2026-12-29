@@ -1,5 +1,23 @@
 [
  {
+  "id": "hurriyet-tr-LAxltam8hhD5iXFr",
+  "feed": "hurriyet-tr",
+  "source": "Hürriyet",
+  "weight": 3,
+  "title": "Fenerbahçe'den Marco Asensio'ya ültimatom: 'Kalırsan sadece kupa maçlarında oynarsın!'",
+  "link": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-marco-asensioya-ultimatom-hazirligi-kalirsan-sadece-kupa-maclarinda-oynarsin-43430151",
+  "desc": "Ekim ayında ameliyat olan ve sahalara ne zaman döneceği belirsizliğini koruyan İspanyol on numara Marco Asensio'ya Fenerbahçe yönetiminin 'Kalırsan ligde lisansını askıya alırız, kupa maçlarında şans bulursun' mesajını vereceği öne sürüldü.",
+  "date": "2026-12-29T04:25:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "tr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "hespress-sport-hIjfniJpfdHtF97F",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -16901,24 +16919,6 @@
   "status": null
  },
  {
-  "id": "hespress-sport-pZmgfLBOciirUnn2",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "بهدفين مقابل هدف واحد .. أمل تزنيت يذيق الرجاء الرياضي مرارة الهزيمة",
-  "link": "https://www.hespress.com/%d8%a8%d9%87%d8%af%d9%81%d9%8a%d9%86-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d9%87%d8%af%d9%81-%d9%88%d8%a7%d8%ad%d8%af-%d8%a3%d9%85%d9%84-%d8%aa%d8%b2%d9%86%d9%8a%d8%aa-%d9%8a%d8%b0%d9%8a%d9%82-%d8%a7-1862491.html",
-  "desc": "سقط فريق الرجاء الرياضي في فخ الهزيمة أمام مضيفه اتحاد أمل تزنيت بنتيجة 2-1، اليوم الأحد، لحساب الجولة الـ12 من البطولة الاحترافية لكرة القدم، في مباراة كان فيها “الأخضر” السباق إلى التسجيل. وبدأ الرجاء المباراة بقوة، حيث افتتح يونس الدحماني التسجيل في الدقيقة الرابعة، بعد تمريرة من محمد بولكسوت، مانحا فريقه الأفضلية مبكرا. ولم يتأخر […] The post بهدفين مقابل هدف واحد .. أمل تزنيت يذيق الرجاء الري",
-  "date": "2026-12-27T18:09:36.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-UITMuhk3uhNC1P_9",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16926,7 +16926,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. B",
-  "date": "2026-12-29T04:22:15.000Z",
+  "date": "2026-12-29T04:39:43.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
