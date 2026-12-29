@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T21:42:57.036Z",
- "ok": 146,
- "bad": 21,
+ "at": "2026-12-29T21:53:37.132Z",
+ "ok": 153,
+ "bad": 22,
  "matches": {
   "401874777": {
    "ok": true,
@@ -371,6 +371,43 @@
    "problems": []
   },
   "401879666": {
+   "ok": true,
+   "problems": []
+  },
+  "401879667": {
+   "ok": true,
+   "problems": []
+  },
+  "401879668": {
+   "ok": true,
+   "problems": []
+  },
+  "401879669": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Melker Widell not in the Queens Park Rangers squad"
+    }
+   ]
+  },
+  "401879671": {
+   "ok": true,
+   "problems": []
+  },
+  "401879673": {
+   "ok": true,
+   "problems": []
+  },
+  "401879674": {
+   "ok": true,
+   "problems": []
+  },
+  "401879675": {
+   "ok": true,
+   "problems": []
+  },
+  "401879676": {
    "ok": true,
    "problems": []
   },
