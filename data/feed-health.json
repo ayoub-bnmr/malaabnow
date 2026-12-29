@@ -304,18 +304,18 @@
   "bbc-tennis": 25
  },
  "2026-12-29": {
+  "marca-es": 30,
+  "sofoot-fr": 30,
+  "md-es": 30,
   "marca": 24,
   "hurriyet-tr": 12,
-  "marca-es": 30,
   "maisfutebol-pt": 20,
-  "md-es": 30,
   "guardian": 25,
   "f365": 25,
   "rmc-fr": 30,
   "corrieresport-it": 30,
   "standard": 24,
   "sky": 4,
-  "sofoot-fr": 30,
   "bbc": 24,
   "sport1-de": 9,
   "ansa-it": 29,
@@ -333,6 +333,7 @@
   "f24-arabic-sport": 21,
   "sky-arabic-sport": 9,
   "gdn-cricket": 20,
+  "gdn-nba": 20,
   "bbc-rugby": 25,
   "gdn-rugby": 20,
   "bbc-cricket": 21,
@@ -345,7 +346,6 @@
   "bbc-basketball": 18,
   "gdn-boxing": 20,
   "gdn-athletics": 20,
-  "gdn-nba": 20,
   "bbc-tennis": 25
  }
 }
