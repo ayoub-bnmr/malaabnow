@@ -440,7 +440,7 @@
   "desc": "The couple and their two children celebrated Christmas in Monterrey, Nuevo León.",
   "date": "2026-12-28T22:51:16.000Z",
   "tr": {
-   "ar": null,
+   "ar": "سبب وفاة آنا غابرييلا كوينونيس: ماذا حدث لزوجة جوليان كوينونيس؟",
    "fr": "Cause du décès d'Ana Gabriela Quiñones : qu'est-il arrivé à l'épouse de Julián Quiñones ?"
   },
   "trDesc": {},
@@ -1659,7 +1659,9 @@
    "ar": null,
    "fr": "Liverpool et Chelsea ont les yeux rivés sur Carreras – Les rumeurs du mardi"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Chelsea et Liverpool s'intéressent au latéral gauche du Real Madrid, Alvaro Carreras, l'ailier de Manchester United, Amad Diallo, attire l'attention de l'AC Milan et de l'Atlético Madrid, et plus encore."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1954,9 +1956,11 @@
   "date": "2026-12-28T19:47:10.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le hat-trick de McParland aide Northampton à battre les Harlequins"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les Northampton Saints, champions de Premiership, ont résisté à des Harlequins déterminés pour remporter un match à 11 essais à l'Allianz Stadium."
+  },
   "sport": "rugby",
   "arNative": false,
   "nativeLang": null,
@@ -2029,7 +2033,7 @@
   "date": "2026-12-28T19:41:09.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rabiot n'est pas prêt pour son retour à Milan le 2 janvier"
   },
   "trDesc": {},
   "sport": null,
@@ -2050,7 +2054,7 @@
   "date": "2026-12-28T19:37:58.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "De Zerbi révèle sa décision concernant la vente de la star de Tottenham, estimée à 35 millions de livres sterling, à Manchester United, tandis que trois autres transferts en janvier sont écartés"
   },
   "trDesc": {},
   "sport": null,
@@ -2071,7 +2075,7 @@
   "date": "2026-12-28T19:36:13.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Liverpool a pris une décision de transfert majeure après le revirement inattendu de Manchester United"
   },
   "trDesc": {},
   "sport": null,
@@ -16912,7 +16916,7 @@
   "title": "Australia v New Zealand: third men’s Test, day four – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bo",
-  "date": "2026-12-29T01:34:40.000Z",
+  "date": "2026-12-29T01:39:07.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
