@@ -169,9 +169,9 @@
   "feed": "hespress-sport",
   "source": "هسبريس",
   "weight": 4,
-  "title": "أخوماش يؤكد الجاهزية البدنية والذهنية لخوض التحدي مع نادي فالنسيا",
+  "title": "أخوماش يتطلع إلى التألق مع فالنسيا",
   "link": "https://www.hespress.com/%d8%a3%d8%ae%d9%88%d9%85%d8%a7%d8%b4-%d9%8a%d8%a4%d9%83%d8%af-%d8%a7%d9%84%d8%ac%d8%a7%d9%87%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b0%d9%87%d9%86%d9%8a-1863900.html",
-  "desc": "أكد الدولي المغربي إلياس أخوماش استعداده التام لخوض تجربته الجديدة مع نادي فالنسيا الإسباني لكرة القدم، معربا عن سعادته بالانضمام إلى الفريق، ومؤكدا عزمه تقديم أقصى ما لديه لمساعدة النادي خلال المرحلة المقبلة. وقال أخوماش، في تصريح للموقع الرسمي لفالنسيا، إنه يشعر بسعادة كبيرة منذ وصوله إلى النادي، مضيفا: “أنا سعيد جدا، قضيت هنا 24 […] The post أخوماش يؤكد الجاهزية البدنية والذهنية لخوض التحدي مع ",
+  "desc": "أكد الدولي المغربي إلياس أخوماش استعداده التام لخوض تجربته الجديدة مع نادي فالنسيا الإسباني لكرة القدم، معربا عن سعادته بالانضمام إلى الفريق، ومؤكدا عزمه تقديم أقصى ما لديه لمساعدة النادي خلال المرحلة المقبلة. وقال أخوماش، في تصريح للموقع الرسمي لفالنسيا، إنه يشعر بسعادة كبيرة منذ وصوله إلى النادي، مضيفا: “أنا سعيد جدا، قضيت هنا 24 […] The post أخوماش يتطلع إلى التألق مع فالنسيا appeared first on ",
   "date": "2026-12-30T00:30:46.000Z",
   "tr": {},
   "trDesc": {},
@@ -655,7 +655,7 @@
   "desc": "",
   "date": "2026-12-29T23:07:21.000Z",
   "tr": {
-   "ar": null,
+   "ar": "صور آنا غابرييلا وخوليان كينونيس التي تأخذ معنى مختلفًا اليوم",
    "fr": "Les photos d'Ana Gabriela et de Julián Quiñones qui prennent aujourd'hui un sens différent"
   },
   "trDesc": {},
@@ -1153,7 +1153,9 @@
    "ar": null,
    "fr": "Marmoush marque, mais Tottenham est tenu en échec à domicile par Brighton"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Omar Marmoush répond aux récentes critiques de son entraîneur Roberto De Zerbi en marquant contre Tottenham, mais cela ne suffit pas pour remporter la victoire, car l'équipe à domicile fait match nul 1-1 contre Brighton en Premier League."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1592,7 +1594,7 @@
   "date": "2026-12-29T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles des Spurs : « Je n'ai jamais vu un arbitre participer à un schéma de jeu sur coup de pied arrêté ! » - Robertson"
   },
   "trDesc": {},
   "sport": null,
@@ -1613,7 +1615,7 @@
   "date": "2026-12-29T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles des Spurs : « Je n'ai jamais vu un arbitre participer à un schéma de jeu sur coup de pied arrêté ! » - Robertson"
   },
   "trDesc": {},
   "sport": null,
@@ -1634,7 +1636,7 @@
   "date": "2026-12-29T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le triplé de Moylan permet à Cardiff de s'imposer à Birmingham dans un match épique à sept buts"
   },
   "trDesc": {},
   "sport": null,
@@ -1655,7 +1657,7 @@
   "date": "2026-12-29T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Soucek propulse West Ham vers la victoire à Southampton"
   },
   "trDesc": {},
   "sport": null,
@@ -5899,7 +5901,9 @@
    "ar": null,
    "fr": "Arsenal doit faire appel au « talent exceptionnel » de Dowman - Arteta"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur d'Arsenal, Mikel Arteta, déclare que l'adolescent Max Dowman est un « talent exceptionnel » dont les Gunners « doivent se servir » dans leur quête pour conserver le titre de Premier League."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -16977,7 +16981,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T01:20:20.000Z",
+  "date": "2026-12-30T01:27:35.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
