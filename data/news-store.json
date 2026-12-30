@@ -1,5 +1,23 @@
 [
  {
+  "id": "maisfutebol-pt-HQzkGqYnG_19XjXs",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "«Falta maturidade a esta equipa do Sporting, não soubemos estar como devíamos»",
+  "link": "https://maisfutebol.iol.pt/sporting/benfica/falta-maturidade-a-esta-equipa-do-sporting-nao-soubemos-estar-como-deviamos",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b231a56d34e442fdd39f662/250\"/> Paulo Fonseca elogia os jogadores pela capacidade de lutar até ao fim e diz que mereciam mais, mas há falhas que custam caro",
+  "date": "2026-12-30T00:14:59.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "bbc-cKget3zgOLNhZSzn",
   "feed": "bbc",
   "source": "BBC Sport",
@@ -32,10 +50,12 @@
   "desc": "<ul><li><p>Clarets win at home in 2026 at final time of asking</p></li><li><p>Preston still bottom despite thrashing West Brom 6-0</p></li></ul><p>Max Alleyne ended <strong>Burnley</strong>’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat <strong>Lincoln</strong> 1-0.</p><p>The on-loan Manchester City defender, 21, scored his first ca",
   "date": "2026-12-29T23:53:50.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ملخص البطولة: بيرنلي المكون من 10 لاعبين ينهي انتظارًا دام 437 يومًا لتحقيق فوز في الدوري على أرضه",
    "fr": "Résumé du Championship : Burnley, réduit à 10 joueurs, met fin à une attente de 437 jours pour une victoire à domicile en championnat"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Les Clarets remportent une victoire à domicile en 2026 lors de leur dernière tentative</p></li><li><p>Preston est toujours dernier malgré sa victoire écrasante 6-0 sur West Brom</p></li></ul><p>Max Alleyne a mis fin à l'attente de 437&nbsp;jours de <strong>Burnley</strong> pour une victoire à domicile en championnat, alors que l'équipe a surmonté l'expulsion de son capitaine, Josh Cullen, pour battre <strong>Lincoln</strong> 1-0.</p><p>Le défenseur de Manchester City, âgé de 21&nbsp;ans et prêté au club, a marqué son premier but."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -312,7 +332,7 @@
   "date": "2026-12-29T23:12:26.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "« Passeports prêts pour Farke » : pourquoi les supporters de Leeds rêvent de l'Europe"
   },
   "trDesc": {},
   "sport": null,
@@ -351,7 +371,7 @@
   "date": "2026-12-29T23:09:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles d'Everton : Des joueurs « fiers » déterminés à redresser la barre, selon Moyes"
   },
   "trDesc": {},
   "sport": null,
@@ -390,7 +410,7 @@
   "date": "2026-12-29T23:07:39.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Manchester City s'en sort alors qu'Everton passe du tout au tout en trois jours"
   },
   "trDesc": {},
   "sport": null,
@@ -411,7 +431,7 @@
   "date": "2026-12-29T23:07:21.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Les photos d'Ana Gabriela et de Julián Quiñones qui prennent aujourd'hui un sens différent"
   },
   "trDesc": {},
   "sport": null,
@@ -4547,6 +4567,27 @@
   "nativeLang": null,
   "arOwnSport": true,
   "kind": null,
+  "status": null
+ },
+ {
+  "id": "bbc-LIfMq-3O3FOj4L51",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
+  "link": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+  "desc": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+  "date": "2026-12-29T17:30:56.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
   "status": null
  },
  {
@@ -16905,42 +16946,6 @@
   "status": null
  },
  {
-  "id": "almountakhab-MFd9WrBqdVVfb2K9",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "حكيمي: أهدي جائزة أفضل مدافع في العالم لعائلتي وزملائي في المنتخب وباريس سان جيرمان",
-  "link": "https://www.almountakhab.com/node/16234593",
-  "desc": "عبّر الدولي المغربي أشرف حكيمي عن سعادته الكبيرة بتتويجه بجائزة أفضل مدافع في العالم، خلال حفل جوائز «غلوب سوكر» بدبي، مؤكدا أن هذا التتويج يحمل بالنسبة إليه قيمة خاصة، لأنه يأتي بعد عام اختلطت فيه المشاعر وتعددت فيه المحطات والإنجازات.",
-  "date": "2026-12-28T18:10:11.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "hespress-sport-Pya-KxoMWYIBLum4",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "أندية تركية تراقب وضعية دياز مع الريال",
-  "link": "https://www.hespress.com/%d8%a3%d9%86%d8%af%d9%8a%d8%a9-%d8%aa%d8%b1%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d9%88%d8%b6%d8%b9%d9%8a%d8%a9-%d8%af%d9%8a%d8%a7%d8%b2-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d9%84-1863042.html",
-  "desc": "دخل الدولي المغربي إبراهيم دياز دائرة اهتمام ثلاثة من أبرز الأندية التركية، بعدما أبدت أندية بشكتاش وفنربخشة وغلطة سراي رغبتها في استغلال وضعيته داخل ريال مدريد، من أجل محاولة ضمه خلال فترة الانتقالات الشتوية المقبلة. وكشف موقع “أفريكا فوت” أن الأندية الثلاثة تتابع وضعية اللاعب المغربي عن كثب، في ظل عدم حصوله على فرص المشاركة […] The post أندية تركية تراقب وضعية دياز مع الريال appeared first on He",
-  "date": "2026-12-28T18:10:06.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16948,7 +16953,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T00:02:40.000Z",
+  "date": "2026-12-30T00:14:36.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
