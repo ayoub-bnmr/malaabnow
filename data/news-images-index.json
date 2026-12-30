@@ -110,6 +110,46 @@
   "pin": false
  },
  {
+  "id": "marca-es-EBVcNiydteafqqXX",
+  "title": "La primera prueba del Sevilla sin Agoumé",
+  "source": "Marca",
+  "date": "2026-12-30T12:53:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-EYc1adIOLooIVjmd",
+  "title": "\"Le PSG s'apprête à passer aux choses sérieuses\": la presse italienne s'emballe sur le possible transfert de Kenan Yildiz à Paris",
+  "source": "RMC Sport",
+  "date": "2026-12-30T12:51:29.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-PWti9fi0O4QDWa_M",
+  "title": "El Málaga también señala la puerta a Aznou",
+  "source": "Marca",
+  "date": "2026-12-30T12:51:29.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-_b5PNid59gwb6cCz",
+  "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
+  "source": "The Standard",
+  "date": "2026-12-30T12:47:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-fYmKlHBE-PwyCjJK",
+  "title": "André in Italia: viste mediche a Roma e poi la firma con il Napoli",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-30T12:42:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "football-italia-RDQLTVkQQXrGoC2j",
   "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
   "source": "Football Italia",
@@ -183,7 +223,7 @@
  },
  {
   "id": "rmc-fr-FvoPpgYTYd8yn72z",
-  "title": "Diógenes, le gardien de Santos porté disparu, a été retrouvé mort",
+  "title": "Diógenes, le gardien de Santos porté disparu, a été retrouvé mort après un terrible accident de bateau",
   "source": "RMC Sport",
   "date": "2026-12-30T12:33:52.000Z",
   "images": {},
@@ -402,14 +442,6 @@
   "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
   "source": "Football Italia",
   "date": "2026-12-30T11:59:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-_b5PNid59gwb6cCz",
-  "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
-  "source": "The Standard",
-  "date": "2026-12-30T11:58:43.000Z",
   "images": {},
   "pin": false
  },
@@ -639,7 +671,7 @@
  },
  {
   "id": "marca-es-6BDckO33SluprnkW",
-  "title": "El Papu Gómez avisa sobre Nico Paz y el debate del heredero de Messi : “Es una palabra muy fuerte\"",
+  "title": "El Papu Gómez avisa sobre Nico Paz y el debate del heredero de Messi: “Es una palabra muy fuerte\"",
   "source": "Marca",
   "date": "2026-12-30T11:21:42.000Z",
   "images": {},
@@ -1775,7 +1807,7 @@
  },
  {
   "id": "guardian-NIj4cVLAALiCqLtW",
-  "title": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
+  "title": "Santos goalkeeper Diógenes found dead after boat accident at Brazilian resort",
   "source": "The Guardian",
   "date": "2026-12-30T08:32:24.000Z",
   "images": {},
@@ -1815,7 +1847,7 @@
  },
  {
   "id": "corrieresport-it-XpvVyrPjs__R7XXU",
-  "title": "Dramma Santos, Neymar supporta i soccorsi in elicottero: disperso Diogenes Vinicius in mare. Morti la madre e il figlio piccolo",
+  "title": "Dramma Santos: trovato morto Diogenes Vinicius. Nell'incidente in mare deceduti anche madre e figlio piccolo",
   "source": "Corriere dello Sport",
   "date": "2026-12-30T08:27:19.000Z",
   "images": {},
@@ -7278,38 +7310,6 @@
   "pin": false
  },
  {
-  "id": "standard-iaA3Jx3y1r4Idspi",
-  "title": "‘Let’s see’: Cristiano Ronaldo addresses full retirement request as he targets 1000th career goal",
-  "source": "The Standard",
-  "date": "2026-12-29T09:46:51.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "football-italia-y53f7RB2RhqWGDb4",
-  "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
-  "source": "Football Italia",
-  "date": "2026-12-29T09:46:43.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "f365-LXGOTHw-SQ5xf1-x",
-  "title": "The 11 Man Utd transfers ‘as bad as £150m for Sancho and Antony’ revealed as Mainoo ‘abuse’ condemned",
-  "source": "Football365",
-  "date": "2026-12-29T09:46:40.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-ylNYBWou1GvEFh3z",
-  "title": "مدرب فروزينوني يكشف خطة إنقاذ غجيميس من الضياع!",
-  "source": "النهار",
-  "date": "2026-12-29T09:43:24.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-eHnpdRRlQKKfuKC1",
   "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
   "source": "The Guardian",
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "almountakhab-kXInNcRD13OzrB7g",
+  "title": "من أجل البحث عن الرسمية.. خالد بابا يغادر المغرب الفاسي",
+  "source": "المنتخب",
+  "date": "2026-12-30T12:47:47.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-u2XdOFeOfwtzo3jU",
   "title": "الجامعة تكشف عن شروط نيل رخص التدريب ودبلومات التحليل بالفيديو",
   "source": "المنتخب",
@@ -10034,14 +10042,6 @@
   "title": "رئيس بوطافوغو يتمسك بحكيم زياش رغم الهبوط وضائقة النادي المالية",
   "source": "المنتخب",
   "date": "2026-12-29T17:34:50.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-wd9AckyIfBjWlFlx",
-  "title": "الدار البيضاء تتأخر في التصنيف الرياضي",
-  "source": "هسبريس",
-  "date": "2026-12-29T17:31:16.000Z",
   "images": {},
   "pin": false
  },
