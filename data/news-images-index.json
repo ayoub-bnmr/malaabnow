@@ -113,7 +113,23 @@
   "id": "rmc-fr-KUZqFIuWE_veJkDw",
   "title": "DIRECT. Manchester United-Sunderland: malgré une ouverture du score express, les Red Devils ne sont pas à l'abri",
   "source": "RMC Sport",
-  "date": "2026-12-30T20:34:32.000Z",
+  "date": "2026-12-30T20:44:08.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-C_QohmvZUAuHfnpB",
+  "title": "Aston Villa v Liverpool: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-30T20:34:18.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-qWhl-it8BzvtEi-c",
+  "title": "Fulham-Arsenal : Triste série pour la défense des Gunners",
+  "source": "So Foot",
+  "date": "2026-12-30T20:34:04.000Z",
   "images": {},
   "pin": false
  },
@@ -134,10 +150,26 @@
   "pin": false
  },
  {
+  "id": "guardian-aGQ6MCTW_o6BElNw",
+  "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+  "source": "The Guardian",
+  "date": "2026-12-30T20:33:09.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "standard-zdPWL7qLT9CwN7Yp",
   "title": "Who is Chizaram Ezenwata? Chelsea starlet gets nod over Joao Pedro vs Ipswich",
   "source": "The Standard",
   "date": "2026-12-30T20:31:26.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-zXXCLoohhN_atUOL",
+  "title": "مدرب بورطو يشيد بمسيرة بلحيان ولازيو",
+  "source": "المنتخب",
+  "date": "2026-12-30T20:29:06.000Z",
   "images": {},
   "pin": false
  },
@@ -166,18 +198,10 @@
   "pin": false
  },
  {
-  "id": "guardian-C_QohmvZUAuHfnpB",
-  "title": "Aston Villa v Liverpool: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-30T20:19:14.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "guardian-aGQ6MCTW_o6BElNw",
-  "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-  "source": "The Guardian",
-  "date": "2026-12-30T20:18:33.000Z",
+  "id": "hespress-sport-WZVrKvuhAi9G9qdU",
+  "title": "الوداد يفوز على الجيش في الدار البيضاء",
+  "source": "هسبريس",
+  "date": "2026-12-30T20:18:03.000Z",
   "images": {},
   "pin": false
  },
@@ -655,7 +679,7 @@
  },
  {
   "id": "sky-Ccl9ylk1H8pvRwnt",
-  "title": "Aston Villa vs Liverpool LIVE!",
+  "title": "McGinn doubles Villa's lead over Liverpool from the spot LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-30T18:45:00.000Z",
   "images": {},
@@ -879,7 +903,7 @@
  },
  {
   "id": "sky-R66-z_KldyDrCJF-",
-  "title": "Barnes at double for dominant Newcastle against Forest LIVE!",
+  "title": "Delap pulls one back for Forest at Newcastle LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-30T18:16:00.000Z",
   "images": {},
@@ -999,7 +1023,7 @@
  },
  {
   "id": "sky-2-RWF7Gi-FGtbv1m",
-  "title": "Palmer misses big early chance for Chelsea at Ipswich LIVE!",
+  "title": "Palmer, Rogers miss chances for Chelsea at Ipswich LIVE!",
   "source": "Sky Sports",
   "date": "2026-12-30T18:00:00.000Z",
   "images": {},
@@ -7282,30 +7306,6 @@
   "title": "Official: Fiorentina hire Antonello as new CEO from January 4",
   "source": "Football Italia",
   "date": "2026-12-29T17:06:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-jdjUPnIxdgFAdfQS",
-  "title": "Djylian N’Guessan va quitter Brest plus tôt que prévu pour rejoindre Liverpool",
-  "source": "So Foot",
-  "date": "2026-12-29T17:04:10.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-0NdTJ1x_PsQDlQNA",
-  "title": "Paolo Maldini incluye en su once histórico a cuatro cracks del Barça",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-29T17:03:56.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-Z2wcMjt8Xh2uBCkW",
-  "title": "Antonello è il nuovo Ceo della Fiorentina: il comunicato ufficiale",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-29T17:01:09.000Z",
   "images": {},
   "pin": false
  },
