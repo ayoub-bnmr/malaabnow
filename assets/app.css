@@ -228,8 +228,8 @@ ol.lessons { padding-inline-start: 22px; }
 .ad.ad-hilltopads{display:flex;justify-content:center;margin:20px auto;max-width:320px}
 /* the native widget lays its captions out as normal text; the iframe rule above
    sets .adw line-height:0, which stacked the captions on top of the pictures. */
-.ad.adsterra-native{margin:18px auto}
-.ad.adsterra-native .adw{line-height:1.3}
+.ad.ad-adsterra-native{margin:18px auto}
+.ad.ad-adsterra-native .adw{line-height:1.3}
 .ad.ad-hilltopads .adw{width:300px;min-height:250px}
 .ad iframe.adw{border:0;margin:0 auto;max-width:100%;display:block}
 
