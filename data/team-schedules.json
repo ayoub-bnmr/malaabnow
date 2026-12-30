@@ -9161,8 +9161,16 @@
   "363": {
    "name": "Chelsea",
    "league": "eng.1",
-   "fetchedAt": "2026-12-27T16:08:07.659Z",
+   "fetchedAt": "2026-12-30T22:18:48.947Z",
    "matches": [
+    {
+     "date": "2026-12-27T14:00Z",
+     "opponent": "Coventry City",
+     "home": false,
+     "gf": 3,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-21T20:00Z",
      "opponent": "Aston Villa",
@@ -10035,8 +10043,24 @@
   "373": {
    "name": "Ipswich Town",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T17:07:48.208Z",
+   "fetchedAt": "2026-12-30T22:18:49.425Z",
    "matches": [
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponent": "Chelsea",
+     "home": true,
+     "gf": 0,
+     "ga": 4,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Brentford",
+     "home": true,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-20T14:00Z",
      "opponent": "Brighton & Hove Albion",
@@ -24058,5 +24082,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T22:08:31.164Z"
+ "updatedAt": "2026-12-30T22:18:49.776Z"
 }
