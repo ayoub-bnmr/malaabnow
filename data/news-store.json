@@ -1,5 +1,44 @@
 [
  {
+  "id": "maisfutebol-pt-VjpRditN4N4kQY5E",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "De saída do Sporting? Jesse Derry despede-se de 2026 com um coração... azul",
+  "link": "https://maisfutebol.iol.pt/sporting/jesse-derry/de-saida-do-sporting-jesse-derry-despede-se-de-2026-com-um-coracao-azul",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6a651ac2d34e511da0b2fc56/250\"/> Extremo Inglês, emprestado pelo Chelsea aos leões, soma apenas 165 minutos na temporada",
+  "date": "2026-12-30T23:46:35.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "bbc-pVJEzT_jnQOhO9Ew",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+  "desc": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+  "date": "2026-12-30T23:45:38.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-mq0hDB7lGUT8ZlHH",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -906,7 +945,7 @@
   "weight": 4,
   "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
   "link": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-  "desc": "<p>On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the other end of that seesawing contest at Anfield but this time he was able to celebrate as Chiesa scored with his first touch to cap a wild comeback, sparked by the first-hal",
+  "desc": "<p>On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that August night</a>. Andoni Iraola was on the losing end of that seesawing contest at Anfield but this ti",
   "date": "2026-12-30T22:25:11.000Z",
   "tr": {
    "ar": null,
@@ -917,7 +956,7 @@
   "arNative": false,
   "nativeLang": null,
   "arOwnSport": false,
-  "kind": "general",
+  "kind": "player",
   "status": null
  },
  {
@@ -945,7 +984,7 @@
   "weight": 4,
   "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
   "link": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-  "desc": "<p>Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they end 2026 bottom of the Premier League.</p><p>Ten days, and two games beyond the axing of Gary O’Neil, the managerial vacancy remains unfilled. After Anthony Barry turned down the opportuni",
+  "desc": "<p>Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League.</p><p>Ten days – and two league matches – after the <a href=\"https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager\"",
   "date": "2026-12-30T22:23:23.000Z",
   "tr": {
    "ar": null,
@@ -1461,7 +1500,7 @@
   "weight": 4,
   "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
   "link": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-  "desc": "<p>Frank Lampard bemoaned VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to <a href=\"https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live?page=with%3Ablock-6b3577d08f08571f4744d81a#block-6b3577d08f08571f4744d81a\">continue their surge towards European qualification</a>.</p><p>",
+  "desc": "<p>Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification.</p><p>The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh Smith, was sent to the monitor. Thiago fired Brentford back into the lea",
   "date": "2026-12-30T21:58:37.000Z",
   "tr": {
    "ar": null,
@@ -1602,7 +1641,7 @@
   "weight": 4,
   "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
   "link": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
-  "desc": "<p>Weather reports warned of impending snow and ice in the north east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late.</p><p>Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underestimated Forest’s resilience and rather fell apart after Oliver Glasner’s",
+  "desc": "<p>Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late.</p><p>Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underestimated Forest’s resilience and rather fell apart after Oliver Glasner’s",
   "date": "2026-12-30T21:48:05.000Z",
   "tr": {
    "ar": null,
@@ -16994,42 +17033,6 @@
   "status": null
  },
  {
-  "id": "md-es-3DgwywKMmPE8A9Rk",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
-  "link": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261229/1004268065/oficial-ilias-akhomach-llega-valencia-cedido-compra-obligatoria.html",
-  "desc": "El primer fichaje de <b>Braulio Vázquez</b> ya es una realidad. El <b>Valencia </b>ha alcanzado un acuerdo con el Villarreal para la incorporación del extremo hispano-marroquí <b>Ilias Akhomach</b>, que <b>llega cedido con compra obligatoria hasta 2031 al final de la temporada</b> y se convierte en el primer fichaje valencianista en el mercado de invierno.",
-  "date": "2026-12-29T20:14:40.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "maisfutebol-pt-KPphXRMraHi-VFU9",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Benfica vai com a equipa esperada, Sporting surpreende (onzes do dérbi)",
-  "link": "https://maisfutebol.iol.pt/benfica/sporting/benfica-vai-com-a-equipa-esperada-sporting-surpreende-onzes-do-derbi",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b326f47d34e442fdd3a0062/250\"/> Eduardo Felicíssimo e Issa Doumbia são titulares na formação leonina",
-  "date": "2026-12-29T20:14:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "bbc-tennis-hq285nWOHAB_v5T2",
   "feed": "bbc-tennis",
   "source": "BBC Sport",
@@ -22466,6 +22469,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-aHYacdGPhSJRTfx7",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "بكراوي يهز الشباك بدوري البرتغال",
+  "link": "https://www.hespress.com/%d8%a8%d9%83%d8%b1%d8%a7%d9%88%d9%8a-%d9%8a%d9%87%d8%b2-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%83-%d8%a8%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d8%ba%d8%a7%d9%84-1864511.html",
+  "desc": "واصل الدولي المغربي يانيس بكراوي تألقه في الدوري البرتغالي، بعدما سجل هدف إستوريل برايا في التعادل أمام ضيفه ألفيركا بحصة 1-1، مساء اليوم الأربعاء، ضمن الجولة السادسة عشرة. وافتتح بكراوي التسجيل في الدقيقة الثالثة، محرزا هدفه الخامس في الدوري هذا الموسم، قبل أن يدرك ألفيركا التعادل في الدقيقة 60 من عمر المباراة. وبهذه النتيجة، رفع […] The post بكراوي يهز الشباك بدوري البرتغال appeared first on Hes",
+  "date": "2026-12-30T23:43:10.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "almountakhab-Klg1Zy69iBUv7iR8",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -23164,24 +23185,6 @@
   "arNative": true,
   "nativeLang": null,
   "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "cnn-arabic-sport-cf2jRZox4HBKbOcZ",
-  "feed": "cnn-arabic-sport",
-  "source": "CNN عربية",
-  "weight": 4,
-  "title": "\"لا أفكر بطريقتكم\".. ما السؤال الذي أغضب مدرب النصر في مؤتمر صحفي قبل مواجهة الهلال؟",
-  "link": "https://arabic.cnn.com/sport/article/2026/12/30/ange-postecoglou-al-nassr-al-hilal-match",
-  "desc": "تحدث إنجي بوستيكوغلو، المدير الفني للنصر، لوسائل الإعلام في مؤتمر صحفي يسبق مواجهة الهلال، المقررة على أرض ملعب الأول بارك، الجمعة المقبل، ضمن منافسات الجولة الـ17 من الدوري السعودي للمحترفين.",
-  "date": "2026-12-30T13:42:25.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": false,
   "kind": null,
   "status": null
  },
