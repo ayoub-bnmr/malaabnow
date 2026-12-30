@@ -1,7 +1,8 @@
 {
  "UCpcTrCXblq78GZrTUTLWeBw": {
-  "at": 1798598731518,
-  "state": "off"
+  "at": 1798600606316,
+  "state": "error",
+  "code": 429
  },
  "UC61AhoFr12rhaz4D_XjDYjQ": {
   "at": 1798599338115,
@@ -12,15 +13,17 @@
   "state": "off"
  },
  "UCtInrnU3QbWqFGsdKT1GZtg": {
-  "at": 1798598731518,
-  "state": "off"
+  "at": 1798600606316,
+  "state": "error",
+  "code": 429
  },
  "UCNMg6XDhRZI2QzL4pWOvP_w": {
-  "at": 1798598731518,
-  "state": "off"
+  "at": 1798600606316,
+  "state": "error",
+  "code": 429
  },
  "__quota": {
   "day": "2026-12-30",
-  "units": 3200
+  "units": 3500
  }
 }
