@@ -238,6 +238,16 @@ function alternates(relPathFor, codes) {
 // site with. Empty means no AdSense on this build, which is the default.
 const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || '';
 
+// The native unit sits in the middle of the page content: after the second block
+// when there is one, after the only block on a short page, at the end otherwise.
+function withNative(body, unit) {
+  if (!unit) return body;
+  const marks = [];
+  let i = body.indexOf('</section>');
+  while (i >= 0 && marks.length < 2) { marks.push(i + '</section>'.length); i = body.indexOf('</section>', i + 1); }
+  const at = marks.length ? marks[marks.length - 1] : body.length;
+  return body.slice(0, at) + unit + body.slice(at);
+}
 function layout({ lang, title, desc, canonical, altFor, altCodes, body, jsonld = [], active = '', bodyClass = '', extraHead = '', ogImage = '/assets/og.png' }) {
   const L = LANGS.find((x) => x.code === lang) || LANGS[0];
   const dir = L.dir;
@@ -302,7 +312,7 @@ ${POPADS}
   <div class="wrap langs" aria-label="${esc(t(lang, 'langSwitch'))}">${langLinks}</div>
 </header>
 <main id="main" class="wrap">
-${body}
+${withNative(body, adSlot(lang, 'native'))}
 ${adSlot(lang, 'hilltop')}
 </main>
 <footer class="site">

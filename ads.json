@@ -30,6 +30,12 @@
       "height": 250,
       "note": "Second network, added on main's request 30 Dec 2026. One unit per page, inserted directly (no wrapper iframe), placed under the page content - below the league table where there is one - never above the Adsterra unit.",
       "snippet": "<script>\n(function(dacih){\nvar d = document,\n    s = d.createElement('script'),\n    l = d.currentScript || d.scripts[d.scripts.length - 1];\ns.settings = dacih || {};\ns.src = \"//burdensome-border.com/bdXDVss/d.GGlR0uY/WKcr/heImZ9ouvZPUdlTkdP_Tdcj4WMdDJMBw_NYjLUTtkNPzyg/wwM/zDAI2kODQK\";\ns.async = true;\ns.referrerPolicy = 'no-referrer-when-downgrade';\nl.parentNode.insertBefore(s, l);\n})({})\n</script>"
+    },
+    "native": {
+      "network": "adsterra-native",
+      "zone": "60859f9eec4a3b94f187f1e2bfb1e061",
+      "note": "Adsterra Native Banner, added on main's request 30 Dec 2026. One placement per page, third location: in the middle of the content (after the second block, or after the only block on a short page). Inserted exactly as the panel gives it: the script first, then the container div with the id. No wrapper iframe.",
+      "snippet": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/60859f9eec4a3b94f187f1e2bfb1e061\"></script>\n<div id=\"container-60859f9eec4a3b94f187f1e2bfb1e061\"></div>"
     }
   },
   "history": [
@@ -95,6 +101,12 @@
       "zone": "7803065",
       "role": "in-page 300x250 under the page content, direct script, one unit per page",
       "installed": "2026-12-30T08:54Z",
+      "state": "on"
+    },
+    "adsterra-native": {
+      "zone": "60859f9eec4a3b94f187f1e2bfb1e061",
+      "role": "native banner, mid-content, one per page",
+      "installed": "2026-12-30T13:33Z",
       "state": "on"
     }
   }
