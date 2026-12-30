@@ -110,6 +110,54 @@
   "pin": false
  },
  {
+  "id": "standard-_b5PNid59gwb6cCz",
+  "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Chelsea bids; Liverpool done deal; Man Utd latest",
+  "source": "The Standard",
+  "date": "2026-12-30T13:42:11.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365--d6H06J6z7JkfYbO",
+  "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
+  "source": "Football365",
+  "date": "2026-12-30T13:38:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-SOjMCDgHfWm98ZR8",
+  "title": "Benfica-Sporting: PSP conclui operação de segurança com quatro detenções",
+  "source": "Maisfutebol",
+  "date": "2026-12-30T13:37:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-hKf8yue2if3AOPse",
+  "title": "Diogenes: Santos goalkeeper killed in speedboat accident",
+  "source": "The Standard",
+  "date": "2026-12-30T13:36:08.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-XhCDnAfsSwLkjkvn",
+  "title": "Neymar",
+  "source": "RMC Sport",
+  "date": "2026-12-30T13:35:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-RyFi8C1ZnK3EyM69",
+  "title": "Santos décrète un \"deuil de trois jours\" après la mort de son gardien Diógenes à 25 ans",
+  "source": "RMC Sport",
+  "date": "2026-12-30T13:35:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-XVxCCymFH73VFuMW",
   "title": "Aguirre: \"Es una semana clave para nuestro futuro y creo que el equipo es consciente\"",
   "source": "Marca",
@@ -351,7 +399,7 @@
  },
  {
   "id": "guardian-NIj4cVLAALiCqLtW",
-  "title": "Santos goalkeeper Diógenes found dead after boat accident at Brazilian resort",
+  "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
   "source": "The Guardian",
   "date": "2026-12-30T12:51:40.000Z",
   "images": {},
@@ -410,14 +458,6 @@
   "title": "Encuentran el cuerpo sin vida de Diógenes, portero de Santos",
   "source": "Mundo Deportivo",
   "date": "2026-12-30T12:47:40.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-_b5PNid59gwb6cCz",
-  "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
-  "source": "The Standard",
-  "date": "2026-12-30T12:47:32.000Z",
   "images": {},
   "pin": false
  },
@@ -2522,14 +2562,6 @@
   "title": "Da Hermoso a Ndicka fino a Koné: la lista di Gasperini con i giocatori della Roma da salvare",
   "source": "Corriere dello Sport",
   "date": "2026-12-30T06:40:50.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-XhCDnAfsSwLkjkvn",
-  "title": "Neymar",
-  "source": "RMC Sport",
-  "date": "2026-12-30T06:27:42.000Z",
   "images": {},
   "pin": false
  },
@@ -7278,38 +7310,6 @@
   "pin": false
  },
  {
-  "id": "bbc-rugby-QwW_X3E3VRdphqTG",
-  "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
-  "source": "BBC Sport",
-  "date": "2026-12-29T10:34:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-rugby-cfHyBd_uY7dL_ljm",
-  "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
-  "source": "BBC Sport",
-  "date": "2026-12-29T10:34:07.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-go8OXpBN9pcEJjyL",
-  "title": "Los dos extremos del Atlético en el mercado en 2026: Pubill se dispara y Cuti se desploma",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-29T10:33:13.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-wdWCbKa5vNJcH73P",
-  "title": "Le gardien de Manchester City Gianluigi Donnarumma pisté par l’Inter Milan",
-  "source": "So Foot",
-  "date": "2026-12-29T10:32:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-rugby-bS5fhjh5X0InIXNZ",
   "title": "Ulster's Henderson feels hip issues are behind him",
   "source": "BBC Sport",
@@ -9726,6 +9726,22 @@
   "pin": false
  },
  {
+  "id": "cnn-arabic-sport-cf2jRZox4HBKbOcZ",
+  "title": "\"لا أفكر بطريقتكم\".. ما السؤال الذي أغضب مدرب النصر في مؤتمر صحفي قبل مواجهة الهلال؟",
+  "source": "CNN عربية",
+  "date": "2026-12-30T13:42:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "almountakhab-j7c2cOOtCa4HxtuN",
+  "title": "البارصا يتابع عن كثب وضع بونيدا باياكس",
+  "source": "المنتخب",
+  "date": "2026-12-30T13:36:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-_HQ1VPXf454fOmex",
   "title": "سامي أوعيسى يعلق حسم هويته الدولية: الأولوية الآن للتعافي",
   "source": "المنتخب",
@@ -10026,22 +10042,6 @@
   "title": "بلاتر يتهم ريال مدريد بابتزاز «الفيفا» حول نهائي مونديال 2030",
   "source": "المنتخب",
   "date": "2026-12-29T18:28:55.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-iLii_YdPme7fu9-z",
-  "title": "كواليس تألق ياسر الزابيري في \"الليغا",
-  "source": "هسبريس",
-  "date": "2026-12-29T18:27:07.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-CRjO9Q9XSVJCxDRQ",
-  "title": "مدافع السنغال يعيد فتح جرح نهائي \"الكان\"",
-  "source": "المنتخب",
-  "date": "2026-12-29T18:12:30.000Z",
   "images": {},
   "pin": false
  },
