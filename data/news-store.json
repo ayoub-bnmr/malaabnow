@@ -1,5 +1,23 @@
 [
  {
+  "id": "md-es-0TkcFJvN3kQh7opR",
+  "feed": "md-es",
+  "source": "Mundo Deportivo",
+  "weight": 3,
+  "title": "Goleada amplia de Laporta en las elecciones del 15-M",
+  "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268059/goleada-amplia-laporta-elecciones-15-m.html",
+  "desc": "<b>Joan Laporta</b> fue reelegido presidente del FC Barcelona el pasado 15 de marzo, tras imponerse con el 68,18% de los votos a <b>Víctor Font</b>, único candidato además de <b>Laporta </b>en pasar el corte de las firmas, que obtuvo el 29.78%. 32.934 socios votaron a favor de Laporta, dándole así el mandado de culminar el proyecto de club iniciado en 2021, con la remodelación del Spotify Camp Nou",
+  "date": "2026-12-30T01:35:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-CQeZ6mz9UMwbRqI7",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -16955,24 +16973,6 @@
   "nativeLang": null,
   "arOwnSport": true,
   "kind": null,
-  "status": null
- },
- {
-  "id": "md-es-a0Sffpd_eClH0Com",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Ilyes Hamache ya es del Villarreal",
-  "link": "https://www.mundodeportivo.com/futbol/villarreal/20261228/1004267649/ilyes-hamache-villarreal.html",
-  "desc": "El <b>Villarreal </b>ha alcanzado un acuerdo con el <b>SC Cambuur</b> neerlandés para el traspaso del extremo franco-argelino <b>Ilyes Hamache</b>, que firma con el club castellonense por cinco temporadas y media, hasta junio de 2032, según anunció la entidad villarrealense.",
-  "date": "2026-12-28T18:39:32.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
   "status": null
  },
  {
