@@ -151,30 +151,27 @@ if (process.env.ADS_OFF === '1' || fs.existsSync(path.join(ROOT, 'ads-off.flag')
 let POPADS = '';
 try { POPADS = fs.readFileSync(path.join(ROOT, 'content/popads.html'), 'utf8').trim(); } catch {}
 
-// Each unit runs inside its own frame. A third-party ad script that stalls or is
-// blocked must never stop the page from parsing: an inline <script src> above the
-// content froze everything below it in webviews (Facebook's in-app browser). The
-// unit markup itself is unchanged - only the document it executes in - so a
-// document-write unit still writes into its own frame instead of ours.
+// Adsterra's own code, inserted directly. Their support told main on 30 Dec 2026
+// that running their unit inside our own iframe breaks their rules and puts the
+// account at risk, so the page no longer frames it: the atOptions block and
+// invoke.js execute in the page and Adsterra's script creates the frame itself.
+// One unit per page, sized once while the page parses (728x90 on wide screens,
+// 320x50 on phones) from the responsive table in ads.json.
 const escAttr = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-function framedAd(html) {
-  const w = (html.match(/'width'\s*:\s*(\d+)/) || [])[1] || 300;
-  const h = (html.match(/'height'\s*:\s*(\d+)/) || [])[1] || 250;
-  const cls = (html.match(/<div class="(adw[^"]*)"/) || [])[1] || 'adw';
-  const inner = html
-    .replace(/^\s*<div class="adw[^"]*">/, '')
-    .replace(/<\/div>\s*$/, '');
-  const doc = `<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style>${inner}`;
-  return `<iframe class="${escAttr(cls)}" title="advertisement" width="${w}" height="${h}" scrolling="no" frameborder="0" style="max-width:100%;border:0" srcdoc="${escAttr(doc)}"></iframe>`;
-}
+const SCRIPT_OPEN = '<' + 'script>';
+const SCRIPT_CLOSE = '<' + '/script>';
 function adSlot(lang, name) {
-  let cfg = ADS.enabled ? ADS.slots?.[name] : null;
+  const cfg = ADS.enabled ? ADS.slots?.[name] : null;
   if (!cfg) return '';
-  if (!Array.isArray(cfg) && typeof cfg === 'object') cfg = cfg[lang] || cfg.default || null;
-  if (!cfg) return '';
-  const units = (Array.isArray(cfg) ? cfg : [String(cfg)]).filter(Boolean);
-  const framed = units.map((u) => (/atOptions/.test(u) ? framedAd(u) : u));
-  return `<aside class="ad" aria-label="advertisement">${framed.join('\n')}</aside>`;
+  const units = (Array.isArray(cfg) ? cfg : cfg.responsive || []).filter(Boolean);
+  if (!units.length) return '';
+  const table = JSON.stringify(units.map((u) => ({ min: u.min_viewport ?? 0, key: u.key, width: u.width, height: u.height })));
+  const body =
+    `(function(){var t=${table},w=window.innerWidth||document.documentElement.clientWidth||1024,u=t[0];` +
+    `for(var i=0;i<t.length;i++){if(w>=t[i].min)u=t[i];}` +
+    `atOptions={'key':u.key,'format':'iframe','height':u.height,'width':u.width,'params':{}};` +
+    `document.write('<scr'+'ipt type="text/javascript" src="https://www.highperformanceformat.com/'+u.key+'/invoke.js"><'+'/scr'+'ipt>');})();`;
+  return `<aside class="ad" aria-label="advertisement"><div class="adw" data-slot="${escAttr(name)}">${SCRIPT_OPEN}${body}${SCRIPT_CLOSE}</div></aside>`;
 }
 
 // ---------------- urls ----------------
@@ -275,7 +272,7 @@ ${altFor ? alternates(altFor, altCodes) : ''}
 ${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : ''}
 ${hasNews(lang) ? `<link rel="alternate" type="application/rss+xml" title="${BRAND} ${esc(t(lang, 'news'))}" href="${SITE}${P(`/${lang}/rss.xml`)}">` : ''}
 <link rel="stylesheet" href="${BASE}/assets/app.css${ASSET_V}">
-<style>.two{display:grid;grid-template-columns:minmax(0,1fr)}.two>*{min-width:0}@media(min-width:760px){.two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}body{overflow-wrap:break-word}.ad iframe{max-width:100%;border:0}.ad iframe.ad-728{display:none}@media(min-width:760px){.ad iframe.ad-728{display:block}.ad iframe.ad-320{display:none}}</style>
+<style>.two{display:grid;grid-template-columns:minmax(0,1fr)}.two>*{min-width:0}@media(min-width:760px){.two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}body{overflow-wrap:break-word}.ad iframe,.ad .adw iframe{max-width:100%;border:0;margin:0 auto;display:block}</style>
 ${ADSENSE_CLIENT ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escAttr(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>` : ''}
 ${extraHead}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}

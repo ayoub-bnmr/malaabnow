@@ -4,10 +4,25 @@
   "policy": "Switched on and kept on by the owner's direct order of 27 December 2026 15:07Z, relayed verbatim: 'امرهم باش عمرهم يحيدو الاعلانات نهائيا' - never remove the ads again, even if a served creative is not to his taste. The same day the owner deleted the halal rule that excluded alcohol and gambling from his rules file (rule 67 removed, commit 51410d19cb34edaec2a3865eee9b006b004d2519; rule 67 is now about PayPal and the bank account), so a gambling or gaming creative is no longer a reason to switch the site off. What stays: the site carries no match stream, no mirror, no embed of a pirate feed and no 'watch here' link, ever. In-page banners only (728x90, 320x50); popunder, social bar, smartlink and adult stay off at unit level.",
   "review_log": "data/ad-review.jsonl",
   "slots": {
-    "top": [
-      "<div class=\"adw ad-728\"><script>atOptions={'key':'12f88a0e06facee5999c736a1d1bcb18','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script></div>",
-      "<div class=\"adw ad-320\"><script>atOptions={'key':'4305c3892e32d455a0583b0ced22617d','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/4305c3892e32d455a0583b0ced22617d\"></script></div>"
-    ]
+    "top": {
+      "network": "adsterra",
+      "format": "iframe",
+      "note": "One unit per page, inserted directly. Adsterra told main on 30 Dec 2026 that wrapping their code in our own iframe breaks their rules and puts the account at risk, so the page no longer frames it: the atOptions block and invoke.js run in the page and Adsterra's own script creates the frame. The size is chosen once, while the page parses: 728x90 on wide screens, 320x50 on phones.",
+      "responsive": [
+        {
+          "min_viewport": 0,
+          "key": "4305c3892e32d455a0583b0ced22617d",
+          "width": 320,
+          "height": 50
+        },
+        {
+          "min_viewport": 768,
+          "key": "12f88a0e06facee5999c736a1d1bcb18",
+          "width": 728,
+          "height": 90
+        }
+      ]
+    }
   },
   "history": [
     {
@@ -55,8 +70,9 @@
   ],
   "networks": {
     "adsterra": {
-      "role": "in-page banners (728x90, 320x50) inside aside.ad, framed",
-      "state": "on"
+      "role": "in-page banners (728x90 desktop, 320x50 mobile) inside aside.ad, direct Adsterra code, one unit per page, no wrapper iframe",
+      "state": "on",
+      "install": "atOptions + https://www.highperformanceformat.com/<key>/invoke.js, injected at the slot during parse; the wrapper iframe with srcdoc was removed on 30 Dec 2026 (Adsterra policy: their code must not run inside our iframe)"
     },
     "popads": {
       "siteId": 5332448,

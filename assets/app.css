@@ -224,9 +224,8 @@ ol.lessons { padding-inline-start: 22px; }
 }
 /* ad units run in their own frame: they must never block the page.
    The responsive pair keeps its original switch: 728 on wide screens, 320 on phones. */
+.ad .adw iframe{border:0;margin:0 auto;max-width:100%;display:block}
 .ad iframe.adw{border:0;margin:0 auto;max-width:100%;display:block}
-.ad iframe.adw.ad-728{display:none}
-@media(min-width:760px){.ad iframe.adw.ad-728{display:block}.ad iframe.adw.ad-320{display:none}}
 
 /* a 1fr grid track floors at min-content, which let one long line push the whole
    page to 1,200 px wide on a 360 px phone and made the browser zoom out to a
