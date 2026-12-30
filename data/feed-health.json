@@ -349,8 +349,9 @@
   "bbc-tennis": 25
  },
  "2026-12-30": {
-  "standard": 25,
+  "f365": 25,
   "guardian": 25,
+  "standard": 25,
   "rmc-fr": 30,
   "corrieresport-it": 30,
   "sky": 12,
@@ -361,7 +362,6 @@
   "marca-es": 29,
   "bbc": 23,
   "football-italia": 20,
-  "f365": 25,
   "ansa-it": 30,
   "hurriyet-tr": 5,
   "fourfourtwo": 11,

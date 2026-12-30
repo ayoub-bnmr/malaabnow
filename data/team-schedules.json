@@ -6093,8 +6093,16 @@
   "254": {
    "name": "Falkirk",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T17:07:45.818Z",
+   "fetchedAt": "2026-12-30T21:58:16.048Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Kilmarnock",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Dundee United",
@@ -6260,7 +6268,7 @@
   "256": {
    "name": "Celtic",
    "league": "uefa.europa",
-   "fetchedAt": "2026-12-26T17:07:47.048Z",
+   "fetchedAt": "2026-12-30T21:58:16.911Z",
    "matches": [
     {
      "date": "2026-12-10T17:45Z",
@@ -6482,8 +6490,16 @@
   "260": {
    "name": "Kilmarnock",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T19:54:15.222Z",
+   "fetchedAt": "2026-12-30T21:58:17.830Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Falkirk",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T17:45Z",
      "opponent": "Rangers",
@@ -6649,8 +6665,16 @@
   "262": {
    "name": "Heart of Midlothian",
    "league": "sco.1",
-   "fetchedAt": "2026-12-28T00:30:09.070Z",
+   "fetchedAt": "2026-12-30T21:58:15.643Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "St Johnstone",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-27T12:00Z",
      "opponent": "Hibernian",
@@ -6808,8 +6832,16 @@
   "263": {
    "name": "Aberdeen",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T17:07:46.640Z",
+   "fetchedAt": "2026-12-30T21:58:18.224Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Motherwell",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "St Johnstone",
@@ -6975,8 +7007,16 @@
   "264": {
    "name": "Dundee United",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T17:07:46.228Z",
+   "fetchedAt": "2026-12-30T21:58:16.468Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Celtic",
+     "home": true,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Falkirk",
@@ -7134,8 +7174,16 @@
   "266": {
    "name": "Motherwell",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T17:16:53.982Z",
+   "fetchedAt": "2026-12-30T21:58:17.299Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Aberdeen",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Celtic",
@@ -23629,5 +23677,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T21:47:47.875Z"
+ "updatedAt": "2026-12-30T21:58:18.574Z"
 }
