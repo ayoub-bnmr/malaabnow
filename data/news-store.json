@@ -1,5 +1,62 @@
 [
  {
+  "id": "maisfutebol-pt-CQeZ6mz9UMwbRqI7",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Está cansado que o Google lhe mostre notícias de fonte duvidosa? Nós temos a solução",
+  "link": "https://maisfutebol.iol.pt/google/google-search/esta-cansado-que-o-google-lhe-mostre-noticias-de-fonte-duvidosa-nos-temos-a-solucao",
+  "desc": "<img src=\"https://img.iol.pt/image/id/69f8adc0d34e28842c83a37c/250\"/> A partir de agora já pode definir o Maisfutebol como fonte preferencial",
+  "date": "2026-12-30T01:10:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-U6kg2IlHw0HMzDa5",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "MAISFUTEBOL NO WHATSAPP: tudo o que é essencial está aqui",
+  "link": "https://maisfutebol.iol.pt/maisfutebol/whatsapp/maisfutebol-no-whatsapp-tudo-o-que-e-essencial-esta-aqui",
+  "desc": "<img src=\"https://img.iol.pt/image/id/661b1645d34e0498921fb7f8/250\"/> O que de mais importante está a acontecer num único local",
+  "date": "2026-12-30T01:10:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "marca-y0wRiKClBaHwZo3-",
+  "feed": "marca",
+  "source": "Marca",
+  "weight": 2,
+  "title": "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments",
+  "link": "https://www.marca.com/en/football/2026/12/30/neymar-jr-and-bruna-biancardi-welcome-their-third-daughter-together-and-share-emotional-birth-moments.html",
+  "desc": "The couple shared some of the most special moments surrounding Mariah's arrival, surrounded by their loved ones.",
+  "date": "2026-12-30T01:05:23.000Z",
+  "tr": {
+   "ar": null,
+   "fr": "Neymar Jr. et Bruna Biancardi accueillent leur troisième fille ensemble et partagent des moments émouvants de la naissance"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-VDEdA6gcc5Xvkp5f",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -538,7 +595,7 @@
   "desc": "",
   "date": "2026-12-29T23:09:00.000Z",
   "tr": {
-   "ar": null,
+   "ar": "آخر أخبار إيفرتون: يقول مويز إن اللاعبين \"الفخورين\" عازمون على تغيير مستواهم",
    "fr": "Dernières nouvelles d'Everton : Des joueurs « fiers » déterminés à redresser la barre, selon Moyes"
   },
   "trDesc": {},
@@ -965,7 +1022,9 @@
    "ar": null,
    "fr": "Chelsea ouvert à la vente de Fofana - Les rumeurs du mercredi"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Chelsea est disposé à vendre Wesley Fofana, Amad Diallo de Manchester United est très convoité, et Everton est en tête de la course pour recruter l'attaquant de l'Espanyol, Roberto Fernandez."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -986,7 +1045,9 @@
    "ar": null,
    "fr": "Wrexham n'avait pas besoin de perdre son sang-froid - Parkinson à propos de la défaite contre Blackburn"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Phil Parkinson est déçu que Wrexham ait perdu son sang-froid lors d'une courte défaite 1-0 contre Blackburn Rovers, qui met fin à sa série de six matchs sans défaite à domicile."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1182,7 +1243,7 @@
   "date": "2026-12-29T22:21:50.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal devrait vendre Viktor Gyokeres et recruter un remplaçant en janvier – « Ça n'a pas marché »"
   },
   "trDesc": {},
   "sport": null,
@@ -1221,7 +1282,7 @@
   "date": "2026-12-29T22:17:51.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Andy Robertson interpelle l’arbitre de Tottenham après l’égalisation controversée de Brighton lors d’une interview hilarante"
   },
   "trDesc": {},
   "sport": null,
@@ -1260,7 +1321,7 @@
   "date": "2026-12-29T22:15:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rulli permet à Manchester City d'obtenir le match nul contre Everton après avoir remplacé Donnarumma"
   },
   "trDesc": {},
   "sport": null,
@@ -16905,60 +16966,6 @@
   "status": null
  },
  {
-  "id": "hespress-sport-3owFPuLF5Nx5JORQ",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "الوداد يطرح تذاكر كلاسيكو الجيش الملكي",
-  "link": "https://www.hespress.com/%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b0%d8%a7%d9%83%d8%b1-%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83%d9%88-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d9%85%d9%84%d9%83-1863097.html",
-  "desc": "طرح نادي الوداد الرياضي تذاكر مباراته أمام الجيش الملكي، برسم الجولة المقبلة من البطولة الاحترافية، والتي ستجرى بعد غد الأربعاء بالمركب الرياضي محمد الخامس بمدينة الدار البيضاء. وحددت إدارة الوداد أثمنة التذاكر في 60 درهما للمنطقتين 6 و7، و150 درهما للمنطقتين 2 و3، فيما يبلغ سعر تذكرة “PREMIUM NORD” 250 درهما، وتذكرتي “VIP NORD” و”VIP […] The post الوداد يطرح تذاكر كلاسيكو الجيش الملكي appeared fi",
-  "date": "2026-12-28T18:39:18.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "corrieresport-it-ikAKweBPFQBz7E6C",
-  "feed": "corrieresport-it",
-  "source": "Corriere dello Sport",
-  "weight": 3,
-  "title": "Cristiano Ronaldo su Mbappé: \"Prenderei da lui la velocità. Mio figlio lo adora\"",
-  "link": "https://www.corrieredellosport.it/news/calcio/2026/12/28-153563807/cristiano_ronaldo_su_mbapp_prenderei_da_lui_la_velocit_mio_figlio_lo_adora/",
-  "desc": "Il portoghese: \"I mille gol? Più importanti della mia prima Champions e del primo Pallone d'Oro\"",
-  "date": "2026-12-28T18:39:09.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "it",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-bR9ombicsLNNfcNG",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Arda Güler gana el Premio Maradona",
-  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267647/arda-gueler-gana-premio-maradona.html",
-  "desc": "<b>Arda Güler se llevó dos premios de Dubai. </b>El primero, e<b>l de mejor gol que le dio LaLiga y</b> el segundo, el <b>Premio Maradona que le dio los Globe Soccer.</b> Un premio, este último que reconoce las actuaciones del turco durante la pasada temporada a la hora de generar ocasiones de gol y por su habilidad en el centro del campo.",
-  "date": "2026-12-28T18:34:08.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16966,7 +16973,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T00:59:17.000Z",
+  "date": "2026-12-30T01:07:33.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
