@@ -5918,8 +5918,16 @@
   "250": {
    "name": "St Mirren",
    "league": "sco.1",
-   "fetchedAt": "2026-12-26T17:07:45.411Z",
+   "fetchedAt": "2026-12-30T21:47:46.464Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Hibernian",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Dundee",
@@ -6307,8 +6315,16 @@
   "258": {
    "name": "Hibernian",
    "league": "sco.1",
-   "fetchedAt": "2026-12-28T00:30:09.503Z",
+   "fetchedAt": "2026-12-30T21:47:45.985Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "St Mirren",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-27T12:00Z",
      "opponent": "Heart of Midlothian",
@@ -7857,8 +7873,16 @@
   "349": {
    "name": "AFC Bournemouth",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T17:07:48.621Z",
+   "fetchedAt": "2026-12-30T21:47:46.848Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponent": "Crystal Palace",
+     "home": false,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T15:00Z",
      "opponent": "Tottenham Hotspur",
@@ -9907,8 +9931,16 @@
   "384": {
    "name": "Crystal Palace",
    "league": "eng.1",
-   "fetchedAt": "2026-12-27T21:12:37.249Z",
+   "fetchedAt": "2026-12-30T21:47:47.525Z",
    "matches": [
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponent": "AFC Bournemouth",
+     "home": true,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-27T19:00Z",
      "opponent": "Arsenal",
@@ -23597,5 +23629,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T21:37:04.223Z"
+ "updatedAt": "2026-12-30T21:47:47.875Z"
 }
