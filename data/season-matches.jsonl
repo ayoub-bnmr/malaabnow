@@ -1954,3 +1954,4 @@
 {"key":"2026-12-29|Everton|Manchester City","date":"2026-12-29T20:15Z","home":"Everton","away":"Manchester City","hs":"0","as":"0","competition":"eng.1","source":"match-archive","fetchedAt":"2026-12-29T22:11:45.826Z","id":"401879192"}
 {"key":"2026-12-29|Southampton|West Ham United","date":"2026-12-29T20:15Z","home":"Southampton","away":"West Ham United","hs":"0","as":"3","competition":"eng.2","source":"match-archive","fetchedAt":"2026-12-29T22:11:45.827Z","id":"401879670"}
 {"key":"2026-12-29|Benfica|Sporting CP","date":"2026-12-29T20:45Z","home":"Benfica","away":"Sporting CP","hs":"3","as":"1","competition":"por.1","source":"match-archive","fetchedAt":"2026-12-29T22:55:44.205Z","id":"401885350"}
+{"key":"2026-12-30|Brisbane Roar|Perth Glory","date":"2026-12-30T05:50Z","home":"Brisbane Roar","away":"Perth Glory","hs":"0","as":"1","competition":"","source":"match-archive","fetchedAt":"2026-12-30T07:56:42.880Z","id":"401913211"}
