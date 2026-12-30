@@ -110,10 +110,42 @@
   "pin": false
  },
  {
+  "id": "marca-es-XVxCCymFH73VFuMW",
+  "title": "Aguirre: \"Es una semana clave para nuestro futuro y creo que el equipo es consciente\"",
+  "source": "Marca",
+  "date": "2026-12-30T13:34:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "football-italia-dB3fAWlomv8JYXqG",
+  "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+  "source": "Football Italia",
+  "date": "2026-12-30T13:33:52.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-B_T6YaNv9HY_fJz9",
+  "title": "Brésil : L’agent de Diógenes salue l’aide apportée par Neymar pour retrouver le gardien",
+  "source": "So Foot",
+  "date": "2026-12-30T13:31:25.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-Mzpzygq_-qhswJ4-",
   "title": "Thiago Pitarch: \"Mi salida era lo mejor para las dos partes\"",
   "source": "Marca",
   "date": "2026-12-30T13:25:38.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-wCQfNQyD-7S5vOIf",
+  "title": "Lucca e gli insulti sui social, De Rossi difende la scelta: \"L'ho voluto fortemente\"",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-30T13:23:44.000Z",
   "images": {},
   "pin": false
  },
@@ -142,10 +174,34 @@
   "pin": false
  },
  {
+  "id": "md-es-6VCUoyxwBB3yQp3Y",
+  "title": "Aguirre, sobre Akhomach y Europa: \"¿Le preguntaron en la calle? No lo tengo en cuenta\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-30T13:14:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-_HQ1VPXf454fOmex",
   "title": "سامي أوعيسى يعلق حسم هويته الدولية: الأولوية الآن للتعافي",
   "source": "المنتخب",
   "date": "2026-12-30T13:14:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-Kid8IffJjT14G2Hh",
+  "title": "Hamache: \"Había otras opciones, pero tuve claro que el Villarreal era mi mejor opción\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-30T13:12:57.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-NVVVt0qxi1vnRxmm",
+  "title": "El lateral izquierdo del derbi, una incógnita sin Gerard Martín",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-30T13:12:17.000Z",
   "images": {},
   "pin": false
  },
@@ -174,10 +230,26 @@
   "pin": false
  },
  {
+  "id": "md-es-nwxBlh62YVtClqiR",
+  "title": "Eder García está de regreso en el Athletic: \"Es algo único\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-30T13:07:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-2Oy84gDT1Uxqlrhc",
   "title": "Hjulmand pisa el césped y mira a 2027",
   "source": "Marca",
   "date": "2026-12-30T13:06:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-BVlAsNg7pBcB_esM",
+  "title": "Laporta: \"Lamine Yamal está llamado a ser Balón de Oro, espero que sea pronto\"",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-30T13:04:57.000Z",
   "images": {},
   "pin": false
  },
@@ -335,7 +407,7 @@
  },
  {
   "id": "md-es-oVnhmTYLg31zMKQT",
-  "title": "Encuentran el cuerpo sin vida de Diógenes",
+  "title": "Encuentran el cuerpo sin vida de Diógenes, portero de Santos",
   "source": "Mundo Deportivo",
   "date": "2026-12-30T12:47:40.000Z",
   "images": {},
@@ -727,7 +799,7 @@
  },
  {
   "id": "md-es-YoyjeRgwwKwUJufL",
-  "title": "Alrededor de 20.000 aficionados arropan al Athletic en San Mamés",
+  "title": "El Athletic siente el calor de la afición con 20.000 personas en San Mamés",
   "source": "Mundo Deportivo",
   "date": "2026-12-30T11:41:37.000Z",
   "images": {},
@@ -1663,7 +1735,7 @@
  },
  {
   "id": "marca-6FLIzr8uLVzfq9yj",
-  "title": "Neymar offers his helicopter and money to find his missing teammate",
+  "title": "Neymar mourns the death of his teammate and friend Diógenes",
   "source": "Marca",
   "date": "2026-12-30T09:31:12.000Z",
   "images": {},
@@ -2087,7 +2159,7 @@
  },
  {
   "id": "bbc-8z-7jbnmRBRgoy2a",
-  "title": "Santos' Diogenes missing after fatal boat accident",
+  "title": "Santos goalkeeper and baby son die in speedboat accident",
   "source": "BBC Sport",
   "date": "2026-12-30T08:23:09.000Z",
   "images": {},
@@ -7234,78 +7306,6 @@
   "title": "Le gardien de Manchester City Gianluigi Donnarumma pisté par l’Inter Milan",
   "source": "So Foot",
   "date": "2026-12-29T10:32:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-1iZ5QUlyrPalgO9r",
-  "title": "إيقاف لاعب لـ6 مباريات بسبب محاولة الاعتداء على الحكم!",
-  "source": "النهار",
-  "date": "2026-12-29T10:31:45.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-gGiaRllSyBjjTGGR",
-  "title": "غليان في بيت الرجاء بسبب تجديد العقود و أسماء وازنة خارج الحسابات",
-  "source": "المنتخب",
-  "date": "2026-12-29T10:30:56.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "gdn-rugby-21uQE-N-Bm3qMVLJ",
-  "title": "The Breakdown | World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
-  "source": "The Guardian",
-  "date": "2026-12-29T10:30:46.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-ISUCPohkp5XjKn5h",
-  "title": "El Milan aprieta por Endrick, pero Mourinho cierra la puerta a su salida",
-  "source": "Marca",
-  "date": "2026-12-29T10:29:34.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-0Rywb0ojf19hxGtn",
-  "title": "Jardim, prima esperienza con una nazionale: sarà il portoghese il prossimo ct dell'Algeria",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-29T10:29:23.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-7DHhXXZZtfAskh3S",
-  "title": "Ligue 1: après la vidéo polémique, Clément Turpin ne sera finalement pas le 4e arbitre de Lens-PSG",
-  "source": "RMC Sport",
-  "date": "2026-12-29T10:26:03.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-WPMad_LIPLB1s7LZ",
-  "title": "Le Real Madrid envoie Thiago Pitarch en prêt au Racing Santander jusqu’à la fin de la saison",
-  "source": "So Foot",
-  "date": "2026-12-29T10:24:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-KYsPcjswgsuaGLR8",
-  "title": "Everton latest: LaLiga striker added to shortlist for January",
-  "source": "Sky Sports",
-  "date": "2026-12-29T10:23:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-ok2PdgMztZbAoLFr",
-  "title": "Oficial: El Real Madrid cede a Thiago Pitarch",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-29T10:22:47.000Z",
   "images": {},
   "pin": false
  },
