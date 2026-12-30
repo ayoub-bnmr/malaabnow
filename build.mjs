@@ -163,6 +163,11 @@ const SCRIPT_CLOSE = '<' + '/script>';
 function adSlot(lang, name) {
   const cfg = ADS.enabled ? ADS.slots?.[name] : null;
   if (!cfg) return '';
+  // A slot that carries its own vendor snippet (HilltopAds) is inserted as it is:
+  // no wrapper, no size choice. It sits under the page content, below the Adsterra unit.
+  if (cfg.snippet) {
+    return `<aside class="ad ad-${escAttr(cfg.network || name)}" aria-label="advertisement"><div class="adw" data-slot="${escAttr(name)}">${cfg.snippet}</div></aside>`;
+  }
   const units = (Array.isArray(cfg) ? cfg : cfg.responsive || []).filter(Boolean);
   if (!units.length) return '';
   const table = JSON.stringify(units.map((u) => ({ min: u.min_viewport ?? 0, key: u.key, width: u.width, height: u.height })));
@@ -298,6 +303,7 @@ ${POPADS}
 </header>
 <main id="main" class="wrap">
 ${body}
+${adSlot(lang, 'hilltop')}
 </main>
 <footer class="site">
   <div class="wrap">

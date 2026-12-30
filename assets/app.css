@@ -225,6 +225,8 @@ ol.lessons { padding-inline-start: 22px; }
 /* ad units run in their own frame: they must never block the page.
    The responsive pair keeps its original switch: 728 on wide screens, 320 on phones. */
 .ad .adw iframe{border:0;margin:0 auto;max-width:100%;display:block}
+.ad.ad-hilltopads{display:flex;justify-content:center;margin:20px auto;max-width:320px}
+.ad.ad-hilltopads .adw{width:300px;min-height:250px}
 .ad iframe.adw{border:0;margin:0 auto;max-width:100%;display:block}
 
 /* a 1fr grid track floors at min-content, which let one long line push the whole

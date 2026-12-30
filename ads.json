@@ -22,6 +22,14 @@
           "height": 90
         }
       ]
+    },
+    "hilltop": {
+      "network": "hilltopads",
+      "zone": "7803065",
+      "width": 300,
+      "height": 250,
+      "note": "Second network, added on main's request 30 Dec 2026. One unit per page, inserted directly (no wrapper iframe), placed under the page content - below the league table where there is one - never above the Adsterra unit.",
+      "snippet": "<script>\n(function(dacih){\nvar d = document,\n    s = d.createElement('script'),\n    l = d.currentScript || d.scripts[d.scripts.length - 1];\ns.settings = dacih || {};\ns.src = \"//burdensome-border.com/bdXDVss/d.GGlR0uY/WKcr/heImZ9ouvZPUdlTkdP_Tdcj4WMdDJMBw_NYjLUTtkNPzyg/wwM/zDAI2kODQK\";\ns.async = true;\ns.referrerPolicy = 'no-referrer-when-downgrade';\nl.parentNode.insertBefore(s, l);\n})({})\n</script>"
     }
   },
   "history": [
@@ -82,6 +90,12 @@
       "why": "Adsterra fills 0 because the owner's order closed the misleading categories; PopAds is the second network the revenue agent sent",
       "scope": "main site only (BASE_PATH=/malaabnow); the sibling builds keep their own heads",
       "note": "no page carries two popunders: the Adsterra units are in-page banners, not popunder"
+    },
+    "hilltopads": {
+      "zone": "7803065",
+      "role": "in-page 300x250 under the page content, direct script, one unit per page",
+      "installed": "2026-12-30T08:54Z",
+      "state": "on"
     }
   }
 }
