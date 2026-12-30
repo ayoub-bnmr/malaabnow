@@ -349,6 +349,7 @@
   "bbc-tennis": 25
  },
  "2026-12-30": {
+  "rmc-fr": 30,
   "marca-es": 30,
   "sofoot-fr": 30,
   "md-es": 30,
@@ -357,7 +358,6 @@
   "bbc": 24,
   "guardian": 25,
   "sky": 13,
-  "rmc-fr": 30,
   "sky-transfers": 19,
   "f365": 25,
   "standard": 25,
@@ -371,7 +371,6 @@
   "spiegel-de": 20,
   "sport360": 8,
   "fotomac-tr": 30,
-  "hespress-sport": 11,
   "almountakhab": 30,
   "sky-arabic-sport": 11,
   "cnn-arabic-sport": 7,
