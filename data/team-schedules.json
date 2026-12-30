@@ -9018,7 +9018,7 @@
   "362": {
    "name": "Aston Villa",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T14:42:22.430Z",
+   "fetchedAt": "2026-12-30T22:26:22.009Z",
    "matches": [
     {
      "date": "2026-12-26T12:30Z",
@@ -9304,8 +9304,16 @@
   "364": {
    "name": "Liverpool",
    "league": "eng.1",
-   "fetchedAt": "2026-12-26T19:44:13.525Z",
+   "fetchedAt": "2026-12-30T22:26:21.556Z",
    "matches": [
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponent": "Aston Villa",
+     "home": false,
+     "gf": 5,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-26T17:30Z",
      "opponent": "Hull City",
@@ -19930,8 +19938,16 @@
   "12216": {
    "name": "Estoril",
    "league": "por.1",
-   "fetchedAt": "2026-12-22T23:19:45.709Z",
+   "fetchedAt": "2026-12-30T22:26:22.497Z",
    "matches": [
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponent": "Alverca",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-22T20:45Z",
      "opponent": "Sporting CP",
@@ -22434,8 +22450,16 @@
   "21613": {
    "name": "Alverca",
    "league": "por.1",
-   "fetchedAt": "2026-12-20T11:14:19.249Z",
+   "fetchedAt": "2026-12-30T22:26:22.925Z",
    "matches": [
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponent": "Estoril",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-19T18:00Z",
      "opponent": "Gil Vicente",
@@ -24082,5 +24106,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T22:18:49.776Z"
+ "updatedAt": "2026-12-30T22:26:23.275Z"
 }
