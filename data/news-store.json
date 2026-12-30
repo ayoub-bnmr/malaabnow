@@ -1,5 +1,41 @@
 [
  {
+  "id": "maisfutebol-pt-5FC-4gFUcd7oCwQ6",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Marco Silva: \"O Sporting teve oportunidades sempre em momentos de bola parada\"",
+  "link": "https://maisfutebol.iol.pt/benfica/sporting/marco-silva-o-sporting-teve-oportunidades-sempre-em-momentos-de-bola-parada",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b3441abd34e6bd88742cfb8/250\"/> Treinador do Benfica considera que os encarnados tiveram mais oportunidades e mostrou-se muito satisfeito com a energia da equipa na primeira parte",
+  "date": "2026-12-30T00:33:46.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-8egf0wI8i27CumJH",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "«Classificação? Importante é fazer crescer estes jovens, a equipa tem muito a evoluir»",
+  "link": "https://maisfutebol.iol.pt/sporting/benfica/classificacao-importante-e-fazer-crescer-estes-jovens-a-equipa-tem-muito-a-evoluir",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6aedebc7d34e5a653d733359/250\"/> Paulo Fonseca diz que se sente pressionado todos os dias desde que chegou ao Sporting",
+  "date": "2026-12-30T00:30:19.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-Kxd3JlQ4lVcqwCd4",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -22,10 +58,10 @@
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
   "weight": 3,
-  "title": "«Falta maturidade a esta equipa do Sporting, não soubemos estar como devíamos»",
+  "title": "\"Falta maturidade a esta equipa do Sporting, não soubemos estar como devíamos\"",
   "link": "https://maisfutebol.iol.pt/sporting/benfica/falta-maturidade-a-esta-equipa-do-sporting-nao-soubemos-estar-como-deviamos",
   "desc": "<img src=\"https://img.iol.pt/image/id/6b231a56d34e442fdd39f662/250\"/> Paulo Fonseca elogia os jogadores pela capacidade de lutar até ao fim e diz que mereciam mais, mas há falhas que custam caro",
-  "date": "2026-12-30T00:14:59.000Z",
+  "date": "2026-12-30T00:14:00.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
@@ -330,7 +366,7 @@
   "desc": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
   "date": "2026-12-29T23:23:18.000Z",
   "tr": {
-   "ar": null,
+   "ar": "سبيرز في صعود ولكن يجب على دي زيربي إصلاح عيب المهاجم الواضح",
    "fr": "Les Spurs sont en plein essor, mais De Zerbi doit remédier à la faiblesse évidente de son attaque"
   },
   "trDesc": {
@@ -568,7 +604,9 @@
    "ar": null,
    "fr": "Everton regrette ses occasions manquées lors d'un match nul et vierge contre Manchester City"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Geronimo Rulli réalise un clean sheet lors de ses débuts en Premier League, le gardien de Manchester City frustrant Everton au Hill Dickinson Stadium, le match de Premier League entre les deux équipes se terminant sans but."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -794,7 +832,7 @@
   "date": "2026-12-29T22:39:24.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Roberto De Zerbi envoie un message à Omar Marmoush, qui connaît un regain de forme, alors que la star de Tottenham retrouve son efficacité devant le but"
   },
   "trDesc": {},
   "sport": null,
@@ -815,7 +853,7 @@
   "date": "2026-12-29T22:32:54.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Chelsea ouvert à la vente de Fofana - Les rumeurs du mercredi"
   },
   "trDesc": {},
   "sport": null,
@@ -823,6 +861,27 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "bbc-r7zzN82FKTSciWHa",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
+  "desc": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+  "date": "2026-12-29T22:32:16.000Z",
+  "tr": {
+   "ar": null,
+   "fr": "Wrexham n'avait pas besoin de perdre son sang-froid - Parkinson à propos de la défaite contre Blackburn"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
   "status": null
  },
  {
@@ -836,7 +895,7 @@
   "date": "2026-12-29T22:31:51.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal doit faire appel au « talent exceptionnel » de Dowman - Arteta"
   },
   "trDesc": {},
   "sport": null,
@@ -16895,60 +16954,6 @@
   "status": null
  },
  {
-  "id": "sofoot-fr-CNPD5Zw2RfQ_TxzV",
-  "feed": "sofoot-fr",
-  "source": "So Foot",
-  "weight": 3,
-  "title": "Real Madrid : Kylian Mbappé remporte le titre de meilleur joueur aux Globe Soccer Awards",
-  "link": "https://www.sofoot.com/breves/real-madrid-kylian-mbappe-remporte-le-titre-de-meilleur-joueur-aux-globe-soccer-awards",
-  "desc": "",
-  "date": "2026-12-28T18:18:09.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-i_TsfXm1gAs0lQsw",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Los penaltis acaban con el sueño del Atlético y el Madrid ya está en semis",
-  "link": "https://www.mundodeportivo.com/futbol/20261228/1004267639/penaltis-acaban-sueno-atletico-revalidar-titulo-laliga-fc-futures.html",
-  "desc": "El <b>Atlético de Madrid </b>se despidió de <b>LaLiga FC Futures</b> en los cuartos de final después de caer ante la Juventus en la tanda de penaltis. Los rojiblancos, que defendían el título conquistado en la anterior edición, no pudieron superar a un conjunto italiano que encontró en su guardameta <b>Trevisan</b> al héroe (0(1)-0(2).",
-  "date": "2026-12-28T18:17:40.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-N_O3gb5J5i98ncNW",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Mbappé, trofeo a mejor jugador del año en los Globe Soccer",
-  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267640/mbappe-trofeo-mejor-jugador-ano-globe-soccer.html",
-  "desc": "<b>Kylian Mbappé s</b>e hizo con el premio a mejor jugador de 2026 en la 17.ª edición de los<b> Globe Soccer, c</b>uya gala se celebró este lunes en Dubái. Es la segunda vez que el delantero francés recibe este galardón, después de haberse hecho con el trofeo en 2021, cuando todavía era jugador del PSG. Mbappé terminó la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos, además de c",
-  "date": "2026-12-28T18:15:29.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16956,7 +16961,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T00:26:58.000Z",
+  "date": "2026-12-30T00:34:54.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
