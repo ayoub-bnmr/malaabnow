@@ -110,6 +110,22 @@
   "pin": false
  },
  {
+  "id": "maisfutebol-pt-ogRJ2qIufI5ix9LP",
+  "title": "\"Estamos muito satisfeitos, mas quero muita humildade e pezinho bem no chão\"",
+  "source": "Maisfutebol",
+  "date": "2026-12-30T00:45:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-udw_ftwk5JrshbVH",
+  "title": "A pergunta sobre Palhinha que Paulo Fonseca não quis responder",
+  "source": "Maisfutebol",
+  "date": "2026-12-30T00:37:22.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "maisfutebol-pt-5FC-4gFUcd7oCwQ6",
   "title": "Marco Silva: \"O Sporting teve oportunidades sempre em momentos de bola parada\"",
   "source": "Maisfutebol",
@@ -119,9 +135,9 @@
  },
  {
   "id": "maisfutebol-pt-8egf0wI8i27CumJH",
-  "title": "«Classificação? Importante é fazer crescer estes jovens, a equipa tem muito a evoluir»",
+  "title": "\"Classificação? Importante é fazer crescer estes jovens, a equipa tem muito a evoluir\"",
   "source": "Maisfutebol",
-  "date": "2026-12-30T00:30:19.000Z",
+  "date": "2026-12-30T00:30:00.000Z",
   "images": {},
   "pin": false
  },
@@ -1146,6 +1162,14 @@
   "title": "PSP fecha acesso ao Estádio da Luz e irrita adeptos do Benfica",
   "source": "Maisfutebol",
   "date": "2026-12-29T20:38:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-K1b80eZiLeon67XE",
+  "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+  "source": "BBC Sport",
+  "date": "2026-12-29T20:36:54.000Z",
   "images": {},
   "pin": false
  },
@@ -7286,34 +7310,10 @@
   "pin": false
  },
  {
-  "id": "marca-es-lJr_RkDg9c2gpE_N",
-  "title": "La Selección femenina comenzará 2027 trabajando para la Eurocopa",
-  "source": "Marca",
-  "date": "2026-12-28T18:22:58.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-l2I5KuWDUmPfmmsy",
-  "title": "Globe Soccer Awards: nouvelle razzia pour le PSG, Mbappé succède à Dembélé pour le titre de meilleur joueur",
-  "source": "RMC Sport",
-  "date": "2026-12-28T18:22:05.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-_oXaEMaeRJ58kv8v",
-  "title": "Haaland y Donnarumma, candidatos al banquillo en el maratón del City",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-28T18:20:43.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "source": "The Guardian",
-  "date": "2026-12-30T00:34:54.000Z",
+  "date": "2026-12-30T00:46:15.000Z",
   "images": {},
   "pin": false
  },
@@ -8254,6 +8254,14 @@
   "pin": false
  },
  {
+  "id": "bbc-rugby--yfjLp-p3SSRp8ld",
+  "title": "Ulster wing Baloucoune out after hand surgery",
+  "source": "BBC Sport",
+  "date": "2026-12-29T15:10:18.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "bbc-rugby-QwW_X3E3VRdphqTG",
   "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
   "source": "BBC Sport",
@@ -8434,14 +8442,6 @@
   "title": "‘We don’t mind being underdogs up north’: Alex Sanderson smiling again as Sale Sharks bite back",
   "source": "The Guardian",
   "date": "2026-12-25T11:00:52.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-rugby-yIsATG-wNzBM_MQ2",
-  "title": "Ospreys and Scarlets aim to prove who is best in west",
-  "source": "BBC Sport",
-  "date": "2026-12-24T17:22:42.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,6 +9726,14 @@
   "pin": false
  },
  {
+  "id": "hespress-sport-x1iZF5u8OUVos7h0",
+  "title": "أخوماش يؤكد الجاهزية البدنية والذهنية لخوض التحدي مع نادي فالنسيا",
+  "source": "هسبريس",
+  "date": "2026-12-30T00:30:46.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-h0Okr46AoztGguyf",
   "title": "الحدادي وسديل يغادران نهضة بركان",
   "source": "هسبريس",
@@ -10034,14 +10042,6 @@
   "title": "عرض مهم يمهد طريق العملاق الأرجنتيني نحو ياسين بونو",
   "source": "المنتخب",
   "date": "2026-12-29T13:36:48.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "hespress-sport-vMvF1c9dgiIvU1Sz",
-  "title": "تصنيف دولي ينصف موهبة آيت بودلال",
-  "source": "هسبريس",
-  "date": "2026-12-29T13:29:25.000Z",
   "images": {},
   "pin": false
  },

@@ -1,5 +1,41 @@
 [
  {
+  "id": "maisfutebol-pt-ogRJ2qIufI5ix9LP",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "\"Estamos muito satisfeitos, mas quero muita humildade e pezinho bem no chão\"",
+  "link": "https://maisfutebol.iol.pt/benfica/marco-silva/estamos-muito-satisfeitos-mas-quero-muita-humildade-e-pezinho-bem-no-chao",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b343d22d34e6bd88742cfac/250\"/> Marco Silva salienta a importância de a equipa do Benfica manter o foco após a vitória entusiasmante no dérbi e recusa dizer que a luta pelo título está reduzida a dois",
+  "date": "2026-12-30T00:45:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-udw_ftwk5JrshbVH",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "A pergunta sobre Palhinha que Paulo Fonseca não quis responder",
+  "link": "https://maisfutebol.iol.pt/sporting/benfica/a-pergunta-sobre-palhinha-que-paulo-fonseca-nao-quis-responder",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6aedebc7d34e5a653d73335a/250\"/> Treinador diz que é preciso coragem para fazer aquela questão",
+  "date": "2026-12-30T00:37:22.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-5FC-4gFUcd7oCwQ6",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -22,10 +58,10 @@
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
   "weight": 3,
-  "title": "«Classificação? Importante é fazer crescer estes jovens, a equipa tem muito a evoluir»",
+  "title": "\"Classificação? Importante é fazer crescer estes jovens, a equipa tem muito a evoluir\"",
   "link": "https://maisfutebol.iol.pt/sporting/benfica/classificacao-importante-e-fazer-crescer-estes-jovens-a-equipa-tem-muito-a-evoluir",
   "desc": "<img src=\"https://img.iol.pt/image/id/6aedebc7d34e5a653d733359/250\"/> Paulo Fonseca diz que se sente pressionado todos os dias desde que chegou ao Sporting",
-  "date": "2026-12-30T00:30:19.000Z",
+  "date": "2026-12-30T00:30:00.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
@@ -389,7 +425,7 @@
   "desc": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
   "date": "2026-12-29T23:12:26.000Z",
   "tr": {
-   "ar": null,
+   "ar": "\"إخراج جوازات السفر من أجل فاركي\" - لماذا يحلم مشجعو ليدز بأوروبا",
    "fr": "« Passeports prêts pour Farke » : pourquoi les supporters de Leeds rêvent de l'Europe"
   },
   "trDesc": {
@@ -777,7 +813,9 @@
    "ar": null,
    "fr": "Actualités de la Premier League : Arteta laisse entendre qu'il fera davantage jouer Dowman, Pochettino évite de parler du classement"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<p>L'entraîneur d'Arsenal déclare que l'adolescent «&nbsp;a besoin de se sentir important&nbsp;» alors que son homologue de Manchester United fait un aveu cinglant.</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Poursuivre la lecture…</a>"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -934,7 +972,7 @@
   "date": "2026-12-29T22:30:08.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal : Mikel Arteta dévoile son plan pour faire en sorte que Max Dowman « se sente important » alors que le retour de Bukayo Saka est imminent"
   },
   "trDesc": {},
   "sport": null,
@@ -955,7 +993,7 @@
   "date": "2026-12-29T22:29:08.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Leeds, qui a joué un match cinq étoiles, écrase Hull et entre dans le top 4"
   },
   "trDesc": {},
   "sport": null,
@@ -976,7 +1014,7 @@
   "date": "2026-12-29T22:29:05.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Marmoush marque, mais Tottenham est tenu en échec à domicile par Brighton"
   },
   "trDesc": {},
   "sport": null,
@@ -1033,7 +1071,7 @@
   "date": "2026-12-29T22:22:14.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Manchester City laisse Donnarumma sur le banc, puis perd deux points face à un Everton en progrès"
   },
   "trDesc": {},
   "sport": null,
@@ -2502,6 +2540,27 @@
   "status": null
  },
  {
+  "id": "bbc-K1b80eZiLeon67XE",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+  "link": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+  "desc": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+  "date": "2026-12-29T20:36:54.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "md-es-ed22MmoZAH1aSS7F",
   "feed": "md-es",
   "source": "Mundo Deportivo",
@@ -3241,7 +3300,7 @@
   "date": "2026-12-29T19:21:32.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Chelsea ouvert à la vente de Fofana - Les rumeurs du mercredi"
   },
   "trDesc": {},
   "sport": null,
@@ -5701,7 +5760,7 @@
   "date": "2026-12-29T16:20:29.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal doit faire appel au « talent exceptionnel » de Dowman - Arteta"
   },
   "trDesc": {},
   "sport": null,
@@ -16900,60 +16959,6 @@
   "status": null
  },
  {
-  "id": "marca-es-lJr_RkDg9c2gpE_N",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "La Selección femenina comenzará 2027 trabajando para la Eurocopa",
-  "link": "https://www.marca.com/futbol/futbol-sala/2026/12/28/seleccion-femenina-comenzara-2027-trabajando-eurocopa.html",
-  "desc": "18 convocadas para cuatro sesiones de trabajo en el Pabellón de la Federación de Fútbol de Madrid, del 10 al 13 de marzo",
-  "date": "2026-12-28T18:22:58.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-l2I5KuWDUmPfmmsy",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "Globe Soccer Awards: nouvelle razzia pour le PSG, Mbappé succède à Dembélé pour le titre de meilleur joueur",
-  "link": "https://rmcsport.bfmtv.com/football/direct-globe-soccer-awards-le-psg-mbappe-ronaldo-recompes-suivez-la-ceremonie-en-live_LN-202612280271.html",
-  "desc": "Le luxueux hôtel Atlantis The Palm de Dubaï accueille ce lundi à partir de 16 heures la 17e cérémonie des Globe Soccer Awards. Le gratin du football mondial y est attendu (Ronaldo, Mbappé, Yamal...), et pas moins de seize prix seront distribués tout au long de la soirée. Un événement à suivre en direct commenté sur le site et l'appli RMC Sport.",
-  "date": "2026-12-28T18:22:05.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-_oXaEMaeRJ58kv8v",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Haaland y Donnarumma, candidatos al banquillo en el maratón del City",
-  "link": "https://www.mundodeportivo.com/futbol/premier-league/20261228/1004267630/city-haaland.html",
-  "desc": "El <b>Manchester City</b> podría situarse provisionalmente a un punto del <b>Arsenal,</b> líder de la Premier League, si mañana gana en su visita a un<b> Everton</b> en horas bajas. <b>Enzo Maresca</b> ha advertido a sus jugadores de cualquier exceso de confianza, aunque, como ya avanzó días atrás, podría dar descanso a algunos jugadores, como al portero <b>Gianluigi Donnarumma</b>, cuestionado po",
-  "date": "2026-12-28T18:20:43.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16961,7 +16966,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T00:34:54.000Z",
+  "date": "2026-12-30T00:46:15.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
@@ -19078,6 +19083,24 @@
   "status": null
  },
  {
+  "id": "bbc-rugby--yfjLp-p3SSRp8ld",
+  "feed": "bbc-rugby",
+  "source": "BBC Sport",
+  "weight": 4,
+  "title": "Ulster wing Baloucoune out after hand surgery",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn004ryp2n8o?at_medium=RSS&at_campaign=rss",
+  "desc": "Ulster confirm winger Rob Baloucoune will be sidelined for a number of weeks after having surgery on a hand injury.",
+  "date": "2026-12-29T15:10:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "rugby",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "bbc-rugby-QwW_X3E3VRdphqTG",
   "feed": "bbc-rugby",
   "source": "BBC Sport",
@@ -19482,24 +19505,6 @@
   "link": "https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
   "desc": "<p>Wins over Leinster and Leicester have lifted the mood: Sale are targeting the Prem playoffs before hosting Gloucester</p><p>If you are looking for some Christmas cheer across the Prem this festive period then there are few places quite as jovial as Sale Sharks right now, a reality that would have defied belief just a few weeks ago.</p><p>Life moves fast in this game and, when Alex Sanderson hel",
   "date": "2026-12-25T11:00:52.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "rugby",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "bbc-rugby-yIsATG-wNzBM_MQ2",
-  "feed": "bbc-rugby",
-  "source": "BBC Sport",
-  "weight": 4,
-  "title": "Ospreys and Scarlets aim to prove who is best in west",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
-  "desc": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
-  "date": "2026-12-24T17:22:42.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "rugby",
@@ -22390,6 +22395,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-x1iZF5u8OUVos7h0",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "أخوماش يؤكد الجاهزية البدنية والذهنية لخوض التحدي مع نادي فالنسيا",
+  "link": "https://www.hespress.com/%d8%a3%d8%ae%d9%88%d9%85%d8%a7%d8%b4-%d9%8a%d8%a4%d9%83%d8%af-%d8%a7%d9%84%d8%ac%d8%a7%d9%87%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b0%d9%87%d9%86%d9%8a-1863900.html",
+  "desc": "أكد الدولي المغربي إلياس أخوماش استعداده التام لخوض تجربته الجديدة مع نادي فالنسيا الإسباني لكرة القدم، معربا عن سعادته بالانضمام إلى الفريق، ومؤكدا عزمه تقديم أقصى ما لديه لمساعدة النادي خلال المرحلة المقبلة. وقال أخوماش، في تصريح للموقع الرسمي لفالنسيا، إنه يشعر بسعادة كبيرة منذ وصوله إلى النادي، مضيفا: “أنا سعيد جدا، قضيت هنا 24 […] The post أخوماش يؤكد الجاهزية البدنية والذهنية لخوض التحدي مع ",
+  "date": "2026-12-30T00:30:46.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-h0Okr46AoztGguyf",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -23082,24 +23105,6 @@
   "link": "https://www.almountakhab.com/node/16234612",
   "desc": "بفضل مستوياته الثابتة وأرقامه المميزة، يواصل ياسين بونو ترسيخ مكانته من بين أفضل حراس المرمى على الساحة العالمية.",
   "date": "2026-12-29T13:36:48.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "hespress-sport-vMvF1c9dgiIvU1Sz",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "تصنيف دولي ينصف موهبة آيت بودلال",
-  "link": "https://www.hespress.com/%d8%aa%d8%b5%d9%86%d9%8a%d9%81-%d8%af%d9%88%d9%84%d9%8a-%d9%8a%d9%86%d8%b5%d9%81-%d9%85%d9%88%d9%87%d8%a8%d8%a9-%d8%a2%d9%8a%d8%aa-%d8%a8%d9%88%d8%af%d9%84%d8%a7%d9%84-1863425.html",
-  "desc": "تصدر الدولي المغربي عبد الحميد آيت بودلال، مدافع نادي رين الفرنسي، ترتيب اللاعبين المغاربة الشباب الناشطين في الدوريات الأوروبية الخمسة الكبرى، وفق تصنيف حديث صادر عن منصة “The Prism” المتخصصة في تحليل الأداء الرياضي. ومنحت المنصة، في تحديث نشرته يوم 27 دجنبر الجاري، المدافع المغربي البالغ من العمر 20 سنة تقييما بلغ 75 نقطة، ليحتل […] The post تصنيف دولي ينصف موهبة آيت بودلال appeared first on Hes",
-  "date": "2026-12-29T13:29:25.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
