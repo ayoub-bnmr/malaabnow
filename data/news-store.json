@@ -1,5 +1,23 @@
 [
  {
+  "id": "maisfutebol-pt-Kxd3JlQ4lVcqwCd4",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Liga: Pavlidis já tem mais 10 golos do que os segundos melhores marcadores",
+  "link": "https://maisfutebol.iol.pt/liga/melhores-marcadores/liga-pavlidis-ja-tem-mais-10-golos-do-que-os-segundos-melhores-marcadores",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b3426b9d34e825221a1332e/250\"/> Avançado do Benfica chega aos 19 tentos no campeonato",
+  "date": "2026-12-30T00:19:54.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-HQzkGqYnG_19XjXs",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -86,10 +104,10 @@
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
   "weight": 3,
-  "title": "Dérbi: um polícia ferido e dois detidos na operação de segurança",
+  "title": "Dérbi: um polícia ferido e três detidos na operação de segurança",
   "link": "https://maisfutebol.iol.pt/liga/benfica/derbi-um-policia-ferido-e-dois-detidos-na-operacao-de-seguranca",
   "desc": "<img src=\"https://img.iol.pt/image/id/6b3441aad34e6bd88742cfb7/250\"/> Agente da PSP teve de ser transportado para o Hospital de Santa Maria após o rebentamento de um petardo",
-  "date": "2026-12-29T23:48:10.000Z",
+  "date": "2026-12-29T23:48:00.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
@@ -127,10 +145,12 @@
   "desc": "The top stories and transfer rumours from Wednesday's newspapers...",
   "date": "2026-12-29T23:39:00.000Z",
   "tr": {
-   "ar": null,
+   "ar": "الصحف: إيفرتون ومانشستر يونايتد مهتمان بضم ستونز",
    "fr": "Presse : Everton et Manchester United s'intéressent à Stones"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les articles phares et les rumeurs de transferts des journaux de mercredi..."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -313,7 +333,9 @@
    "ar": null,
    "fr": "Les Spurs sont en plein essor, mais De Zerbi doit remédier à la faiblesse évidente de son attaque"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les progrès évidents de Tottenham Hotspur sous la direction de Roberto de Zerbi risquent de s'essouffler si le club ne recrute pas un attaquant de talent en janvier, estime Phil McNulty, rédacteur en chef de la rubrique football."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -334,7 +356,9 @@
    "ar": null,
    "fr": "« Passeports prêts pour Farke » : pourquoi les supporters de Leeds rêvent de l'Europe"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Leeds United occupe la quatrième place de la Premier League, sa meilleure position à ce stade d'une saison depuis 2002."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -542,7 +566,7 @@
   "date": "2026-12-29T22:58:30.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton regrette ses occasions manquées lors d'un match nul et vierge contre Manchester City"
   },
   "trDesc": {},
   "sport": null,
@@ -599,7 +623,7 @@
   "date": "2026-12-29T22:49:51.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Manchester United va accepter une offre de 50 millions de livres sterling, alors que Romano révèle la réponse « claire » d'Amad Diallo concernant son transfert à l'AC Milan"
   },
   "trDesc": {},
   "sport": null,
@@ -692,7 +716,7 @@
   "date": "2026-12-29T22:45:21.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Roberto De Zerbi critique l’arbitre lors du match nul contre Tottenham dans un contexte de désaccord avec Fabian Hurzeler : « Pas clair »"
   },
   "trDesc": {},
   "sport": null,
@@ -713,7 +737,7 @@
   "date": "2026-12-29T22:44:54.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Actualités de la Premier League : Arteta laisse entendre qu'il fera davantage jouer Dowman, Pochettino évite de parler du classement"
   },
   "trDesc": {},
   "sport": null,
@@ -866,7 +890,7 @@
   "feed": "bbc",
   "source": "BBC Sport",
   "weight": 5,
-  "title": "Five star Leeds thrash Hull to move into top four",
+  "title": "Five-star Leeds thrash Hull to move into top four",
   "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
   "desc": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
   "date": "2026-12-29T22:29:08.000Z",
@@ -16925,27 +16949,6 @@
   "status": null
  },
  {
-  "id": "football-italia-HhEKRu9loyjBmWxl",
-  "feed": "football-italia",
-  "source": "Football Italia",
-  "weight": 2,
-  "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
-  "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense/",
-  "desc": "Claudio Ranieri refused to be drawn on whether he could return to work as a...",
-  "date": "2026-12-28T18:13:40.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Ranieri évoque la possibilité d'un nouveau poste d'entraîneur, l'Italie sur la bonne voie et les tensions à l'AS Rome"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-qxMOrV497b-plzwQ",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -16953,7 +16956,7 @@
   "title": "Australia v New Zealand: third men’s Test, day five – live",
   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
   "desc": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:geoff.lemon@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! ",
-  "date": "2026-12-30T00:14:36.000Z",
+  "date": "2026-12-30T00:26:58.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "cricket",
