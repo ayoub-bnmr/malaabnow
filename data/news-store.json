@@ -36,6 +36,27 @@
   "status": null
  },
  {
+  "id": "gdn-cricket-P2vcQ4LF4O7xt-u-",
+  "feed": "gdn-cricket",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+  "link": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+  "desc": "<p>England have to sort out what to do with their keepers while South Africa showed their versatility and fighting spirit</p><p>He falls ill, someone else takes the gloves, and then he has to bat at three against KG. It ends in a way that triggers black-and-white flashbacks to Australia, when Scott Boland also discovered the gap between bat and pad. Jamie Smith has had it tough these past few days",
+  "date": "2026-12-30T14:53:10.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "f365-oJO7d4BEmCsX6PXu",
   "feed": "f365",
   "source": "Football365",
@@ -1261,7 +1282,7 @@
   "feed": "marca-es",
   "source": "Marca",
   "weight": 3,
-  "title": "Thiago Pitarch: \"Mi salida era lo mejor para las dos partes\"",
+  "title": "Thiago Pitarch: \"Mourinho me dijo que le daba pena que me fuera\"",
   "link": "https://www.marca.com/futbol/racing-santander/2026/12/30/thiago-pitarch-mi-salida-mejor-dos-partes.html",
   "desc": "El jugador llega cedido por el Madrid y lucirá el dorsal 27 a pesar de formar parte de la primera plantilla del Racing",
   "date": "2026-12-30T13:25:38.000Z",
@@ -9024,7 +9045,7 @@
   "feed": "sky-transfers",
   "source": "Sky Sports",
   "weight": 3,
-  "title": "Spurs latest: 'Never seen a ref involved in a set-piece routine!' - Robertson",
+  "title": "Spurs latest: De Zerbi shares Tonali, Kudus fitness update",
   "link": "https://www.skysports.com/football/live-blog/12691/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "desc": "",
   "date": "2026-12-29T22:00:00.000Z",
@@ -9037,7 +9058,7 @@
   "arNative": false,
   "nativeLang": null,
   "arOwnSport": false,
-  "kind": "general",
+  "kind": "injury",
   "status": null
  },
  {
@@ -16976,24 +16997,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sofoot-fr-VQ0rVt_YYsZ4C0Ag",
-  "feed": "sofoot-fr",
-  "source": "So Foot",
-  "weight": 3,
-  "title": "Le milieu de terrain de l’AC Milan Adrien Rabiot évoque l’importance du football en Italie et la rigueur des joueurs qu’il a côtoyés",
-  "link": "https://www.sofoot.com/breves/le-milieu-de-terrain-de-lac-milan-adrien-rabiot-evoque-limportance-du-football-en-italie-et-la-rigueur-des-joueurs-quil-a-cotoyes",
-  "desc": "",
-  "date": "2026-12-29T11:44:50.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
   "arOwnSport": false,
   "kind": "general",
   "status": null
