@@ -6662,6 +6662,181 @@
     }
    ]
   },
+  "261": {
+   "name": "Dundee",
+   "league": "sco.1",
+   "fetchedAt": "2026-12-30T22:08:30.813Z",
+   "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Rangers",
+     "home": false,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "St Mirren",
+     "home": true,
+     "gf": 3,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponent": "Motherwell",
+     "home": false,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponent": "Kilmarnock",
+     "home": false,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponent": "Falkirk",
+     "home": true,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-02T19:45Z",
+     "opponent": "Celtic",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-28T15:00Z",
+     "opponent": "Aberdeen",
+     "home": false,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-24T19:45Z",
+     "opponent": "Hibernian",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-21T17:45Z",
+     "opponent": "Heart of Midlothian",
+     "home": true,
+     "gf": 0,
+     "ga": 8,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-07T15:00Z",
+     "opponent": "St Johnstone",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-28T19:45Z",
+     "opponent": "Kilmarnock",
+     "home": true,
+     "gf": 3,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-24T14:00Z",
+     "opponent": "St Mirren",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-17T19:00Z",
+     "opponent": "Rangers",
+     "home": true,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-10T14:00Z",
+     "opponent": "Falkirk",
+     "home": false,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-19T14:00Z",
+     "opponent": "Motherwell",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-06T14:00Z",
+     "opponent": "Heart of Midlothian",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-02T18:45Z",
+     "opponent": "St Johnstone",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-30T14:00Z",
+     "opponent": "Hibernian",
+     "home": true,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-22T16:45Z",
+     "opponent": "Dundee United",
+     "home": false,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-08T14:00Z",
+     "opponent": "Aberdeen",
+     "home": true,
+     "gf": 2,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-03T18:30Z",
+     "opponent": "Celtic",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    }
+   ]
+  },
   "262": {
    "name": "Heart of Midlothian",
    "league": "sco.1",
@@ -7342,6 +7517,173 @@
      "home": false,
      "gf": 2,
      "ga": 1,
+     "competition": ""
+    }
+   ]
+  },
+  "267": {
+   "name": "St Johnstone",
+   "league": "sco.1",
+   "fetchedAt": "2026-12-30T22:08:29.937Z",
+   "matches": [
+    {
+     "date": "2026-12-30T19:45Z",
+     "opponent": "Heart of Midlothian",
+     "home": true,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponent": "Aberdeen",
+     "home": true,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponent": "Hibernian",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponent": "Celtic",
+     "home": false,
+     "gf": 1,
+     "ga": 5,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-02T19:45Z",
+     "opponent": "St Mirren",
+     "home": true,
+     "gf": 1,
+     "ga": 4,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-28T15:00Z",
+     "opponent": "Dundee United",
+     "home": false,
+     "gf": 7,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-21T15:00Z",
+     "opponent": "Falkirk",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-07T15:00Z",
+     "opponent": "Dundee",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-31T15:00Z",
+     "opponent": "Kilmarnock",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-28T19:45Z",
+     "opponent": "Motherwell",
+     "home": true,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-24T14:00Z",
+     "opponent": "Rangers",
+     "home": false,
+     "gf": 0,
+     "ga": 4,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-17T14:00Z",
+     "opponent": "Dundee United",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-11T13:00Z",
+     "opponent": "Aberdeen",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-19T14:00Z",
+     "opponent": "Falkirk",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-09T19:00Z",
+     "opponent": "Celtic",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-06T14:00Z",
+     "opponent": "Hibernian",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-02T18:45Z",
+     "opponent": "Dundee",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-29T14:00Z",
+     "opponent": "Heart of Midlothian",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-08T14:00Z",
+     "opponent": "St Mirren",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-02T13:00Z",
+     "opponent": "Kilmarnock",
+     "home": true,
+     "gf": 4,
+     "ga": 3,
      "competition": ""
     }
    ]
@@ -20347,6 +20689,45 @@
     }
    ]
   },
+  "17797": {
+   "name": "Rangers",
+   "league": "caf.champions",
+   "fetchedAt": "2026-12-30T22:08:30.328Z",
+   "matches": [
+    {
+     "date": "2026-10-23T19:00Z",
+     "opponent": "MC Alger",
+     "home": false,
+     "gf": 0,
+     "ga": 3,
+     "competition": "2nd Leg - MC Alger win 3-2 on aggregate"
+    },
+    {
+     "date": "2026-10-18T13:00Z",
+     "opponent": "MC Alger",
+     "home": true,
+     "gf": 2,
+     "ga": 0,
+     "competition": "1st Leg"
+    },
+    {
+     "date": "2026-09-11T14:00Z",
+     "opponent": "AS Sobemap",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": "2nd Leg - Tied on aggregate - RAN win 5-4 on penalties"
+    },
+    {
+     "date": "2026-09-06T15:00Z",
+     "opponent": "AS Sobemap",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": "1st Leg"
+    }
+   ]
+  },
   "18459": {
    "name": "Al Taawoun",
    "league": "ksa.1",
@@ -23677,5 +24058,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T21:58:18.574Z"
+ "updatedAt": "2026-12-30T22:08:31.164Z"
 }
