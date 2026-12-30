@@ -18,6 +18,48 @@
   "status": null
  },
  {
+  "id": "gdn-cricket-eHnpdRRlQKKfuKC1",
+  "feed": "gdn-cricket",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+  "link": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+  "desc": "<p>Stephen Fleming wants to educate players so they can be better selves after old faults were exposed by South Africa</p><p>In Brisbane, last December, England toiled in the field for 117.3 overs <a href=\"https://www.theguardian.com/sport/2025/dec/06/mitchell-starc-hailed-as-greatest-lefty-of-all-time-after-piling-more-ashes-pain-on-england\">as Australia scored 511</a>, the tall, willowy No 9 Mit",
+  "date": "2026-12-30T12:00:21.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
+  "id": "bbc-cricket-Hzytec9WmOWLnIMW",
+  "feed": "bbc-cricket",
+  "source": "BBC Sport",
+  "weight": 4,
+  "title": "England to discuss moving Root & Brook up order",
+  "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+  "desc": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+  "date": "2026-12-30T12:00:07.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "football-italia-8_1RabiRqGa8agYU",
   "feed": "football-italia",
   "source": "Football Italia",
@@ -26,6 +68,27 @@
   "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links/",
   "desc": "A January deal is not on the cards, yet Gianluigi Donnarumma’s benching in Manchester City’s...",
   "date": "2026-12-30T11:59:42.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "standard-_b5PNid59gwb6cCz",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Transfer news LIVE: Arsenal launch shock move, Nusa update; Man Utd boost; Liverpool done deal; Chelsea latest",
+  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-manzambi-stones-nguessan-b1310010.html",
+  "desc": "Follow the latest news, rumours and gossip as January approaches",
+  "date": "2026-12-30T11:58:43.000Z",
   "tr": {
    "ar": null,
    "fr": null
@@ -1464,27 +1527,6 @@
   "nativeLang": "es",
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-_b5PNid59gwb6cCz",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Transfer news LIVE: Arsenal launch shock move; Man Utd want Stones; Liverpool done deal; Chelsea latest",
-  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-manzambi-stones-nguessan-b1310010.html",
-  "desc": "Follow the latest news, rumours and gossip as January approaches",
-  "date": "2026-12-30T10:35:08.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
   "status": null
  },
  {
@@ -16966,42 +17008,6 @@
   "status": null
  },
  {
-  "id": "marca-es-DmWQDDhLxB047oPo",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Javi Rodríguez: “Los derbis son de los partidos que todos queremos jugar”",
-  "link": "https://www.marca.com/futbol/celta/2026/12/29/javi-rodriguez-derbis-son-partidos-todos-queremos-jugar.html",
-  "desc": "El técnico da por conseguida la permanencia virtual y busca retos mayores",
-  "date": "2026-12-29T08:58:10.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sport1-de-IZ8Z7DNU7x_W80ZF",
-  "feed": "sport1-de",
-  "source": "SPORT1",
-  "weight": 3,
-  "title": "Die wahren Stars in der Doku „Being Uli Hoeneß“",
-  "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/die-wahren-stars-in-der-doku-being-uli-hoeness",
-  "desc": "Vorbild, Feindbild und noch vieles mehr – egal ist Uli Hoeneß niemandem. Was aber bedeutet es eigentlich, mit einem Menschen wie ihm verheiratet zu sein? Was bedeutet es, seine Tochter oder sein Sohn zu sein? Es sind die Antworten auf diese Fragen, die die fünfteilige ARD-Dokumentation „Being Uli Hoeneß“ von vielen bisherigen Annäherungen an den […] The post Die wahren Stars in der Doku „Being Uli",
-  "date": "2026-12-29T08:57:32.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "de",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-eHnpdRRlQKKfuKC1",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -17722,6 +17728,24 @@
   "status": null
  },
  {
+  "id": "bbc-golf-LBZH4ffLUvARECML",
+  "feed": "bbc-golf",
+  "source": "BBC Sport",
+  "weight": 3,
+  "title": "Golf saved my life, now I'm playing for England - amputee Browne",
+  "link": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss",
+  "desc": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
+  "date": "2026-12-30T11:12:33.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "golf",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "bbc-golf-am3bVxrd_zijqApY",
   "feed": "bbc-golf",
   "source": "BBC Sport",
@@ -18180,24 +18204,6 @@
   "link": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
   "desc": "Spain's David Puig pips Justin Rose to win the Nedbank Golf Challenge and finish one shot in front of the Briton.",
   "date": "2026-12-06T16:56:54.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "golf",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "bbc-golf-tX5dmCj7z68szbY5",
-  "feed": "bbc-golf",
-  "source": "BBC Sport",
-  "weight": 3,
-  "title": "McIlroy considers taking break after 2027 Ryder Cup",
-  "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
-  "desc": "Rory McIlroy says \"disappearing for a few months sounds like a nice thing to do\" after the Ryder Cup next September, if the year goes well.",
-  "date": "2026-12-06T10:51:28.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "golf",
