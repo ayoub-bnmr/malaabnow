@@ -1452,6 +1452,27 @@
   "status": null
  },
  {
+  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Forest latest: We deserved to complete Newcastle turnaround, says Glasner",
+  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "desc": "",
+  "date": "2026-12-30T22:31:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "standard-YXktzNnS1ortTlqc",
   "feed": "standard",
   "source": "The Standard",
@@ -11059,27 +11080,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
-  "feed": "sky-transfers",
-  "source": "Sky Sports",
-  "weight": 3,
-  "title": "Forest latest: Talks opened over Sporting left-back",
-  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "desc": "",
-  "date": "2026-12-30T11:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
