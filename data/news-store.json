@@ -1,5 +1,23 @@
 [
  {
+  "id": "ennahar-sport-MlLdFdo33ePja-0m",
+  "feed": "ennahar-sport",
+  "source": "النهار",
+  "weight": 4,
+  "title": "مدرب نيس يحسم موقف بوداوي من مغادرة نيس",
+  "link": "https://www.ennaharonline.com/%d9%85%d8%af%d8%b1%d8%a8-%d9%86%d9%8a%d8%b3-%d9%8a%d8%ad%d8%b3%d9%85-%d9%85%d9%88%d9%82%d9%81-%d8%a8%d9%88%d8%af%d8%a7%d9%88%d9%8a-%d9%85%d9%86-%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d8%a9-%d9%86%d9%8a%d8%b3/",
+  "desc": "حسم مدرب نادي نيس الفرنسي، أوليفييه بانتولوني، الجدل بشأن مستقبل الدولي الجزائري هشام بوداوي، في ظل الأخبار المتداولة حول إمكانية مغادرته الفريق خلال فترة الانتقالات الشتوية الحالية. وأكد بانتولوني، خلال الندوة الصحفية التي عقدها اليوم الخميس، أن لاعب المنتخب الوطني لا يفكر في تغيير الأجواء خلال الميركاتو الشتوي، بعدما جمعته به محادثات بشأن مستقبله مع […] The post مدرب نيس يحسم موقف بوداوي من مغاد",
+  "date": "2026-12-31T21:46:25.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-hqlyVz_LdEVpNJah",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -75,6 +93,27 @@
   "status": null
  },
  {
+  "id": "guardian-EXx880NEpTLywgtl",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+  "link": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+  "desc": "<ul><li><p>Popovic is the first foreign manager to take charge of Ulsan HD FC</p></li><li><p>He announced his exit following the postponement of the Asian Cup</p></li></ul><p>Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team.</p><p>Popovic led the Australians to ⁠the knockout ⁠round",
+  "date": "2026-12-31T21:28:55.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "ennahar-sport-IfJRViZE-sbofVA2",
   "feed": "ennahar-sport",
   "source": "النهار",
@@ -135,7 +174,7 @@
   "weight": 4,
   "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
   "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-  "desc": "<ul><li><p>Blues given permission to talk to Spain striker</p></li><li><p>Everton hope to have new owners for 2027-28 season</p></li></ul><p>Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release clause of €35m (£29m) which is applicable only to Barcelona and English clubs.</p><p>However, the clause in",
+  "desc": "<ul><li><p>Blues given permission to talk to Spain striker</p></li><li><p>Everton hope to have new owners for 2027-28 season</p></li></ul><p>Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs.</p><p>However, the clause incre",
   "date": "2026-12-31T21:00:19.000Z",
   "tr": {
    "ar": null,
@@ -16999,45 +17038,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-YQ-_skUzGAtvKhCJ",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "OFICIAL: Marítimo contrata Idrissa Doumbia para o meio-campo",
-  "link": "https://maisfutebol.iol.pt/maritimo/liga/oficial-maritimo-contrata-idrissa-doumbia-para-o-meio-campo",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b352543d34e6bd88742d059/250\"/> Ex-Sporting estava sem clube desde o verão",
-  "date": "2026-12-30T15:48:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "f365-3SDmcQVtD2OM37yy",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Liverpool ‘finalising’ January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
-  "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
-  "desc": "Liverpool are closing in on a deal for a Ligue 1 striker as Isak struggles for form while Ekitike’s return date remains a mystery.",
-  "date": "2026-12-30T15:47:39.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-tDeHSCfGUSoF3STp",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -22474,6 +22474,24 @@
   "status": null
  },
  {
+  "id": "ennahar-sport-W-7yUfmaKy51Etxk",
+  "feed": "ennahar-sport",
+  "source": "النهار",
+  "weight": 4,
+  "title": "حاج رجم يباشر مهامه على رأس مولودية الجزائر بزيارة اللاعبين",
+  "link": "https://www.ennaharonline.com/%d8%ad%d8%a7%d8%ac-%d8%b1%d8%ac%d9%85-%d9%8a%d8%a8%d8%a7%d8%b4%d8%b1-%d9%85%d9%87%d8%a7%d9%85%d9%87-%d8%b9%d9%84%d9%89-%d8%b1%d8%a3%d8%b3-%d9%85%d9%88%d9%84%d9%88%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac/",
+  "desc": "باشر محمد حكيم حاج رجم، مهامه رئيساً لمجلس إدارة نادي مولودية الجزائر، عقب تعيينه رئيساً لمجلس إدارة مولودية الجزائر، خلفاً لمحمد عرابي يعقوبي، من طرف مجمع سوناطراك. وفي أول خرجة له بعد عودته لتولي منصب رئيس مجلس الإدارة، اليوم الخميس، زار حاج رجم اللاعبين والطاقم الفني بمركز التحضيرات “عبد الرحمن عوف – بابا حمود” بزرالدة، […] The post حاج رجم يباشر مهامه على رأس مولودية الجزائر بزيارة اللاعبين ap",
+  "date": "2026-12-31T22:00:08.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "ennahar-sport-MlLdFdo33ePja-0m",
   "feed": "ennahar-sport",
   "source": "النهار",
@@ -22860,24 +22878,6 @@
   "link": "https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d8%aa%d8%a8%d8%a7%d8%af%d9%84%d9%8a%d8%a9-%d8%aa%d9%82%d8%b1%d8%a8-%d8%a3%d8%a8%d9%88-%d8%ae%d9%84%d8%a7%d9%84-%d9%85%d9%86-%d9%83%d8%a7%d9%84%d9%8a%d8%a7%d8%b1%d9%8a-1864815.html",
   "desc": "فتح نادي كالياري الإيطالي باب المفاوضات مع مسؤولي تورينو، للاستفسار عن إمكانية التعاقد مع الدولي المغربي زكرياء أبو خلال خلال فترة الانتقالات الشتوية، في إطار مساعيه لتعزيز خطه الهجومي خلال النصف الثاني من الموسم. وذكر موقع «توتو كالياري»، الخميس، نقلا عن الصحافي الإيطالي لوكا تشيركيوني، أن الصيغة المقترحة لإتمام الصفقة تتمثل في استعارة المهاجم المغربي […] The post صفقة تبادلية تقرب أبو خلال من كا",
   "date": "2026-12-31T17:38:06.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "ennahar-sport-PUM3WzJDkmsZyPKV",
-  "feed": "ennahar-sport",
-  "source": "النهار",
-  "weight": 4,
-  "title": "بدران هدّافا ويقود ريمونتادا ضمك في البطولة السعودية",
-  "link": "https://www.ennaharonline.com/%d8%a8%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%af%d8%b1%d8%a7%d9%86-%d9%87%d8%af%d9%91%d8%a7%d9%81%d8%a7-%d9%88%d9%8a%d9%82%d9%88%d8%af-%d8%b1%d9%8a%d9%85%d9%88%d9%86%d8%aa%d8%a7%d8%af/",
-  "desc": "قاد الدولي الجزائري عبد القادر بدران فريقه ضمك لتحقيق ريمونتادا مثيرة أمام الجبلين، بعدما سجل هدف الفوز من ركلة جزاء في الدقيقة 90+7، ليمنح فريقه انتصاراً ثميناً بنتيجة 2-1، في المواجهة التي جمعتهما اليوم الخميس، لحساب الجولة الـ17 من دوري يلو السعودي. وكان ضمك متأخراً في النتيجة بهدف دون رد، بعدما نجح الجبلين في افتتاح […] The post بدران هدّافا ويقود ريمونتادا ضمك في البطولة السعودية appeared fir",
-  "date": "2026-12-31T17:31:05.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
