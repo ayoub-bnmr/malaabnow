@@ -103,3 +103,25 @@
 {"ts":"2026-12-30T08:14Z","check":"hourly-slots","site":"malaabnow","pages":{"all10":"ad>=1 pop=1"},"render":"/fr/ ad slot 90px + iframe 90px, popads loader present","verdict":"stable"}
 {"ts":"2026-12-30T08:45Z","check":"install-change","site":"malaabnow","page":"all","slot":"top","brand":null,"text":null,"verdict":"wrapper iframe removed, Adsterra direct","note":"commit b9fa2c3a925, live build d5e34b67766; 0 pages with srcdoc, 11713 pages with one invoke.js unit, responsive 728x90/320x50 by viewport at parse time; no creative served by the network"}
 {"ts":"2026-12-30T09:03Z","check":"install-change","site":"malaabnow","page":"all","slot":"below content (300x250)","brand":"hilltopads zone 7803065","text":"creative 'NEXT PAGE'","verdict":"fills","note":"commit ba78582a06b, live build 35a7875ef48; one unit per page under the page content, direct script, no wrapper iframe; Adsterra slot untouched above"}
+{"ts":"2026-12-30T10:15Z","check":"hourly-slots","site":"malaabnow","pages":{"all9":"adsterra=1 hilltop=1 pop=1 srcdoc=0"},"render":"/ar/news/ Adsterra unit present (no fill), Hilltop 300x250 fills","verdict":"stable"}
+{"ts":"2026-12-30T11:15Z","check":"hourly-slots","site":"malaabnow","pages":{"all9":"adsterra=1 hilltop=1 pop=1"},"render":"/en/league/eng.1/ Adsterra unit present (no fill), Hilltop 300x250 fills, table renders","verdict":"stable"}
+{"ts":"2026-12-30T12:15Z","check":"hourly-slots","site":"malaabnow","pages":{"all9":"adsterra=1 hilltop=1 pop=1"},"render":"/en/news/ Adsterra unit present (no fill), Hilltop 300x250 fills","verdict":"stable"}
+{"ts":"2026-12-30T13:15Z","check":"hourly-slots","site":"malaabnow","pages":{"all9":"adsterra=1 hilltop=1 pop=1"},"render":"/es/ Adsterra unit present (no fill), Hilltop 300x250 fills","verdict":"stable"}
+{"date": "2026-12-31", "page": "/ar/ home", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "creative rotated during the visit"}
+{"date": "2026-12-31", "page": "/ar/ home", "slot": "mid native", "brand": "adsterra-native", "text": "free-football-stream promo in the rotation", "verdict": "stream-promo", "note": "mixed with VPN ads"}
+{"date": "2026-12-31", "page": "/ar/ home", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "no stream copy seen"}
+{"date": "2026-12-31", "page": "/en/ home", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "same slot geometry as ar"}
+{"date": "2026-12-31", "page": "/en/ home", "slot": "mid native", "brand": "adsterra-native", "text": "VPN/privacy promo in the rotation", "verdict": "privacy-vpn", "note": "no stream copy at this load"}
+{"date": "2026-12-31", "page": "/en/ home", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "no stream copy seen"}
+{"date": "2026-12-31", "page": "/ar/match/401913210/", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "match page"}
+{"date": "2026-12-31", "page": "/ar/match/401913210/", "slot": "mid native", "brand": "adsterra-native", "text": "stream promo for a US basketball final", "verdict": "stream-promo", "note": "match page, native sits above the live commentary block"}
+{"date": "2026-12-31", "page": "/ar/match/401913210/", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "match page"}
+{"date": "2026-12-31", "page": "/ar/league/eng.1/", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "league page"}
+{"date": "2026-12-31", "page": "/ar/league/eng.1/", "slot": "mid native", "brand": "adsterra-native", "text": "cricket playoff stream promo", "verdict": "stream-promo", "note": "league page"}
+{"date": "2026-12-31", "page": "/ar/league/eng.1/", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "league page"}
+{"date": "2026-12-31", "page": "/ar/date/2026-12-31/", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "day page"}
+{"date": "2026-12-31", "page": "/ar/date/2026-12-31/", "slot": "mid native", "brand": "adsterra-native", "text": "security/VPN warning-style promo", "verdict": "privacy-vpn", "note": "day page"}
+{"date": "2026-12-31", "page": "/ar/date/2026-12-31/", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "day page"}
+{"date": "2026-12-31", "page": "/ar/news/", "slot": "top 728x90", "brand": "adsterra", "text": "filled 728x90", "verdict": "other", "note": "news index"}
+{"date": "2026-12-31", "page": "/ar/news/", "slot": "mid native", "brand": "adsterra-native", "text": "live-sport promo in the rotation", "verdict": "stream-promo", "note": "news index"}
+{"date": "2026-12-31", "page": "/ar/news/", "slot": "bottom 300x250", "brand": "hilltopads", "text": "filled 300x250", "verdict": "other", "note": "news index"}
