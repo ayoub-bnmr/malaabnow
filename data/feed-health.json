@@ -394,6 +394,7 @@
   "bbc-basketball": 18
  },
  "2026-12-31": {
+  "corrieresport-it": 30,
   "standard": 25,
   "bbc": 25,
   "rmc-fr": 30,
@@ -408,7 +409,6 @@
   "sky": 12,
   "fourfourtwo": 14,
   "ansa-it": 30,
-  "corrieresport-it": 30,
   "hurriyet-tr": 6,
   "sport1-de": 10,
   "spiegel-de": 19,
@@ -416,9 +416,9 @@
   "bbc-gossip": 24,
   "sport360": 8,
   "fotomac-tr": 30,
-  "almountakhab": 28,
-  "ennahar-sport": 10,
   "hespress-sport": 12,
+  "almountakhab": 27,
+  "ennahar-sport": 10,
   "sky-arabic-sport": 10,
   "f24-arabic-sport": 21,
   "cnn-arabic-sport": 6,

@@ -1,5 +1,23 @@
 [
  {
+  "id": "corrieresport-it-KBJzGlA4i0NONu-A",
+  "feed": "corrieresport-it",
+  "source": "Corriere dello Sport",
+  "weight": 3,
+  "title": "I numeri della D: nel girone G già realizzate 442 reti (in media 2,89 gol a partita)",
+  "link": "https://www.corrieredellosport.it/news/calcio/serie-d/2026/12/31-153611798/i_numeri_della_d_nel_girone_g_gi_realizzate_442_reti_in_media_2_89_gol_a_partita_/",
+  "desc": "Al giro di boa nel campionato in archivio 1.376 partite disputate in 17 giornate",
+  "date": "2026-12-31T20:35:46.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "it",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "almountakhab-Fm8C-3Fod9nVl7-G",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -17023,27 +17041,6 @@
   "status": null
  },
  {
-  "id": "f365-UOIVXQ9bathtLSS_",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Fulham vs Arsenal prediction: The Gunners to end their long wait for an away win",
-  "link": "https://www.football365.com/match-preview/fulham-vs-arsenal-prediction-the-gunners-to-end-their-long-wait-for-an-away-win",
-  "desc": "All the team news and predictions ahead of the Premier League clash between Fulham and Arsenal.",
-  "date": "2026-12-30T15:37:35.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "gdn-cricket-tDeHSCfGUSoF3STp",
   "feed": "gdn-cricket",
   "source": "The Guardian",
@@ -22480,6 +22477,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-9vyvPe21QQWBDIoP",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "السعيدي مدربا جديدا للوداد الفاسي",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d8%b9%d9%8a%d8%af%d9%8a-%d9%85%d8%af%d8%b1%d8%a8%d8%a7-%d8%ac%d8%af%d9%8a%d8%af%d8%a7-%d9%84%d9%84%d9%88%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-1864859.html",
+  "desc": "علمت “هسبورت” من مصدر مطلع، أن الوداد الرياضي الفاسي حسم اتفاقه مع الإطار الوطني عبد الرحيم السعيدي لتولي قيادة العارضة التقنية للفريق، خلفًا لمحمد البكاري، الذي غادر منصبه بعد الانفصال عنه بالتراضي. وأوضح المصدر نفسه، أنه من المنتظر أن يشرف السعيدي، الذي سبق له حمل قميص الوداد الفاسي وتدريب مولودية وجدة، على أول حصة تدريبية […] The post السعيدي مدربا جديدا للوداد الفاسي appeared first on Hespress",
+  "date": "2026-12-31T20:20:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "almountakhab-Fm8C-3Fod9nVl7-G",
   "feed": "almountakhab",
   "source": "المنتخب",
@@ -23178,24 +23193,6 @@
   "arNative": true,
   "nativeLang": null,
   "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "sky-arabic-sport-jTdVagLakIhn06OX",
-  "feed": "sky-arabic-sport",
-  "source": "سكاي نيوز عربية",
-  "weight": 4,
-  "title": "مباراة حضرها بن غفير في إسرائيل.. الأزمة تصل لـ\"فيفا\"",
-  "link": "https://www.skynewsarabia.com/sport/1914841-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AD%D8%B6%D8%B1%D9%87%D8%A7-%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%AA%D8%B5%D9%84-%D9%84-%D9%81%D9%8A%D9%81%D8%A7",
-  "desc": "قدم تحالف القائمة المشتركة الذي يضم أحزابا عربية في إسرائيل، شكوى إلى الاتحاد الدولي لكرة القدم (فيفا)، تطالب بالتحقيق بشأن هتافات عنصرية أطلقها مشجعون لنادي \"بيتار القدس\" خلال مباراة أمام فريق \"بني سخنين\" في الدوري الإسرائيلي.",
-  "date": "2026-12-31T09:32:33.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": false,
   "kind": null,
   "status": null
  },
