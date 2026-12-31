@@ -18672,6 +18672,149 @@
     }
    ]
   },
+  "8363": {
+   "name": "Al Ettifaq",
+   "league": "ksa.1",
+   "fetchedAt": "2026-12-31T15:36:13.340Z",
+   "matches": [
+    {
+     "date": "2026-12-31T13:10Z",
+     "opponent": "Al Fayha",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-15T17:00Z",
+     "opponent": "Al Ahli",
+     "home": false,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-12T14:25Z",
+     "opponent": "Al Hazem",
+     "home": true,
+     "gf": 2,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-03T14:40Z",
+     "opponent": "Al Shabab",
+     "home": false,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-28T14:20Z",
+     "opponent": "Al Hilal",
+     "home": true,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-31T13:30Z",
+     "opponent": "Al Taawoun",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-24T15:05Z",
+     "opponent": "Al Kholood",
+     "home": false,
+     "gf": 3,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-20T18:00Z",
+     "opponent": "Al Ittihad",
+     "home": true,
+     "gf": 1,
+     "ga": 4,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-17T15:40Z",
+     "opponent": "Neom SC",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-10T14:55Z",
+     "opponent": "Al Khaleej",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-11T15:25Z",
+     "opponent": "Al Qadsiah",
+     "home": false,
+     "gf": 3,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-08T15:30Z",
+     "opponent": "Al Faisaly",
+     "home": true,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-04T16:00Z",
+     "opponent": "Abha",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-29T18:00Z",
+     "opponent": "Al Diriyah",
+     "home": true,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-25T18:00Z",
+     "opponent": "Al Nassr",
+     "home": true,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-22T15:45Z",
+     "opponent": "Al Fateh",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-14T18:00Z",
+     "opponent": "Al Riyadh",
+     "home": true,
+     "gf": 4,
+     "ga": 2,
+     "competition": ""
+    }
+   ]
+  },
   "8377": {
    "name": "Esperance Sportive de Tunis",
    "league": "caf.champions",
@@ -22582,6 +22725,149 @@
     }
    ]
   },
+  "21827": {
+   "name": "Al Fayha",
+   "league": "ksa.1",
+   "fetchedAt": "2026-12-31T15:36:13.761Z",
+   "matches": [
+    {
+     "date": "2026-12-31T13:10Z",
+     "opponent": "Al Ettifaq",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-16T16:00Z",
+     "opponent": "Al Nassr",
+     "home": true,
+     "gf": 2,
+     "ga": 4,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-10T17:30Z",
+     "opponent": "Al Diriyah",
+     "home": false,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-12-05T12:15Z",
+     "opponent": "Al Fateh",
+     "home": true,
+     "gf": 3,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-11-27T14:20Z",
+     "opponent": "Al Qadsiah",
+     "home": false,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-31T14:55Z",
+     "opponent": "Al Faisaly",
+     "home": true,
+     "gf": 4,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-22T13:40Z",
+     "opponent": "Al Hazem",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-19T15:05Z",
+     "opponent": "Al Ahli",
+     "home": true,
+     "gf": 2,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-15T14:50Z",
+     "opponent": "Al Khaleej",
+     "home": false,
+     "gf": 0,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-10-11T13:40Z",
+     "opponent": "Al Riyadh",
+     "home": true,
+     "gf": 1,
+     "ga": 1,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-12T18:00Z",
+     "opponent": "Al Shabab",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-08T18:00Z",
+     "opponent": "Al Ittihad",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-09-03T15:55Z",
+     "opponent": "Al Kholood",
+     "home": true,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-28T16:00Z",
+     "opponent": "Abha",
+     "home": true,
+     "gf": 3,
+     "ga": 2,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-25T16:10Z",
+     "opponent": "Al Taawoun",
+     "home": false,
+     "gf": 0,
+     "ga": 0,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-20T18:00Z",
+     "opponent": "Al Hilal",
+     "home": true,
+     "gf": 0,
+     "ga": 3,
+     "competition": ""
+    },
+    {
+     "date": "2026-08-14T16:50Z",
+     "opponent": "Neom SC",
+     "home": false,
+     "gf": 1,
+     "ga": 2,
+     "competition": ""
+    }
+   ]
+  },
   "21829": {
    "name": "Al Khaleej",
    "league": "ksa.1",
@@ -24106,5 +24392,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-31T15:21:33.458Z"
+ "updatedAt": "2026-12-31T15:36:14.111Z"
 }
