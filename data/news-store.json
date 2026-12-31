@@ -1,5 +1,44 @@
 [
  {
+  "id": "marca-es-1bbMSn84UqATXFDy",
+  "feed": "marca-es",
+  "source": "Marca",
+  "weight": 3,
+  "title": "El Santos cumplirá hasta 2028 el contrato del malogrado Diógenes",
+  "link": "https://www.marca.com/futbol/2026/12/31/santos-cumplira-2028-contrato-malogrado-diogenes.html",
+  "desc": "El club brasileño pagará íntegro el vínculo del portero, que murió en Búzios a los 25 años junto a su hijo, su madre y la niñera del bebé en un accidente de lancha",
+  "date": "2026-12-31T08:16:17.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "f365-rlb7ulhQljvhxNf-",
+  "feed": "f365",
+  "source": "Football365",
+  "weight": 3,
+  "title": "Manchester City and Infantino among 2026 villains of football as heroes crowned too",
+  "link": "https://www.football365.com/news/2026-heroes-villains-infantino-bellingham-man-city",
+  "desc": "Gianni Infantino, Manchester City were among the villains of 2026, with Jude Bellingham one of the sport’s heroes this calendar year.",
+  "date": "2026-12-31T08:12:27.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "bbc-NxR1k0BdtSA5zfGZ",
   "feed": "bbc",
   "source": "BBC Sport",
@@ -16975,50 +17014,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-HOnMQNPzgO8Bm-Ht",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Roberto De Zerbi slams referee in Tottenham draw amid Fabian Hurzeler disagreement: ‘Not clear’",
-  "link": "https://www.standard.co.uk/sport/football/de-zerbi-hurzeler-referee-tottenham-brighton-b1310565.html",
-  "desc": "Spurs boss was unimpressed by Jarred Gillett’s handling of two flashpoints in Brighton stalemate",
-  "date": "2026-12-29T22:45:21.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Roberto De Zerbi critique l’arbitre lors du match nul contre Tottenham dans un contexte de désaccord avec Fabian Hurzeler : « Pas clair »"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-COcR-NY9YpKmk1Kc",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-  "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-  "desc": "<p>Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Continue reading...</a>",
-  "date": "2026-12-29T22:44:54.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Actualités de la Premier League : Arteta laisse entendre qu'il fera davantage jouer Dowman, Pochettino évite de parler du classement"
-  },
-  "trDesc": {
-   "fr": "<p>L'entraîneur d'Arsenal déclare que l'adolescent «&nbsp;a besoin de se sentir important&nbsp;» alors que son homologue de Manchester United fait un aveu cinglant.</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Poursuivre la lecture…</a>"
-  },
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
