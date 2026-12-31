@@ -394,12 +394,13 @@
   "bbc-basketball": 18
  },
  "2026-12-31": {
-  "standard": 25,
   "corrieresport-it": 30,
+  "rmc-fr": 30,
+  "standard": 25,
+  "guardian": 25,
   "fourfourtwo": 11,
   "md-es": 30,
   "marca-es": 30,
-  "rmc-fr": 30,
   "hurriyet-tr": 5,
   "sport1-de": 10,
   "sofoot-fr": 30,
@@ -407,7 +408,6 @@
   "marca": 25,
   "maisfutebol-pt": 19,
   "f365": 25,
-  "guardian": 25,
   "sky-transfers": 19,
   "sky": 7,
   "ansa-it": 30,
