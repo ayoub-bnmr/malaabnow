@@ -1,5 +1,26 @@
 [
  {
+  "id": "bbc-dw3A6FxJu7Xr5ULC",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+  "desc": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+  "date": "2026-12-31T20:39:11.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "corrieresport-it-KBJzGlA4i0NONu-A",
   "feed": "corrieresport-it",
   "source": "Corriere dello Sport",
@@ -15,6 +36,24 @@
   "nativeLang": "it",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "hespress-sport-9vyvPe21QQWBDIoP",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "السعيدي مدربا جديدا للوداد الفاسي",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d8%b9%d9%8a%d8%af%d9%8a-%d9%85%d8%af%d8%b1%d8%a8%d8%a7-%d8%ac%d8%af%d9%8a%d8%af%d8%a7-%d9%84%d9%84%d9%88%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-1864859.html",
+  "desc": "علمت “هسبورت” من مصدر مطلع، أن الوداد الرياضي الفاسي حسم اتفاقه مع الإطار الوطني عبد الرحيم السعيدي لتولي قيادة العارضة التقنية للفريق، خلفًا لمحمد البكاري، الذي غادر منصبه بعد الانفصال عنه بالتراضي. وأوضح المصدر نفسه، أنه من المنتظر أن يشرف السعيدي، الذي سبق له حمل قميص الوداد الفاسي وتدريب مولودية وجدة، على أول حصة تدريبية […] The post السعيدي مدربا جديدا للوداد الفاسي appeared first on Hespress",
+  "date": "2026-12-31T20:20:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -17002,42 +17041,6 @@
   "nativeLang": null,
   "arOwnSport": true,
   "kind": null,
-  "status": null
- },
- {
-  "id": "md-es-0b99wsk1xGBV0MVC",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Grimaldo, Baena y Hancko: los dueños de las estadísticas del Atlético",
-  "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261230/1004268323/grimaldo-baena-hancko-duenos-estadisticas-atletico.html",
-  "desc": "El primer tramo del curso 2026-27 del <b>Atlético de Madrid</b> encuentra su reflejo más fiel en los datos avanzados de <b>LaLiga</b>, la <b>Champions League </b>y la <b>Copa del Rey. </b>",
-  "date": "2026-12-30T15:40:49.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "ansa-it-f70gEtltswicyewF",
-  "feed": "ansa-it",
-  "source": "ANSA",
-  "weight": 3,
-  "title": "Premier League: Everton-City a reti bianche, super parata del sostituto di Donnarumma",
-  "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-everton-city-a-reti-bianche-super-parata-sostituto-di-donnarumma_424eb5b9-8802-4d53-80ee-66f1e2d2a63d.html",
-  "desc": "L'Arsenal capolista resta a 3 punti d distanza",
-  "date": "2026-12-30T15:38:15.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "it",
-  "arOwnSport": false,
-  "kind": "general",
   "status": null
  },
  {
