@@ -2011,3 +2011,4 @@
 {"key":"2026-12-31|Central Coast Mariners FC|Melbourne City FC","date":"2026-12-31T08:00Z","home":"Central Coast Mariners FC","away":"Melbourne City FC","hs":"2","as":"5","competition":"aus.1","source":"match-archive","fetchedAt":"2026-12-31T09:54:33.795Z","id":"401892110"}
 {"key":"2026-12-31|Felgueiras 1932|Estrela","date":"2026-12-31T11:00Z","home":"Felgueiras 1932","away":"Estrela","hs":"2","as":"0","competition":"","source":"match-archive","fetchedAt":"2026-12-31T13:01:28.003Z","id":"401931826"}
 {"key":"2026-12-31|Al Ettifaq|Al Fayha","date":"2026-12-31T13:10Z","home":"Al Ettifaq","away":"Al Fayha","hs":"2","as":"1","competition":"ksa.1","source":"match-archive","fetchedAt":"2026-12-31T15:16:08.416Z","id":"401900844"}
+{"key":"2026-12-31|Al Kholood|Al Hazem","date":"2026-12-31T15:10Z","home":"Al Kholood","away":"Al Hazem","hs":"1","as":"3","competition":"ksa.1","source":"match-archive","fetchedAt":"2026-12-31T17:21:11.115Z","id":"401900842"}
