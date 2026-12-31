@@ -110,6 +110,86 @@
   "pin": false
  },
  {
+  "id": "marca-es-1I1kZLD8S8tJ98lK",
+  "title": "El Real Madrid cierra el fichaje de JJ Gabriel",
+  "source": "Marca",
+  "date": "2026-12-31T16:36:01.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-7z4RUREFylOv1N2e",
+  "title": "Olympique de Marseille : Bruno Genesio s’exprime à propos du cas Keyliane Abdallah",
+  "source": "So Foot",
+  "date": "2026-12-31T16:35:41.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-Sq9DJoeNu-gGqW7m",
+  "title": "JJ Gabriel: Manchester United to bank ‘significant’ transfer fee as Real Madrid deal agreed",
+  "source": "The Standard",
+  "date": "2026-12-31T16:33:43.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-7co5PB09QwwTVI62",
+  "title": "Serie A: Cagliari-Genoa in campo il 2 gennaio alle 12.30 DIRETTA",
+  "source": "ANSA",
+  "date": "2026-12-31T16:32:15.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-5Zi_JKcdKd6nGE5s",
+  "title": "Liverpool",
+  "source": "RMC Sport",
+  "date": "2026-12-31T16:30:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-1-M5lKLEHYmsLVpJ",
+  "title": "Bayern Munich",
+  "source": "RMC Sport",
+  "date": "2026-12-31T16:30:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-IbbfR_OkBT2sqJdy",
+  "title": "Mercato: le Bayern Munich fait le forcing pour Rio Ngumoha, la pépite de Liverpool",
+  "source": "RMC Sport",
+  "date": "2026-12-31T16:30:32.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-vLYwauE9yoo6g6iN",
+  "title": "Con goles como este, JJ Gabriel llamó la atención del Real Madrid",
+  "source": "Marca",
+  "date": "2026-12-31T16:29:33.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-FGVt05mSY5xGz_1y",
+  "title": "Real Madrid agree to sign Gabriel on three-year deal",
+  "source": "BBC Sport",
+  "date": "2026-12-31T16:28:02.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-6PeqKP61rdEOlUaT",
+  "title": "Dorgu ancora titolare, lo United manda un altro messaggio a Juve e Roma",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-31T16:25:45.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "ansa-it-PGE5UutZRJeea-mA",
   "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
   "source": "ANSA",
@@ -118,10 +198,26 @@
   "pin": false
  },
  {
+  "id": "sofoot-fr-bnvrN3PefVruWer8",
+  "title": "Giovanni Leoni a enfin fait son retour sous le maillot de Liverpool, 463 jours après s’être rompu les ligaments croisés",
+  "source": "So Foot",
+  "date": "2026-12-31T16:23:38.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "f365-K0ditMDV68q4Ws3-",
   "title": "Man Utd: Romano reveals ‘here we go’ for first 2027 transfer as Real Madrid deal ‘signed and sealed’",
   "source": "Football365",
   "date": "2026-12-31T16:22:38.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-a_t72DAqY8ghj91s",
+  "title": "El Nápoles anuncia el fichaje de André Luiz",
+  "source": "Mundo Deportivo",
+  "date": "2026-12-31T16:22:31.000Z",
   "images": {},
   "pin": false
  },
@@ -215,7 +311,7 @@
  },
  {
   "id": "marca-es-3yNLADMJT7u5o3KF",
-  "title": "El Eldense ficha a Alexis García tras pagar su cláusula al Sant Andreu",
+  "title": "Alexis García, descaro para la ofensiva del Eldense",
   "source": "Marca",
   "date": "2026-12-31T16:09:39.000Z",
   "images": {},
@@ -962,14 +1058,6 @@
   "title": "Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu",
   "source": "Hürriyet",
   "date": "2026-12-31T14:09:58.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-5Zi_JKcdKd6nGE5s",
-  "title": "Liverpool",
-  "source": "RMC Sport",
-  "date": "2026-12-31T14:08:23.000Z",
   "images": {},
   "pin": false
  },
@@ -6638,14 +6726,6 @@
   "pin": false
  },
  {
-  "id": "ansa-it-7co5PB09QwwTVI62",
-  "title": "Serie A: Cagliari-Genoa in campo il 2 gennaio alle 12.30 DIRETTA",
-  "source": "ANSA",
-  "date": "2026-12-30T15:37:15.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "md-es-wRdz0JO_fr8XPN2N",
   "title": "Las mejores fotos de las vacaciones de Navidad de los jugadores del Barça",
   "source": "Mundo Deportivo",
@@ -7226,86 +7306,6 @@
   "title": "El Real Madrid lamenta el fallecimiento de Diógenes Vinicius",
   "source": "Mundo Deportivo",
   "date": "2026-12-30T13:38:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-kJAZ4rakxC0KEr2X",
-  "title": "Osasuna recupera a toda su plantilla antes de visitar a la Real Sociedad",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-30T13:37:24.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-SOjMCDgHfWm98ZR8",
-  "title": "Benfica-Sporting: PSP conclui operação de segurança com quatro detenções",
-  "source": "Maisfutebol",
-  "date": "2026-12-30T13:37:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-j7c2cOOtCa4HxtuN",
-  "title": "البارصا يتابع عن كثب وضع بونيدا باياكس",
-  "source": "المنتخب",
-  "date": "2026-12-30T13:36:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-RyFi8C1ZnK3EyM69",
-  "title": "Santos décrète un \"deuil de trois jours\" après la mort de son gardien Diógenes à 25 ans",
-  "source": "RMC Sport",
-  "date": "2026-12-30T13:35:14.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-XVxCCymFH73VFuMW",
-  "title": "Aguirre: \"Es una semana clave para nuestro futuro y creo que el equipo es consciente\"",
-  "source": "Marca",
-  "date": "2026-12-30T13:34:46.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "football-italia-dB3fAWlomv8JYXqG",
-  "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
-  "source": "Football Italia",
-  "date": "2026-12-30T13:33:52.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-B_T6YaNv9HY_fJz9",
-  "title": "Brésil : L’agent de Diógenes salue l’aide apportée par Neymar pour retrouver le gardien",
-  "source": "So Foot",
-  "date": "2026-12-30T13:31:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sport1-de-OFM25kOdugekauHR",
-  "title": "Union trennt sich von Juranovic",
-  "source": "SPORT1",
-  "date": "2026-12-30T13:29:34.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-Mzpzygq_-qhswJ4-",
-  "title": "Thiago Pitarch: \"Mourinho me dijo que le daba pena que me fuera\"",
-  "source": "Marca",
-  "date": "2026-12-30T13:25:38.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sport1-de-yxxaRmSOL21hf4dG",
-  "title": "Juve-Legende Del Piero mit wilder Idee: „Zehn gegen zehn“ statt elf gegen elf",
-  "source": "SPORT1",
-  "date": "2026-12-30T13:23:52.000Z",
   "images": {},
   "pin": false
  },
@@ -9726,8 +9726,16 @@
   "pin": false
  },
  {
+  "id": "almountakhab-3KB8byt1lMqY0zG-",
+  "title": "محمد وهبي وساكرامينطو يجددان التواصل مع وائل موحيا.. هل يتراجع عن اختيار ألمانيا؟",
+  "source": "المنتخب",
+  "date": "2026-12-31T16:31:44.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "almountakhab-nn2vRx1waLd8EoEk",
-  "title": "المليوي يوضح ما قام به بعد جدل الإحتفال بهدفه: «لم أقصد جماهير بركان»",
+  "title": "لمليوي يوضح ما قام به بعد جدل الإحتفال بهدفه: «لم أقصد جماهير بركان»",
   "source": "المنتخب",
   "date": "2026-12-31T16:01:43.000Z",
   "images": {},
@@ -10034,14 +10042,6 @@
   "title": "شباب قسنطينة يفرض التعادل على شباب بلوزداد في نيلسون مانديلا",
   "source": "النهار",
   "date": "2026-12-30T21:25:26.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-M_UBMYMKN-TOO5eP",
-  "title": "مدرب راسينغ سانطاندير: زابيري واحد من أفضل اللاعبين الذين دربتهم",
-  "source": "المنتخب",
-  "date": "2026-12-30T21:15:26.000Z",
   "images": {},
   "pin": false
  },
