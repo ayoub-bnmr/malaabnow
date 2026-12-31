@@ -1,5 +1,23 @@
 [
  {
+  "id": "hespress-sport-z0LA5Sr4YcwCWL31",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "الزابيري يصاب في تدريب سانتاندير",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d9%8a%d8%b5%d8%a7%d8%a8-%d9%81%d9%8a-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%b3%d8%a7%d9%86%d8%aa%d8%a7%d9%86%d8%af%d9%8a%d8%b1-1864948.html",
+  "desc": "أثار الدولي المغربي ياسر الزابيري بعض القلق خلال الحصة التدريبية المفتوحة التي خاضها راسينغ سانتاندير لكرة القدم، اليوم الخميس، بملعب “إلساردينيرو”، بعدما اضطر إلى مغادرة التدريبات قبل نهايتها بسبب انزعاجات بدنية، قبل أن يطمئن المدرب خوسيه ألبرتو بشأن جاهزيته للمباراة المقبلة أمام أتلتيك بلباو. وأوضح مدرب راسينغ سانتاندير أن ما يعاني منه المهاجم المغربي لا […] The post الزابيري يصاب في تدريب سانتا",
+  "date": "2026-12-31T23:07:43.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "ennahar-sport-MVUHYbaWvZ4VKVKZ",
   "feed": "ennahar-sport",
   "source": "النهار",
@@ -17018,24 +17036,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "marca-es-0hZfs-QTKPCj3n0h",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\"",
-  "link": "https://www.marca.com/futbol/athletic/2026/12/30/eder-garcia-regresa-athletic-me-llamaron-me-dijeron-contaban.html",
-  "desc": "Marcó el primer tanto, un golazo, de los célticos, que alcanzan la séptima plaza tras ocho jornadas sin perder",
-  "date": "2026-12-30T15:53:18.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
   "arOwnSport": false,
   "kind": "general",
   "status": null
