@@ -7774,14 +7774,6 @@
   "pin": false
  },
  {
-  "id": "bbc-rugby-DP1ZZpDjlCPqGaHT",
-  "title": "Exeter seal dramatic win over Saracens in Prem",
-  "source": "BBC Sport",
-  "date": "2026-12-27T17:58:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-rugby-ehatDVbwwfQxWmKH",
   "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
   "source": "BBC Sport",
@@ -7946,6 +7938,14 @@
   "title": "All Black Beauden Barrett to join Bristol in 2027 on reported £1m-a-year deal",
   "source": "The Guardian",
   "date": "2026-12-14T07:00:26.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "gdn-rugby-texT8RDdXJnjOSYR",
+  "title": "Hansen’s all-round display leads Connacht to Champions Cup win at Exeter",
+  "source": "The Guardian",
+  "date": "2026-12-13T15:20:28.000Z",
   "images": {},
   "pin": false
  },

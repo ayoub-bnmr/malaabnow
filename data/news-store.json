@@ -432,7 +432,7 @@
   "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
   "date": "2026-12-30T23:56:18.000Z",
   "tr": {
-   "ar": null,
+   "ar": "مانشستر يونايتد بدأ يلعب مثل فريق بوكيتينو - هارت",
    "fr": "Manchester United commence à jouer comme une équipe de Pochettino - Hart"
   },
   "trDesc": {
@@ -861,7 +861,9 @@
    "ar": null,
    "fr": "« Je suis tellement heureux » : Pochettino fait l'éloge de Manchester United après sa victoire contre Sunderland"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Mauricio Pochettino exprime sa joie après que Manchester United a enchaîné deux victoires consécutives en Premier League, suite à un succès 2-0 contre Sunderland en Premier League."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1075,7 +1077,7 @@
   "date": "2026-12-30T22:45:49.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal : Mikel Arteta réagit au chant en l'honneur de Myles Lewis-Skelly et confirme sa position concernant les transferts"
   },
   "trDesc": {},
   "sport": null,
@@ -1132,7 +1134,7 @@
   "date": "2026-12-30T22:42:19.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Nottingham Forest réagit et arrache le match nul contre Newcastle"
   },
   "trDesc": {},
   "sport": null,
@@ -1207,7 +1209,7 @@
   "date": "2026-12-30T22:37:24.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Liverpool revient en force et écrase Aston Villa réduit à dix après un carton rouge controversé"
   },
   "trDesc": {},
   "sport": null,
@@ -1246,7 +1248,7 @@
   "date": "2026-12-30T22:36:52.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rogers marque un but spectaculaire alors que Chelsea aggrave les malheurs d'Ipswich"
   },
   "trDesc": {},
   "sport": null,
@@ -18138,24 +18140,6 @@
   "status": null
  },
  {
-  "id": "bbc-rugby-DP1ZZpDjlCPqGaHT",
-  "feed": "bbc-rugby",
-  "source": "BBC Sport",
-  "weight": 4,
-  "title": "Exeter seal dramatic win over Saracens in Prem",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-  "desc": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-  "date": "2026-12-27T17:58:20.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "rugby",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
-  "status": null
- },
- {
   "id": "bbc-rugby-ehatDVbwwfQxWmKH",
   "feed": "bbc-rugby",
   "source": "BBC Sport",
@@ -18524,6 +18508,24 @@
   "link": "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union",
   "desc": "<ul><li><p>Pat Lam: ‘To bring Beauden to our club is massive’</p></li><li><p>Move will rule Barrett out of international consideration</p></li></ul><p>New Zealand’s Beauden Barrett will relocate to England to join Bristol next year after agreeing a lucrative two-year contract with the Prem club. Barrett, among the most capped All Blacks in history, will fly north after the 2027 Rugby World Cup to ",
   "date": "2026-12-14T07:00:26.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "rugby",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
+  "id": "gdn-rugby-texT8RDdXJnjOSYR",
+  "feed": "gdn-rugby",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "Hansen’s all-round display leads Connacht to Champions Cup win at Exeter",
+  "link": "https://www.theguardian.com/sport/2026/dec/13/exeter-connacht-champions-cup-rugby-union-match-report",
+  "desc": "<ul><li><p>Pool 2: Exeter 19-28 Connacht</p></li><li><p>Visitors maintain 100% record with victory</p></li></ul><p>Efforts are being made to reduce the Champions Cup from 24 to 16 teams, which would suit the established big boys far more than smaller sides such as Connacht. This was not the worst time, accordingly, for the proud Irish province to make a ­little statement by recording their first w",
+  "date": "2026-12-13T15:20:28.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "rugby",
