@@ -1,5 +1,26 @@
 [
  {
+  "id": "marca-32o2bGBrlAzjGoXl",
+  "feed": "marca",
+  "source": "Marca",
+  "weight": 2,
+  "title": "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior",
+  "link": "https://www.marca.com/en/football/2026/12/31/lamine-yamal-faces-backlash-over-dubai-shopping-trip-as-fans-call-out-his-latest-behavior-video.html",
+  "desc": "",
+  "date": "2026-12-31T00:50:27.000Z",
+  "tr": {
+   "ar": "لامين يامال يواجه ردود فعل عنيفة بسبب رحلة التسوق في دبي حيث ينتقد المشجعون سلوكه الأخير",
+   "fr": "Lamine Yamal fait face à des critiques après son virée shopping à Dubaï, alors que les supporters dénoncent son dernier comportement"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-rRGX7eVgw3OF1cmf",
   "feed": "marca",
   "source": "Marca",
@@ -669,9 +690,11 @@
   "date": "2026-12-30T23:21:24.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Sélectionné avant Welbeck et Estevão : qui est Ezenwata, l’adolescent de Chelsea ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Alors que Joao Pedro n'était apte qu'à prendre place sur le banc contre Ipswich, qui est Chizaram Ezenwata, le joueur de 18 ans vers lequel s'est tourné Xabi Alonso, l'entraîneur de Chelsea ?"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -708,9 +731,11 @@
   "date": "2026-12-30T23:20:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Presse : Leipzig encourage Arsenal à attendre l’été pour Nusa"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Les principaux articles et rumeurs de transferts des journaux de jeudi..."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -747,7 +772,7 @@
   "date": "2026-12-30T23:15:21.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "« J'étais furieux » : Jaissle critique le quatrième arbitre au sujet du carton rouge de Burn"
   },
   "trDesc": {},
   "sport": null,
@@ -17055,24 +17080,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-c_pA26sTj3EzjxeY",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Estos son todos los premiados de LaLiga FC Futures",
-  "link": "https://www.mundodeportivo.com/futbol/20261229/1004268155/son-todos-premiados-laliga-fc-futures.html",
-  "desc": "La edición número XXX de LaLiga FC Futures ya ha llegado a su fin. El Betis ha cumplido lo esperado y se ha proclamado campeón del torneo al superar al Real Madrid en la final. Un torneo, que como todos los demás, también ha tenido premiados a nivel individual.",
-  "date": "2026-12-29T20:59:46.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
   "arOwnSport": false,
   "kind": "general",
   "status": null
