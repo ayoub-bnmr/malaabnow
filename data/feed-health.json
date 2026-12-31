@@ -396,6 +396,7 @@
  "2026-12-31": {
   "rmc-fr": 30,
   "f365": 25,
+  "bbc": 25,
   "football-italia": 20,
   "maisfutebol-pt": 20,
   "standard": 25,
@@ -404,7 +405,6 @@
   "sky-transfers": 14,
   "md-es": 30,
   "sofoot-fr": 30,
-  "bbc": 25,
   "sky": 12,
   "fourfourtwo": 14,
   "ansa-it": 30,
@@ -417,7 +417,6 @@
   "sport360": 8,
   "fotomac-tr": 30,
   "ennahar-sport": 10,
-  "hespress-sport": 12,
   "almountakhab": 28,
   "sky-arabic-sport": 10,
   "f24-arabic-sport": 21,

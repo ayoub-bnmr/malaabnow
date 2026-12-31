@@ -20914,8 +20914,16 @@
   "18459": {
    "name": "Al Taawoun",
    "league": "ksa.1",
-   "fetchedAt": "2026-12-20T11:14:27.209Z",
+   "fetchedAt": "2026-12-31T19:24:39.441Z",
    "matches": [
+    {
+     "date": "2026-12-31T17:00Z",
+     "opponent": "Al Ittihad",
+     "home": false,
+     "gf": 2,
+     "ga": 2,
+     "competition": ""
+    },
     {
      "date": "2026-12-18T14:45Z",
      "opponent": "Al Faisaly",
@@ -24392,5 +24400,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-31T19:13:54.775Z"
+ "updatedAt": "2026-12-31T19:24:39.792Z"
 }
