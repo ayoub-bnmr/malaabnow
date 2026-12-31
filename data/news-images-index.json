@@ -110,6 +110,30 @@
   "pin": false
  },
  {
+  "id": "corrieresport-it-zJqGdtzxmSb1biBv",
+  "title": "Buffon, Kenan, Gigio e altri deliri",
+  "source": "Corriere dello Sport",
+  "date": "2026-12-31T06:52:15.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-ZOTZEdJ1VoJLQjWk",
+  "title": "2026, el año de la felicidad",
+  "source": "Marca",
+  "date": "2026-12-31T06:50:40.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-LzIFidb39RfGbmH9",
+  "title": "\"Les deux meilleures équipes du moment\": Fabian Ruiz révèle les secrets des victoires du PSG et de l’Espagne",
+  "source": "RMC Sport",
+  "date": "2026-12-31T06:49:40.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "standard-JPYgaE_6IjBDOeRH",
   "title": "Manchester United injury update: Matheus Cunha, Mason Mount, Lisandro Martinez latest news and return dates",
   "source": "The Standard",
@@ -598,6 +622,14 @@
   "pin": false
  },
  {
+  "id": "guardian-KDfkWaw_zLMVYwQT",
+  "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+  "source": "The Guardian",
+  "date": "2026-12-30T23:54:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "standard-HRGncrMBWYaulciT",
   "title": "Liverpool sweating over Bradley Barcola injury blow as £123m man limps off vs Aston Villa",
   "source": "The Standard",
@@ -954,6 +986,14 @@
   "title": "Crystal Palace relegation fears grow as Bournemouth snatch late victory",
   "source": "The Standard",
   "date": "2026-12-30T22:32:39.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
+  "title": "Forest latest: We deserved to complete Newcastle turnaround, says Glasner",
+  "source": "Sky Sports",
+  "date": "2026-12-30T22:31:00.000Z",
   "images": {},
   "pin": false
  },
@@ -5038,14 +5078,6 @@
   "pin": false
  },
  {
-  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
-  "title": "Forest latest: Talks opened over Sporting left-back",
-  "source": "Sky Sports",
-  "date": "2026-12-30T11:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "maisfutebol-pt-r3RIp14EpQRuSr-v",
   "title": "Benfica ameaça registo inédito em mais de 50 anos no final de uma primeira volta",
   "source": "Maisfutebol",
@@ -7274,38 +7306,6 @@
   "title": "Spurs latest: De Zerbi shares Tonali, Kudus fitness update",
   "source": "Sky Sports",
   "date": "2026-12-29T22:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-ENM6xAovWQeAE2VF",
-  "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
-  "source": "Sky Sports",
-  "date": "2026-12-29T22:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-6Uy4HLzlnSFbLsKn",
-  "title": "Soucek fires West Ham to win at Southampton",
-  "source": "Sky Sports",
-  "date": "2026-12-29T22:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-wWDuRGOdKcEdzfab",
-  "title": "\"Ça sent la fausse bonne idée\": l'After Foot pas emballée par une possible arrivée de Kevin De Bruyne au Paris FC",
-  "source": "RMC Sport",
-  "date": "2026-12-29T21:59:18.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "f365-crWNuIMblf9osC0f",
-  "title": "Man Utd choose four-man shortlist for ‘priority’ January signing after green light for £25m transfer",
-  "source": "Football365",
-  "date": "2026-12-29T21:55:13.000Z",
   "images": {},
   "pin": false
  },

@@ -1,5 +1,59 @@
 [
  {
+  "id": "corrieresport-it-zJqGdtzxmSb1biBv",
+  "feed": "corrieresport-it",
+  "source": "Corriere dello Sport",
+  "weight": 3,
+  "title": "Buffon, Kenan, Gigio e altri deliri",
+  "link": "https://www.corrieredellosport.it/news/calcio/2026/12/31-153602809/buffon_kenan_gigio_e_altri_deliri/",
+  "desc": "Leggi il commento del direttore del Corriere dello Sport-Stadio",
+  "date": "2026-12-31T06:52:15.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "it",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "marca-es-ZOTZEdJ1VoJLQjWk",
+  "feed": "marca-es",
+  "source": "Marca",
+  "weight": 3,
+  "title": "2026, el año de la felicidad",
+  "link": "https://www.marca.com/futbol/seleccion/2026/12/31/2026-ano-felicidad.html",
+  "desc": "El Mundial es la joya de corona de un ejercicio con un imponente Europeo sub 19 y la primera Copa del Mundo sub 15",
+  "date": "2026-12-31T06:50:40.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "rmc-fr-LzIFidb39RfGbmH9",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "\"Les deux meilleures équipes du moment\": Fabian Ruiz révèle les secrets des victoires du PSG et de l’Espagne",
+  "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/les-deux-meilleures-equipes-du-moment-fabian-ruiz-revele-les-secrets-des-victoires-du-psg-et-de-l-espagne_AV-202612310107.html",
+  "desc": "Fabian Ruiz s’est livré en longueur ce jeudi auprès de la presse espagnole après une année 2026 marquée par un doublé en Ligue des champions avec le Paris Saint-Germain puis avec un sacre lors de la Coupe du monde 2026 avec l’Espagne. Le milieu de la Roja en a profité pour analyser les conditions d’une telle réussite avec les deux équipes.",
+  "date": "2026-12-31T06:49:40.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "standard-JPYgaE_6IjBDOeRH",
   "feed": "standard",
   "source": "The Standard",
@@ -1166,6 +1220,27 @@
   "status": null
  },
  {
+  "id": "guardian-KDfkWaw_zLMVYwQT",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+  "link": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+  "desc": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report\">2-0 win",
+  "date": "2026-12-30T23:54:39.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
   "id": "standard-HRGncrMBWYaulciT",
   "feed": "standard",
   "source": "The Standard",
@@ -2051,6 +2126,27 @@
   "tr": {
    "ar": null,
    "fr": "Les craintes de relégation de Crystal Palace s'accentuent alors que Bournemouth arrache une victoire tardive"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Forest latest: We deserved to complete Newcastle turnaround, says Glasner",
+  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "desc": "",
+  "date": "2026-12-30T22:31:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
   },
   "trDesc": {},
   "sport": null,
@@ -11673,27 +11769,6 @@
   "status": null
  },
  {
-  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
-  "feed": "sky-transfers",
-  "source": "Sky Sports",
-  "weight": 3,
-  "title": "Forest latest: Talks opened over Sporting left-back",
-  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "desc": "",
-  "date": "2026-12-30T11:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "maisfutebol-pt-r3RIp14EpQRuSr-v",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -16980,87 +17055,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "injury",
-  "status": null
- },
- {
-  "id": "sky-ENM6xAovWQeAE2VF",
-  "feed": "sky",
-  "source": "Sky Sports",
-  "weight": 4,
-  "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
-  "link": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/560774",
-  "desc": "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
-  "date": "2026-12-29T22:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Le triplé de Moylan permet à Cardiff de s'imposer à Birmingham dans un match épique à sept buts"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sky-6Uy4HLzlnSFbLsKn",
-  "feed": "sky",
-  "source": "Sky Sports",
-  "weight": 4,
-  "title": "Soucek fires West Ham to win at Southampton",
-  "link": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
-  "desc": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
-  "date": "2026-12-29T22:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Soucek propulse West Ham vers la victoire à Southampton"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-wWDuRGOdKcEdzfab",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "\"Ça sent la fausse bonne idée\": l'After Foot pas emballée par une possible arrivée de Kevin De Bruyne au Paris FC",
-  "link": "https://rmcsport.bfmtv.com/football/transferts/ca-sent-la-fausse-bonne-idee-l-after-foot-pas-emballee-par-une-possible-arrivee-de-kevin-de-bruyne-au-paris-fc_AV-202612290523.html",
-  "desc": "Le Paris FC chercherait à attirer Kevin De Bruyne lors du mercato hivernal selon plusieurs médias mais la piste menant au milieu de terrain belge suscite des réserves chez les consultants de l'émission l'After Foot sur RMC. Kévin Diaz et Maxime Chanot s'interrogent notamment sur la capacité physique de l'ancien joueur de Manchester City à répondre aux exigences de la Ligue 1.",
-  "date": "2026-12-29T21:59:18.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "f365-crWNuIMblf9osC0f",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Man Utd choose four-man shortlist for ‘priority’ January signing after green light for £25m transfer",
-  "link": "https://www.football365.com/news/man-utd-choose-four-man-shortlist-priority-january-signing-green-light-25m-transfer",
-  "desc": "Juventus star Lloyd Kelly is reportedly on Manchester United’s centre-back shortlist for the January transfer window with three other players.",
-  "date": "2026-12-29T21:55:13.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Manchester United dresse une liste de quatre joueurs pour le recrutement « prioritaire » de janvier après avoir obtenu le feu vert pour un transfert de 25 millions de livres sterling"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
   "status": null
  },
  {
