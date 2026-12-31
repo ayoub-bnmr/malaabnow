@@ -1,5 +1,44 @@
 [
  {
+  "id": "f365-idQjWhzBzuTaNQIB",
+  "feed": "f365",
+  "source": "Football365",
+  "weight": 3,
+  "title": "Top Man Utd target watches Sunderland win from directors’ box as ‘concrete offer’ claim is made",
+  "link": "https://www.football365.com/news/man-utd-van-bommel-sunderland-directors-box-concrete-offer-psv",
+  "desc": "Top Man Utd target Ruben van Bommel watched the Red Devils beat Sunderland on Wednesday from the directors’ box, according to reports.",
+  "date": "2026-12-31T07:46:01.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "corrieresport-it-m1CtZYVY1LJxFlKb",
+  "feed": "corrieresport-it",
+  "source": "Corriere dello Sport",
+  "weight": 3,
+  "title": "Mbangula esclusivo: “La Juve è stata casa mia, ma ora voglio restare a Bologna. Dio mi dà forza”",
+  "link": "https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/31-153604027/mbangula_esclusivo_la_juve_stata_casa_mia_ma_ora_voglio_restare_a_bologna_dio_mi_d_forza/",
+  "desc": "Il belga si racconta in attesa della sfida al suo passato: tutte le sue parole",
+  "date": "2026-12-31T07:38:24.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "it",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "corrieresport-it-SefFDJsOoYV1-VgY",
   "feed": "corrieresport-it",
   "source": "Corriere dello Sport",
@@ -1098,6 +1137,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-mHZZTanFwH4TxMOP",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "ملقا يضع أزنو ضمن قائمة المغادرين",
+  "link": "https://www.hespress.com/%d9%85%d9%84%d9%82%d8%a7-%d9%8a%d8%b6%d8%b9-%d8%a3%d8%b2%d9%86%d9%88-%d8%b6%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d9%8a%d9%86-1864276.html",
+  "desc": "بات الدولي المغربي آدم أزنو مرشحا لمغادرة نادي ملقا الإسباني خلال فترة الانتقالات الشتوية، بعدما أبلغته إدارة الفريق بصعوبة حصوله على دقائق لعب خلال النصف الثاني من الموسم، في ظل التغييرات التي يشهدها النادي على مستوى تركيبته البشرية. وأفادت صحيفة “ماركا”، بأن إدارة النادي أبلغت الظهير المغربي بضرورة البحث عن وجهة جديدة، موضحة أن الخيار […] The post ملقا يضع أزنو ضمن قائمة المغادرين appeared first",
+  "date": "2026-12-31T04:22:32.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-MGgdMpzBU3imuj6I",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -1232,24 +1289,6 @@
   "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "hespress-sport-mHZZTanFwH4TxMOP",
-  "feed": "hespress-sport",
-  "source": "هسبريس",
-  "weight": 4,
-  "title": "ملقا يضع أزنو ضمن قائمة المغادرين",
-  "link": "https://www.hespress.com/%d9%85%d9%84%d9%82%d8%a7-%d9%8a%d8%b6%d8%b9-%d8%a3%d8%b2%d9%86%d9%88-%d8%b6%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d9%8a%d9%86-1864276.html",
-  "desc": "بات الدولي المغربي آدم أزنو مرشحا لمغادرة نادي ملقا الإسباني خلال فترة الانتقالات الشتوية، بعدما أبلغته إدارة الفريق بصعوبة حصوله على دقائق لعب خلال النصف الثاني من الموسم، في ظل التغييرات التي يشهدها النادي على مستوى تركيبته البشرية. وأفادت صحيفة “ماركا”، بأن إدارة النادي أبلغت الظهير المغربي بضرورة البحث عن وجهة جديدة، موضحة أن الخيار […] The post ملقا يضع أزنو ضمن قائمة المغادرين appeared first",
-  "date": "2026-12-31T00:22:32.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
   "status": null
  },
  {
@@ -2510,27 +2549,6 @@
   "tr": {
    "ar": null,
    "fr": "Les craintes de relégation de Crystal Palace s'accentuent alors que Bournemouth arrache une victoire tardive"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
-  "feed": "sky-transfers",
-  "source": "Sky Sports",
-  "weight": 3,
-  "title": "Forest latest: We deserved to complete Newcastle turnaround, says Glasner",
-  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "desc": "",
-  "date": "2026-12-30T22:31:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
   },
   "trDesc": {},
   "sport": null,
@@ -12132,6 +12150,27 @@
   "status": null
  },
  {
+  "id": "sky-transfers-ZyOXV5dGi3tlqQLY",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Forest latest: Talks opened over Sporting left-back",
+  "link": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "desc": "",
+  "date": "2026-12-30T11:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-r3RIp14EpQRuSr-v",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -17004,45 +17043,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "f365-OtcWigZZ8jplmyXl",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Arsenal tipped to sell Viktor Gyokeres and sign replacement in January – ‘it’s not worked’",
-  "link": "https://www.football365.com/news/arsenal-tipped-sell-viktor-gyokeres-sign-replacement-january",
-  "desc": "Arsenal have been backed to offload £64m flop Viktor Gyokeres and sign a potential replacement in the January transfer window.",
-  "date": "2026-12-29T22:21:50.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Arsenal devrait vendre Viktor Gyokeres et recruter un remplaçant en janvier – « Ça n'a pas marché »"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": "rumour"
- },
- {
-  "id": "rmc-fr-igKQzbrKssFaoR_7",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "\"Si c’était une question d’argent...\": le président de Concarneau répond à la polémique sur le prix des places face au PSG",
-  "link": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-si-c-etait-une-question-d-argent-j-aurais-demande-d-aller-jouer-a-paris-le-president-de-concarneau-repond-a-la-polemique-sur-les-prix-des-places-avant-le-16e-de-finale-face-au-psg_AV-202612290526.html",
-  "desc": "Alors que le prix des billets pour le seizième de finale de Coupe de France entre l'US Concarneau et le Paris Saint-Germain, délocalisé au stade du Roudourou à Guingamp, suscite le mécontentement de certains supporters, Jacques Piriou, président de Concarneau, a tenu à répondre aux critiques dans l'After Foot sur RMC.",
-  "date": "2026-12-29T22:19:10.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
   "arOwnSport": false,
   "kind": "general",
   "status": null
