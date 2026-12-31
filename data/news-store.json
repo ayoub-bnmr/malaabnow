@@ -1,5 +1,28 @@
 [
  {
+  "id": "bbc-ZVZ3f6LCgRi3WfRb",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+  "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+  "date": "2026-12-31T00:58:09.000Z",
+  "tr": {
+   "ar": "لحظة الأبواب المنزلقة - فهل سيقف ليفربول الحقيقي الآن؟",
+   "fr": "Un moment de portes qui s'ouvrent et se ferment : le vrai Liverpool va-t-il maintenant se manifester ?"
+  },
+  "trDesc": {
+   "fr": "Le carton rouge de Tyrone Mings aide Liverpool à réaliser un improbable retournement de situation avec une victoire 5-2 à Aston Villa, mais des inquiétudes subsistent quant à ses faiblesses persistantes."
+  },
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-32o2bGBrlAzjGoXl",
   "feed": "marca",
   "source": "Marca",
@@ -326,7 +349,7 @@
   "weight": 3,
   "title": "Rui Modesto: \"Seria excelente jogar pelo Benfica, o clube da minha família\"",
   "link": "https://maisfutebol.iol.pt/made-in/entrevista/rui-modesto-seria-excelente-jogar-pelo-benfica-o-clube-da-minha-familia",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b34fe86d34e6bd88742d028/250\"/> Depois do ouro na MLS e de ajudar os Vancouver Whitecaps a fazerem história, o lateral de 27 anos planeia regressar à Europa, onde já jogou na primeira divisão de Itália, Suécia e Finlândia. Emigrado há quase sete anos, o internacional angolano salienta a importância de Chiquinho Conde - PARTE II",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b34fe86d34e6bd88742d028/250\"/> Depois do ouro na MLS pelos Vancouver Whitecaps, o lateral de 27 anos planeia regressar à Europa, onde já jogou na primeira divisão de Itália, Suécia e Finlândia. Emigrado há quase sete anos, o internacional angolano revela sonhos e salienta a importância de Chiquinho Conde - PARTE II",
   "date": "2026-12-30T23:59:00.000Z",
   "tr": {},
   "trDesc": {},
@@ -406,14 +429,14 @@
   "weight": 5,
   "title": "Man Utd starting to play like a Pochettino team - Hart",
   "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-  "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+  "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
   "date": "2026-12-30T23:56:18.000Z",
   "tr": {
    "ar": null,
    "fr": "Manchester United commence à jouer comme une équipe de Pochettino - Hart"
   },
   "trDesc": {
-   "fr": "Joe Hart, consultant de Match of the Day, estime que Manchester United commence à mettre en œuvre les principes de jeu de Mauricio Pochettino, soulignant leur capacité à exercer un pressing collectif lors de leur victoire 2-0 contre Sunderland en Premier League."
+   "fr": "Joe Hart, consultant de Match of the Day, estime que Manchester United commence à adopter le style de jeu de Mauricio Pochettino, soulignant leurs courses et leur pressing lors de la victoire 2-0 contre Sunderland à Old Trafford."
   },
   "sport": null,
   "arNative": false,
@@ -793,7 +816,7 @@
   "date": "2026-12-30T23:10:31.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Liverpool marque cinq buts en réagissant pour battre une équipe d'Aston Villa réduite à 10 joueurs"
   },
   "trDesc": {},
   "sport": null,
@@ -832,7 +855,7 @@
   "date": "2026-12-30T23:08:07.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "« Je suis tellement heureux » : Pochettino fait l'éloge de Manchester United après sa victoire contre Sunderland"
   },
   "trDesc": {},
   "sport": null,
@@ -871,7 +894,7 @@
   "date": "2026-12-30T23:06:26.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Joao Pedro et Estevão, victimes des décisions déconcertantes de Xabi Alonso à Chelsea"
   },
   "trDesc": {},
   "sport": null,
@@ -17065,24 +17088,6 @@
   "arOwnSport": false,
   "kind": "transfer",
   "status": "rumour"
- },
- {
-  "id": "maisfutebol-pt-c9DJsr8HR2yO8BFn",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "VÍDEO: Zalazar \"gela\" Estádio da Luz com um golaço",
-  "link": "https://maisfutebol.iol.pt/liga/benfica/video-zalazar-gela-o-estadio-da-luz-com-um-golaco",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b34212cd34e6bd88742cf6c/250\"/> Uruguaio marca pela sexta vez nos últimos quatro jogos e dá vantagem ao Sporting (1-0)",
-  "date": "2026-12-29T21:04:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
  },
  {
   "id": "bbc-tennis-hq285nWOHAB_v5T2",
