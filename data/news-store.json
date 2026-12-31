@@ -1,5 +1,44 @@
 [
  {
+  "id": "marca-rRGX7eVgw3OF1cmf",
+  "feed": "marca",
+  "source": "Marca",
+  "weight": 2,
+  "title": "Trinity Rodman puts heartbreak behind her as she returns to TikTok with a fresh look and renewed energy",
+  "link": "https://www.marca.com/en/football/2026/12/31/trinity-rodman-puts-heartbreak-behind-her-as-she-returns-to-tiktok-with-fresh-look-and-renewed-energy-video.html",
+  "desc": "",
+  "date": "2026-12-31T00:35:14.000Z",
+  "tr": {
+   "ar": null,
+   "fr": "Trinity Rodman laisse son chagrin derrière elle en faisant son retour sur TikTok avec un nouveau look et une énergie renouvelée"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "f24-arabic-sport-4Q_JVb_l5JiO_boX",
+  "feed": "f24-arabic-sport",
+  "source": "فرانس 24",
+  "weight": 4,
+  "title": "أرسنال ينهي العام في صدارة الدوري الإنكليزي وليفربول يقلب تأخره إلى فوز عريض",
+  "link": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261231-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2-%D9%81%D9%88%D9%84%D9%87%D8%A7%D9%85-%D8%B3%D8%AA-%D9%86%D9%82%D8%A7%D8%B7-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF",
+  "desc": "عزز أرسنال صدارته للدوري الإنكليزي الممتاز بفارق ست نقاط عن مانشستر سيتي، بعدما تغلب على فولهام 2-1 الأربعاء. وواصل مانشستر يونايتد الابتعاد عن منطقة الهبوط بفوزه على سندرلاند بهدفين دون رد، فيما صعد ليفربول إلى المركز الرابع إثر انتصار عريض على أستون فيلا 5-2.",
+  "date": "2026-12-31T00:31:49.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-CQeZ6mz9UMwbRqI7",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -33,6 +72,24 @@
   "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "hespress-sport-mHZZTanFwH4TxMOP",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "ملقا يضع أزنو ضمن قائمة المغادرين",
+  "link": "https://www.hespress.com/%d9%85%d9%84%d9%82%d8%a7-%d9%8a%d8%b6%d8%b9-%d8%a3%d8%b2%d9%86%d9%88-%d8%b6%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d9%8a%d9%86-1864276.html",
+  "desc": "بات الدولي المغربي آدم أزنو مرشحا لمغادرة نادي ملقا الإسباني خلال فترة الانتقالات الشتوية، بعدما أبلغته إدارة الفريق بصعوبة حصوله على دقائق لعب خلال النصف الثاني من الموسم، في ظل التغييرات التي يشهدها النادي على مستوى تركيبته البشرية. وأفادت صحيفة “ماركا”، بأن إدارة النادي أبلغت الظهير المغربي بضرورة البحث عن وجهة جديدة، موضحة أن الخيار […] The post ملقا يضع أزنو ضمن قائمة المغادرين appeared first",
+  "date": "2026-12-31T00:22:32.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -207,7 +264,7 @@
   "desc": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
   "date": "2026-12-30T23:59:26.000Z",
   "tr": {
-   "ar": null,
+   "ar": "كيف ألهم أليسون ونيوني ليفربول للعودة وتحقيق الفوز على أستون فيلا",
    "fr": "Comment Alisson et Nyoni ont inspiré le retour gagnant de Liverpool face à Villa"
   },
   "trDesc": {
@@ -477,7 +534,7 @@
   "date": "2026-12-30T23:40:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de Manchester United : Mainoo figure parmi les meilleurs milieux de terrain du monde – Pochettino"
   },
   "trDesc": {},
   "sport": null,
@@ -516,7 +573,7 @@
   "date": "2026-12-30T23:30:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Centre des transferts EN DIRECT ! Pochettino veut des recrues en janvier « dès que possible »"
   },
   "trDesc": {},
   "sport": null,
@@ -537,7 +594,7 @@
   "date": "2026-12-30T23:27:50.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Xabi Alonso fait le point sur trois blessures à Chelsea, alors que le problème de Danny Welbeck est révélé en même temps que le verdict concernant Estevao"
   },
   "trDesc": {},
   "sport": null,
@@ -707,7 +764,7 @@
   "weight": 5,
   "title": "Liverpool score five as they fight back to beat 10-man Villa",
   "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
-  "desc": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+  "desc": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
   "date": "2026-12-30T23:10:31.000Z",
   "tr": {
    "ar": null,
@@ -1452,7 +1509,7 @@
   "feed": "guardian",
   "source": "The Guardian",
   "weight": 4,
-  "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+  "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
   "link": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
   "desc": "<p>Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League.</p><p>Ten days – and two league matches – after the <a href=\"https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-mana",
   "date": "2026-12-30T22:23:23.000Z",
@@ -15868,7 +15925,9 @@
    "ar": null,
    "fr": "Rulli permet à Manchester City d'obtenir le match nul contre Everton après avoir remplacé Donnarumma"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Everton a été la meilleure équipe lors de son match nul 0-0 contre une équipe de Manchester City peu brillante, qui doit remercier Gerónimo Rulli d'avoir obtenu ce point après avoir remplacé Gianluigi Donnarumma."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -15907,7 +15966,9 @@
    "ar": null,
    "fr": "Garner, un « exemple de classe », Cherki en difficulté – notes des joueurs du match Everton-Manchester City"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Notes des joueurs d'Everton et de Manchester City lors de leur match de Premier League."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -17012,60 +17073,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "marca-es-8JfAO34kKFUgNvhM",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Jesús Heredia se viste de Ronaldo y Mbappé para encarrilar el título bético en la Futures",
-  "link": "https://www.marca.com/futbol/2026/12/29/jesus-heredia-viste-ronaldo-mbappe-encarrilar-titulo-betico-futures-video.html",
-  "desc": "",
-  "date": "2026-12-29T20:56:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-v8DsgiALJ_yOJbH4",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "Concarneau-PSG : \"Si c'était un problème d'argent, on aurait joué à Paris\" affirme Jacques Piriou",
-  "link": "https://rmcsport.bfmtv.com/football/coupe-de-france/video-concarneau-psg-si-c-etait-un-probleme-d-argent-on-aurait-joue-a-paris-affirme-jacques-piriou_VN-202612290504.html",
-  "desc": "Le président de l'US Concarneau Jacques Piriou était l'invité de l'After Foot qui affronte le PSG samedi 9 janvier en 16e de finale de la Coupe de France. Il justifie notamment le choix du Stade de Roudourou à Guingamp pour accueillir cette rencontre.",
-  "date": "2026-12-29T20:51:11.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "maisfutebol-pt-VQMhfED7M_dF5ztZ",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Casa Pia-Famalicão, 2-2 (crónica)",
-  "link": "https://maisfutebol.iol.pt/liga/casa-pia/casa-pia-famalicao-2-2-cronica",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b341268d34e6bd88742cf51/250\"/> Final impróprio para cardíacos em Rio Maior",
-  "date": "2026-12-29T20:50:11.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
   "status": null
