@@ -409,7 +409,7 @@
   "desc": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
   "date": "2026-12-30T23:56:42.000Z",
   "tr": {
-   "ar": null,
+   "ar": "آرسنال في الصدارة، وتوتنهام في المركز الخامس عشر مرة أخرى - كيف سيبدو ترتيب الدوري الإنجليزي الممتاز لعام 2026",
    "fr": "Arsenal en tête, les Spurs à nouveau 15es : à quoi ressemblerait le classement de la Premier League en 2026 ?"
   },
   "trDesc": {
@@ -797,7 +797,9 @@
    "ar": null,
    "fr": "« J'étais furieux » : Jaissle critique le quatrième arbitre au sujet du carton rouge de Burn"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur principal de Newcastle United, Matthias Jaissle, estime que le quatrième arbitre a pris la « mauvaise » décision de ne pas accorder une touche à son équipe, le jeu se poursuivant avant que Dan Burn ne soit expulsé pour un tacle dangereux sur Ryan Yates de Nottingham Forest à la troisième minute du temps additionnel."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -818,7 +820,9 @@
    "ar": null,
    "fr": "Liverpool marque cinq buts en réagissant pour battre une équipe d'Aston Villa réduite à 10 joueurs"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Liverpool, mené 2-0, s'impose 5-2 face à Aston Villa après l'expulsion de Tyrone Mings en première mi-temps."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -969,7 +973,7 @@
   "date": "2026-12-30T22:54:06.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "La VAR est compromise par le facteur « humain » - Lampard"
   },
   "trDesc": {},
   "sport": null,
@@ -1008,7 +1012,7 @@
   "date": "2026-12-30T22:52:41.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "La nouvelle année s'annonce prometteuse pour Chelsea, Xabi Alonso ayant réussi deux missions clés"
   },
   "trDesc": {},
   "sport": null,
@@ -1029,7 +1033,7 @@
   "date": "2026-12-30T22:49:42.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Musetti bat Djokovic et remporte le tournoi Six Kings doté de 5,65 millions de livres sterling"
   },
   "trDesc": {},
   "sport": "tennis",
@@ -1050,7 +1054,7 @@
   "date": "2026-12-30T22:47:07.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Liverpool a deux joueurs à remercier alors que Gerrard célèbre la série d'invincibilité d'Aston Villa qui s'est terminée par une défaite"
   },
   "trDesc": {},
   "sport": null,
