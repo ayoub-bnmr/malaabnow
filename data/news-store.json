@@ -1,5 +1,62 @@
 [
  {
+  "id": "rmc-fr-lOuzhw5HZWEWM4SZ",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "Yildiz et le PSG, l'avenir de Vinicius, l'OM... Ces gros dossiers qui vont animer le mercato d'hiver",
+  "link": "https://rmcsport.bfmtv.com/football/transferts/yildiz-et-le-psg-l-avenir-de-vinicius-l-om-ces-gros-dossiers-qui-vont-animer-le-mercato-d-hiver_AV-202612310459.html",
+  "desc": "Le mercato d'hiver 2027 s'ouvre ce vendredi à minuit. Voici les gros dossiers qui risquent bien d'animer les prochaines semaines.",
+  "date": "2026-12-31T21:35:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-XJQ1ZO6KAWXTso-E",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Liverpool, Tottenham latest",
+  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html",
+  "desc": "Follow the latest news, rumours and gossip as January draws near",
+  "date": "2026-12-31T21:32:17.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": "rumour"
+ },
+ {
+  "id": "ennahar-sport-IfJRViZE-sbofVA2",
+  "feed": "ennahar-sport",
+  "source": "النهار",
+  "weight": 4,
+  "title": "في زيارة تحفيزية.. والي الشلف يرفع معنويات لاعبي الجمعية",
+  "link": "https://www.ennaharonline.com/%d9%81%d9%8a-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%aa%d8%ad%d9%81%d9%8a%d8%b2%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d9%8a-%d8%a7%d9%84%d8%b4%d9%84%d9%81-%d9%8a%d8%b1%d9%81%d8%b9-%d9%85%d8%b9%d9%86%d9%88%d9%8a/",
+  "desc": "قام والي الشلف عطا الله مولاتي، اليوم الخميس ، بزيارة خاصة إلى عناصر فريق جمعية أولمبي الشلف، خلال الحصة التدريبية التي أجراها الفريق بملعب المجاهد المرحوم بومزراق محمد، وذلك بحضور رئيس المجلس الشعبي الولائي ورئيس أمن الولاية. وخلال هذه الزيارة، عبّر الوالي عن دعمه ومساندته للفريق، مؤكداً وقوفه إلى جانب الجمعية في المرحلة الحالية، كما ثمّن […] The post في زيارة تحفيزية.. والي الشلف يرفع معنويات لا",
+  "date": "2026-12-31T21:21:38.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "rmc-fr-w8oH8z-mPPS-hDnz",
   "feed": "rmc-fr",
   "source": "RMC Sport",
@@ -664,27 +721,6 @@
   "arOwnSport": true,
   "kind": null,
   "status": null
- },
- {
-  "id": "standard-XJQ1ZO6KAWXTso-E",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Liverpool, Tottenham latest",
-  "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-adeyemi-vlahovic-b1310010.html",
-  "desc": "Follow the latest news, rumours and gossip as January draws near",
-  "date": "2026-12-31T18:12:32.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": "rumour"
  },
  {
   "id": "ennahar-sport-_nwZ4OnI9HZOYzBT",
@@ -16997,48 +17033,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "football-italia-PRVsk4uBAK31j7LL",
-  "feed": "football-italia",
-  "source": "Football Italia",
-  "weight": 2,
-  "title": "Camarda favours Serie A as Milan face decision time over young striker",
-  "link": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision/",
-  "desc": "Francesco Camarda is more likely to stay in Serie A than move abroad as Milan...",
-  "date": "2026-12-30T15:45:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-NIj4cVLAALiCqLtW",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-  "link": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-  "desc": "<ul><li><p>25-year-old dies with infant son, mother and nanny</p></li><li><p>Diógenes had emerged as Santos’s starting goalkeeper</p></li></ul><p>The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also claimed the lives of his 11-month-old so",
-  "date": "2026-12-30T15:43:44.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
