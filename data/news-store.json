@@ -1,5 +1,23 @@
 [
  {
+  "id": "hespress-sport-MGgdMpzBU3imuj6I",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "\"لايبزيغ\" يؤجل شراء عقد العيناوي",
+  "link": "https://www.hespress.com/%d9%84%d8%a7%d9%8a%d8%a8%d8%b2%d9%8a%d8%ba-%d9%8a%d8%a4%d8%ac%d9%84-%d8%b4%d8%b1%d8%a7%d8%a1-%d8%b9%d9%82%d8%af-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d9%88%d9%8a-1864330.html",
+  "desc": "أفادت صحيفة “Il Messaggero” الإيطالية، في تقرير نقلته مواقع متخصصة في أخبار نادي روما، الأربعاء، بأن نادي لايبزيغ الألماني لا يبدو راغبا في تفعيل خيار شراء عقد الدولي المغربي نائل العيناوي بشكل مبكر خلال فترة الانتقالات الشتوية. ويسعى مسؤولو روما، وفق المصدر ذاته، إلى الحصول على موارد مالية من بيع لاعبين معارين قبل نهاية الموسم […] The post \"لايبزيغ\" يؤجل شراء عقد العيناوي appeared first on Hespre",
+  "date": "2026-12-31T02:20:56.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "bbc-ZVZ3f6LCgRi3WfRb",
   "feed": "bbc",
   "source": "BBC Sport",
@@ -17077,27 +17095,6 @@
   "arOwnSport": true,
   "kind": null,
   "status": null
- },
- {
-  "id": "f365-LzD_yicwWRvUdJKD",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
-  "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
-  "desc": "Tottenham Hotspur have been tipped to wait until this summer to sign their leading striker target in a potential £100m transfer.",
-  "date": "2026-12-29T21:05:29.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": "rumour"
  },
  {
   "id": "bbc-rugby-v0XE-qavyy-kv_dN",
