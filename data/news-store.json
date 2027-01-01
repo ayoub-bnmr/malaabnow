@@ -441,7 +441,7 @@
   "desc": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
   "date": "2026-12-31T20:03:49.000Z",
   "tr": {
-   "ar": null,
+   "ar": "إيفرتون يبدأ محادثات مع مهاجم إسبانيول فرنانديز",
    "fr": "Everton va entamer des discussions avec l’attaquant de l’Espanyol, Fernandez"
   },
   "trDesc": {
@@ -622,7 +622,9 @@
    "ar": null,
    "fr": "Les footballeurs qui pourraient changer de club en janvier"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "BBC Sport s'intéresse à certains des footballeurs vedettes qui pourraient changer de club lors du mercato d'hiver."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1448,7 +1450,7 @@
   "date": "2026-12-31T17:11:57.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Manchester United prend une décision concernant le retour de Danny Welbeck en janvier, tandis que la décision de Chelsea concernant sa vente est révélée"
   },
   "trDesc": {},
   "sport": null,
@@ -1505,7 +1507,7 @@
   "date": "2026-12-31T17:06:47.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Chelsea XI contre Newcastle : informations confirmées sur l'équipe, composition probable et dernières nouvelles concernant les blessures pour la Premier League"
   },
   "trDesc": {},
   "sport": null,
@@ -1562,7 +1564,7 @@
   "date": "2026-12-31T17:01:59.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton vise à avoir de nouveaux propriétaires d’ici l’été 2027"
   },
   "trDesc": {},
   "sport": null,
@@ -22499,6 +22501,24 @@
   "status": null
  },
  {
+  "id": "hespress-sport-NqNprCK1J5dGjI7r",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "المغودي: الحسين عموتة اختار الراحة ورفض تدريب فريق الجيش الملكي",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d8%ad%d8%b3%d9%8a%d9%86-%d8%b9%d9%85%d9%88%d8%aa%d8%a9-%d8%a7%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%b1%d8%a7%d8%ad%d8%a9-%d9%88%d8%b1%d9%81-1865020.html",
+  "desc": "كشف محمد المغودي أن الإطار الوطني الحسين عموتة اعتذر عن تولي مهمة تدريب الجيش الملكي، بعدما تواصل معه مسؤولو الفريق “العسكري” من أجل الإشراف على العارضة التقنية خلال المرحلة المقبلة. وأوضح المغودي، خلال مشاركته في برنامج “ميطا 3″، الذي يبث عبر منصات هسبريس وهسبورت، أن عموتة اعتذر لمسؤولي الجيش الملكي عن قبول العرض، مفضلا عدم […] The post المغودي: الحسين عموتة اختار الراحة ورفض تدريب فريق الجيش الم",
+  "date": "2027-01-01T01:00:01.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-z0LA5Sr4YcwCWL31",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -23191,24 +23211,6 @@
   "link": "https://www.almountakhab.com/node/13234677",
   "desc": "في ما يلي برنامج مباريات الدورة الثالثة عشرة من البطولة الوطنية الاحترافية \"إنوي\" لكرة القدم للقسم الأول: السبت 2 يناير : حسنية أكادير – اتحاد أمل تزنيت (الرابعة عصرا). نهضة الزمامرة – المغرب التطواني (السادسة مساء).",
   "date": "2026-12-31T12:19:45.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "almountakhab-9HmVD-pbO8ljqAeu",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "نجوم السنة: عمر بنيس مهندس ملحمة الماص أفضل مسير",
-  "link": "https://www.almountakhab.com/node/13234676",
-  "desc": "يستحق عمر بنيس، رئيس الشركة الرياضية للمغرب الفاسي، أن يكون في طليعة الأسماء التي بصمت على حضور مميز في المشهد التسييري للبطولة الوطنية، بعدما ارتبط اسمه بالمشروع الجديد الذي أعاد الفريق الفاسي إلى واجهة المنافسة، وفتح أمامه آفاقا واسعة لاستعادة مكانته بين…",
-  "date": "2026-12-31T12:00:50.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
