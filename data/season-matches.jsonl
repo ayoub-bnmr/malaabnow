@@ -2022,3 +2022,4 @@
 {"key":"2027-01-01|Millwall|Wolverhampton Wanderers","date":"2027-01-01T12:30Z","home":"Millwall","away":"Wolverhampton Wanderers","hs":"2","as":"0","competition":"eng.2","source":"match-archive","fetchedAt":"2027-01-01T14:36:20.253Z","id":"401879660"}
 {"key":"2027-01-01|Abha|Al Fateh","date":"2027-01-01T12:50Z","home":"Abha","away":"Al Fateh","hs":"2","as":"0","competition":"ksa.1","source":"match-archive","fetchedAt":"2027-01-01T14:47:09.880Z","id":"401900845"}
 {"key":"2027-01-01|Neom SC|Al Ahli","date":"2027-01-01T14:00Z","home":"Neom SC","away":"Al Ahli","hs":"2","as":"2","competition":"ksa.1","source":"match-archive","fetchedAt":"2027-01-01T15:59:27.202Z","id":"401900838"}
+{"key":"2027-01-01|Rochdale|Chesterfield","date":"2027-01-01T15:00Z","home":"Rochdale","away":"Chesterfield","hs":"0","as":"2","competition":"","source":"match-archive","fetchedAt":"2027-01-01T16:51:15.940Z","id":"401880668"}
