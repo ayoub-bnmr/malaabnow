@@ -39,6 +39,24 @@
   "status": null
  },
  {
+  "id": "almountakhab-ROumTZ04koSrA3xx",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "خوسي ريبيرو يدخل دائرة اهتمامات الجيش الملكي لخلافة غونسالفيس",
+  "link": "https://www.almountakhab.com/node/16234727",
+  "desc": "دخل المدرب الإسباني خوسي ريبيرو ضمن الأسماء المطروحة على طاولة الجيش الملكي، في إطار بحث إدارة الفريق عن مدرب جديد يقود المرحلة المقبلة، بعد نهاية الارتباط بالبرتغالي بيدرو غونسالفيس.",
+  "date": "2027-01-01T22:57:46.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "bbc-xbhW_HoZu4gFHkUn",
   "feed": "bbc",
   "source": "BBC Sport",
@@ -396,6 +414,27 @@
   "status": null
  },
  {
+  "id": "sky-7aVdc81Y_XxveCzK",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+  "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+  "desc": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+  "date": "2027-01-01T22:17:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "sky-0zCLEYnxOGg9Leqp",
   "feed": "sky",
   "source": "Sky Sports",
@@ -531,7 +570,7 @@
   "weight": 4,
   "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
   "link": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-  "desc": "<p>Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches.</p><p>Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence. This time 12 months ago, they were embroiled in a relegation battle b",
+  "desc": "<p>Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be even more seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now, the goals are much loftier, and much more exciting.</p><p>The glamour of European football under the lights at one of English football’s great amphitheatres has ",
   "date": "2027-01-01T22:03:05.000Z",
   "tr": {
    "ar": null,
@@ -16940,42 +16979,6 @@
   "status": "rumour"
  },
  {
-  "id": "sofoot-fr-LWuJMIGGWRW38XCc",
-  "feed": "sofoot-fr",
-  "source": "So Foot",
-  "weight": 3,
-  "title": "Ligue 1 : Grégory Lorenzi dément des discussions avec l’attaquant de Brest Ludovic Ajorque en vue du prochain mercato hivernal",
-  "link": "https://www.sofoot.com/breves/ligue-1-gregory-lorenzi-dement-des-discussions-avec-lattaquant-de-brest-ludovic-ajorque-en-vue-du-prochain-mercato-hivernal",
-  "desc": "",
-  "date": "2026-12-31T10:23:28.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "corrieresport-it-foBTTV76lVmtP1PD",
-  "feed": "corrieresport-it",
-  "source": "Corriere dello Sport",
-  "weight": 3,
-  "title": "Tragedia Diógenes, lo strazio della moglie: \"Non sono riuscita ad afferrare mio figlio, ho fallito\"",
-  "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/sudamerica/brasile/2026/12/31-153606515/tragedia_digenes_lo_strazio_della_moglie_non_sono_riuscita_ad_afferrare_mio_figlio_ho_fallito/",
-  "desc": "María Clara Coutinho ripercorre la tragedia in mare costata la vita al portiere del Santos e accusa il conducente dell'imbarcazione: \"L'ho supplicato\"",
-  "date": "2026-12-31T10:22:33.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "it",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "bbc-rugby-YxKB8DbxckXD7dy_",
   "feed": "bbc-rugby",
   "source": "BBC Sport",
@@ -16983,7 +16986,7 @@
   "title": "Knight shines as Gloucester beat Bristol in snow",
   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
   "desc": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
-  "date": "2027-01-01T22:33:32.000Z",
+  "date": "2027-01-01T23:06:34.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "rugby",
