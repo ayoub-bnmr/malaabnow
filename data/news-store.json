@@ -1,5 +1,125 @@
 [
  {
+  "id": "sky-transfers-rYfG7bdI7KSNwQeO",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+  "link": "https://www.skysports.com/football/live-blog/12691/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "desc": "",
+  "date": "2027-01-01T17:17:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "marca-es-5vgvVbosESe1iE4f",
+  "feed": "marca-es",
+  "source": "Marca",
+  "weight": 3,
+  "title": "Alineaciones probables del Espanyol-Barcelona de la jornada 18 de LaLiga EA Sports",
+  "link": "https://www.marca.com/futbol/barcelona/2027/01/01/alineaciones-probables-espanyol-barcelona-jornada-18-laliga-ea-sports.html",
+  "desc": "Los onces de Eder Sarabia y Hansi Flick",
+  "date": "2027-01-01T17:11:22.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "guardian-CzmkwlQHaeidKyy1",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+  "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+  "desc": "<p>⚽ All the latest news and updates on busy day of games<br>⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | And <a href=\"mailto:Michael.Butler@theguardian.com\">you can email Michael</a></p><p><strong>January is an expensive time to buy</strong>, unless you’re shopping at Debenhams, and these 10 players",
+  "date": "2027-01-01T17:09:47.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "marca-es-5jtobmLKO3Usbu79",
+  "feed": "marca-es",
+  "source": "Marca",
+  "weight": 3,
+  "title": "Colombatto puede volver al fútbol español de la mano del Leganés",
+  "link": "https://www.marca.com/futbol/leganes/2027/01/01/colombatto-volver-futbol-espanol-mano-leganes.html",
+  "desc": "El argentino rescinde su contrato con el León mexicano y puede convertirse en el primer refuerzo de los pepineros",
+  "date": "2027-01-01T17:07:04.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "es",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "guardian-uW6PtWf4VBs_OrRY",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Premier League team news: predicted lineups for the weekend action",
+  "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+  "desc": "<p>It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton</p><p><strong>Saturday</strong> 12.30pm <em>TNT Sports 1 </em><strong>Venue</strong> Amex Stadium</p> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action\">Continue reading...</a>",
+  "date": "2027-01-01T17:06:44.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "gdn-cricket-0jYSUXjIuhRl-ENN",
+  "feed": "gdn-cricket",
+  "source": "The Guardian",
+  "weight": 3,
+  "title": "England stuck on No 3 for decider as South Africa return to happy hunting ground",
+  "link": "https://www.theguardian.com/sport/2027/jan/01/england-stuck-on-no-3-for-decider-as-south-africa-return-to-happy-hunting-ground",
+  "desc": "<p>Stephen Fleming has to decide who will bat at first drop for the series finale on a turning Newlands pitch</p><p>The first time England played a Test match at Newlands, in 1889, they won so quickly and easily – South Africa were bowled out for 47 and 43, losing by an innings and 202 runs – that they were able to squeeze in an extra game the following day. Since then, beyond admiring its extraor",
+  "date": "2027-01-01T17:02:48.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "sofoot-fr-fAdMuo9pOlhiqCIn",
   "feed": "sofoot-fr",
   "source": "So Foot",
@@ -46,6 +166,111 @@
   "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
   "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
   "desc": "Tim Krul reflects on watching the Magpies end their trophy drought at Wembley, and the faith Daniel Farke showed in him that revived his career",
+  "date": "2027-01-01T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-rBXl75Q4sceyfHVW",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
+  "link": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
+  "desc": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+  "date": "2027-01-01T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-6oWFN39xnPGJaU_o",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Bolton win at Wrexham",
+  "link": "https://www.skysports.com/football/wrexham-vs-bolton-wanderers/report/560797",
+  "desc": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+  "date": "2027-01-01T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-3n9w3rGylH2HbRpN",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "QPR net early to win at Watford",
+  "link": "https://www.skysports.com/football/watford-vs-queens-park-rangers/report/560795",
+  "desc": "Watford fans turned on their own players after Ilias Chair's fortuitous early goal handed QPR a deserved 1-0 win at Vicarage Road.",
+  "date": "2027-01-01T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-Uwk1Um3pibW20Fe7",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Manning double steers Southampton past Cardiff",
+  "link": "https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793",
+  "desc": "Southampton started 2027 by returning to winning ways with a 2-1 victory over in-form Cardiff at St Mary's.",
+  "date": "2027-01-01T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "sky-wo7Kc9dzkW_kWH4j",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Derby bounce back to hold Blackburn",
+  "link": "https://www.skysports.com/football/derby-county-vs-blackburn-rovers/report/560789",
+  "desc": "Derby's prospective new owner Turki Alalshikh saw the home side hit back to earn a 1-1 draw with Blackburn in the Championship.",
   "date": "2027-01-01T17:00:00.000Z",
   "tr": {
    "ar": null,
@@ -147,27 +372,6 @@
   "nativeLang": "it",
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-CzmkwlQHaeidKyy1",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-  "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-  "desc": "<p>⚽ All the latest news and updates on busy day of games<br>⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | And <a href=\"mailto:Michael.Butler@theguardian.com\">you can email Michael</a></p><p><strong>January is an expensive time to buy</strong>, unless you’re shopping at Debenhams, and these 10 players",
-  "date": "2027-01-01T16:54:50.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
   "status": null
  },
  {
@@ -2305,27 +2509,6 @@
   "arOwnSport": false,
   "kind": "transfer",
   "status": "rumour"
- },
- {
-  "id": "sky-transfers-rYfG7bdI7KSNwQeO",
-  "feed": "sky-transfers",
-  "source": "Sky Sports",
-  "weight": 3,
-  "title": "Liverpool latest: Iraola anticipating 'some movement' in window",
-  "link": "https://www.skysports.com/football/live-blog/12691/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "desc": "",
-  "date": "2027-01-01T13:42:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
  },
  {
   "id": "md-es-CDUPw3S41641otz9",
@@ -7790,6 +7973,27 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "sky-transfers-jo4gdsOMwq51PQq-",
+  "feed": "sky-transfers",
+  "source": "Sky Sports",
+  "weight": 3,
+  "title": "Everton latest: Offer made for Espanyol striker",
+  "link": "https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "desc": "",
+  "date": "2026-12-31T17:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": "Dernières nouvelles d'Everton : une offre a été faite pour l'attaquant de l'Espanyol"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
   "status": null
  },
  {
@@ -13646,6 +13850,27 @@
   "status": null
  },
  {
+  "id": "sky-wmqQKZ_kfSdGyZS5",
+  "feed": "sky",
+  "source": "Sky Sports",
+  "weight": 4,
+  "title": "Brilliant Boro thump seven past Preston",
+  "link": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/560790",
+  "desc": "Middlesbrough strengthened their position at the top of the Sky Bet Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg.",
+  "date": "2026-12-31T10:10:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-es-WskE_a5_9VA-jvhm",
   "feed": "marca-es",
   "source": "Marca",
@@ -16786,237 +17011,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": null,
-  "status": null
- },
- {
-  "id": "bbc-I4RPZoRg-omL3Bop",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-  "desc": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
-  "date": "2026-12-30T23:59:26.000Z",
-  "tr": {
-   "ar": "كيف ألهم أليسون ونيوني ليفربول للعودة وتحقيق الفوز على أستون فيلا",
-   "fr": "Comment Alisson et Nyoni ont inspiré le retour gagnant de Liverpool face à Villa"
-  },
-  "trDesc": {
-   "fr": "Les experts de Match of the Day, Joe Hart et Stephen Warnock, saluent la mentalité « ne jamais abandonner » d'Alisson et la capacité de Trey Nyoni à « apprendre sur le tas », le duo ayant inspiré Liverpool à combler un retard de deux buts pour battre Aston Villa 5-2 à Villa Park en Premier League."
-  },
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-2cY_0qOp0uMisE8C",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Leon Scarlett interview: ‘There was interest, but QPR have a plan for me with new contract’",
-  "link": "https://www.standard.co.uk/sport/football/qpr-leon-scarlett-interview-new-contract-b1310021.html",
-  "desc": "Young star has signed fresh terms, and now has one main goal in mind",
-  "date": "2026-12-30T23:59:16.000Z",
-  "tr": {
-   "ar": "مقابلة مع ليون سكارليت: \"كان هناك اهتمام، لكن كوينز بارك رينجرز لديه خطة لي مع عقد جديد\"",
-   "fr": "Interview de Leon Scarlett : « Il y avait de l’intérêt, mais QPR a un projet pour moi avec un nouveau contrat »"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": null
- },
- {
-  "id": "maisfutebol-pt-fUmt3CcNJ_7oUtCP",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Rui Modesto: \"Seria excelente jogar pelo Benfica, o clube da minha família\"",
-  "link": "https://maisfutebol.iol.pt/made-in/entrevista/rui-modesto-seria-excelente-jogar-pelo-benfica-o-clube-da-minha-familia",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b34fe86d34e6bd88742d028/250\"/> Depois do ouro na MLS pelos Vancouver Whitecaps, o lateral de 27 anos planeia regressar à Europa, onde já jogou na primeira divisão de Itália, Suécia e Finlândia. Emigrado há quase sete anos, o internacional angolano revela sonhos e salienta a importância de Chiquinho Conde - PARTE II",
-  "date": "2026-12-30T23:59:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-qA9zXDmAmohBnB7H",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Chelsea player ratings vs Ipswich: Academy wonder grabs chance with both hands as mainstay bags 9/10",
-  "link": "https://www.standard.co.uk/sport/football/chelsea-player-ratings-vs-ipswich-ezenwata-caicedo-b1310702.html",
-  "desc": "Chizaram Ezenwata impressed as he made surprise debut at Portman Road",
-  "date": "2026-12-30T23:58:11.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Notes des joueurs de Chelsea contre Ipswich : Le prodige du centre de formation saisit sa chance à deux mains tandis que le pilier de l'équipe obtient un 9/10"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "player",
-  "status": null
- },
- {
-  "id": "maisfutebol-pt-9MiX5sx5dHjPLdhq",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Modesto conquistou a MLS com Müller e Ryan Gauld: \"Em Vancouver ninguém te conhece\"",
-  "link": "https://maisfutebol.iol.pt/made-in/mf-total/modesto-conquistou-a-mls-com-muller-e-ryan-gauld-em-vancouver-ninguem-te-conhece",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6b34fe86d34e6bd88742d029/250\"/> De Évora para o outro lado do Atlântico, Rui Modesto passou por Finlândia, Suécia e Itália até rumar ao Canadá, onde ajudou os Vancouver Whitecaps a fazerem história. Ao Maisfutebol, o lateral de 27 anos traça diferenças entre a Europa e a MLS, e desdobra-se em elogios a Thomas Müller e ao \"melhor amigo\" Gauld - PARTE I",
-  "date": "2026-12-30T23:58:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "bbc-nYGdsiGrg_5HQ8We",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-  "desc": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-  "date": "2026-12-30T23:56:42.000Z",
-  "tr": {
-   "ar": "آرسنال في الصدارة، وتوتنهام في المركز الخامس عشر مرة أخرى - كيف سيبدو ترتيب الدوري الإنجليزي الممتاز لعام 2026",
-   "fr": "Arsenal en tête, les Spurs à nouveau 15es : à quoi ressemblerait le classement de la Premier League en 2026 ?"
-  },
-  "trDesc": {
-   "fr": "La Premier League est terminée pour 2026, mais à quoi ressemblerait un classement de la ligue pour l'année civile ?"
-  },
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "bbc-mZixsmgxAyh0aJDu",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Man Utd starting to play like a Pochettino team - Hart",
-  "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-  "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-  "date": "2026-12-30T23:56:18.000Z",
-  "tr": {
-   "ar": "مانشستر يونايتد بدأ يلعب مثل فريق بوكيتينو - هارت",
-   "fr": "Manchester United commence à jouer comme une équipe de Pochettino - Hart"
-  },
-  "trDesc": {
-   "fr": "Joe Hart, consultant de Match of the Day, estime que Manchester United commence à adopter le style de jeu de Mauricio Pochettino, soulignant leurs courses et leur pressing lors de la victoire 2-0 contre Sunderland à Old Trafford."
-  },
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "f365-Xzp5M9VeZhjjZVyB",
-  "feed": "f365",
-  "source": "Football365",
-  "weight": 3,
-  "title": "Premier League 2026/27 prize money calculated as Manchester United leapfrog Everton",
-  "link": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
-  "desc": "Arsenal shattered the record for prize money earned in a single Premier League season, with Manchester United wasting a 2026/27 head start.",
-  "date": "2026-12-30T23:55:26.000Z",
-  "tr": {
-   "ar": "تم احتساب الجوائز المالية للدوري الإنجليزي الممتاز 2026/27 مع تقدم مانشستر يونايتد على إيفرتون",
-   "fr": "Calcul des primes de la Premier League 2026/27 alors que Manchester United dépasse Everton au classement"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-KDfkWaw_zLMVYwQT",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-  "link": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
-  "desc": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report\">2-0 win",
-  "date": "2026-12-30T23:54:39.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": null
- },
- {
-  "id": "standard-HRGncrMBWYaulciT",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Liverpool sweating over Bradley Barcola injury blow as £123m man limps off vs Aston Villa",
-  "link": "https://www.standard.co.uk/sport/football/liverpool-fc-injury-update-barcola-b1310725.html",
-  "desc": "Meanwhile, forgotten £23m signing makes first appearance in 463 days after injury hell",
-  "date": "2026-12-30T23:53:44.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Liverpool s’inquiète de la blessure de Bradley Barcola, le joueur à 123 millions de livres sterling ayant quitté le terrain en boitant lors du match contre Aston Villa"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
-  "status": null
- },
- {
-  "id": "standard-uMVBtelclGGxprrv",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Liverpool get immediate red card review as Unai Emery recalls action that ‘could have broken’ Aston Villa star",
-  "link": "https://www.standard.co.uk/sport/football/liverpool-fc-red-card-mings-aston-villa-emery-b1310724.html",
-  "desc": "Villa boss not happy with decision that changed the game",
-  "date": "2026-12-30T23:52:43.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Liverpool obtient un examen immédiat du carton rouge alors qu’Unai Emery rappelle l’action qui « aurait pu blesser » la star d’Aston Villa"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
   "status": null
  },
  {
@@ -22456,6 +22450,24 @@
   "status": null
  },
  {
+  "id": "almountakhab-OTbSE5YbMLagseym",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "كيف يستعد ابراهيم دياز لرفع سقف التحدي وحصد الألقاب في 2027؟",
+  "link": "https://www.almountakhab.com/node/16234718",
+  "desc": "أعرب ابراهيم دياز، لاعب نادي ريال مدريد الإسباني، عن تطلعاته الكبيرة وطموحاته العالية مع \"الميرينغي\" مع انطلاقة عام 2027، مؤكدا عزمه على مواصلة سلسلة الانتصارات وحصد المزيد من الألقاب لإسعاد جماهير النادي الملكي.",
+  "date": "2027-01-01T17:08:04.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "ennahar-sport-rPmu_iZL-T0duLmU",
   "feed": "ennahar-sport",
   "source": "النهار",
@@ -23148,24 +23160,6 @@
   "link": "https://www.hespress.com/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d9%8a%d9%86%d9%81%d8%b5%d9%84-%d8%b9%d9%86-%d8%a7%d9%84%d9%85%d8%af%d8%b1%d8%a8-%d8%ba%d9%88%d9%86%d8%b3%d8%a7%d9%84%d9%81%d9%8a%d8%b3-1864877.html",
   "desc": "أعلن نادي الجيش الملكي عن انفصاله بالتراضي عن مدرب الفريق الأول لكرة القدم، بيدرو غونسالفيس. وتقدم النادي، في بلاغ له، بخالص الشكر والتقدير لغونسالفيس على المجهودات التي بذلها خلال فترة إشرافه على الفريق، متمنيا له التوفيق في مسيرته المهنية. وأضاف البلاغ أن يونس عبد الحميد سيتولى مهمة قيادة الفريق الأول، إلى حين التعاقد مع مدرب […] The post الجيش ينفصل عن المدرب غونسالفيس appeared first on Hespres",
   "date": "2026-12-31T19:01:57.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": true,
-  "nativeLang": null,
-  "arOwnSport": true,
-  "kind": null,
-  "status": null
- },
- {
-  "id": "almountakhab-j0LQqnFYwQ6qwWQ8",
-  "feed": "almountakhab",
-  "source": "المنتخب",
-  "weight": 4,
-  "title": "الجيش الملكي يطوي صفحة غونسالفيس وعبد الحميد يتسلم المشعل مؤقتا",
-  "link": "https://www.almountakhab.com/node/16234694",
-  "desc": "أعلن الجيش الملكي رسمياً، عبر بلاغ نشره على منصاته الرقمية، عن انفصاله بالتراضي عن المدرب بيدرو غونسالفيس.",
-  "date": "2026-12-31T18:41:23.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",

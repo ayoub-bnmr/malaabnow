@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T17:07:17.028Z",
+ "at": "2027-01-01T17:22:22.606Z",
  "ok": 138,
- "bad": 21,
+ "bad": 22,
  "matches": {
   "401874777": {
    "ok": true,
@@ -352,6 +352,19 @@
   "401879664": {
    "ok": true,
    "problems": []
+  },
+  "401879665": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 6,
+     "detail": "Portsmouth made 6 substitutions, limit is 5"
+    },
+    {
+     "rule": 6,
+     "detail": "Birmingham City made 6 substitutions, limit is 5"
+    }
+   ]
   },
   "401879666": {
    "ok": true,
