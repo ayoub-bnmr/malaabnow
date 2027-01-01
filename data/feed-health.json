@@ -439,9 +439,10 @@
   "bbc-basketball": 18
  },
  "2027-01-01": {
-  "f365": 25,
   "rmc-fr": 30,
-  "standard": 20,
+  "marca-es": 30,
+  "f365": 25,
+  "standard": 19,
   "fourfourtwo": 14,
   "md-es": 30,
   "sofoot-fr": 30,
@@ -450,7 +451,6 @@
   "corrieresport-it": 30,
   "football-italia": 20,
   "maisfutebol-pt": 20,
-  "marca-es": 30,
   "sky-transfers": 14,
   "sky": 12,
   "ansa-it": 30,
