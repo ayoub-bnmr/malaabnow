@@ -110,6 +110,22 @@
   "pin": false
  },
  {
+  "id": "f365-xvKzE-xefhIV4GFk",
+  "title": "Rival manager gives green light to sign Aston Villa striker in January",
+  "source": "Football365",
+  "date": "2027-01-01T19:46:14.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-Ff291FsxyX6JLUld",
+  "title": "Leeds United v Everton: Premier League – live",
+  "source": "The Guardian",
+  "date": "2027-01-01T19:39:57.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "ansa-it-xeQx3uLane9_fwXk",
   "title": "Simone Inzaghi torna dopo l'operazione e vince il big match di Saudi Pro League",
   "source": "ANSA",
@@ -122,6 +138,14 @@
   "title": "Mauricio Pochettino",
   "source": "RMC Sport",
   "date": "2027-01-01T19:30:44.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "cnn-arabic-sport-D8zJQTik7Htd-WxJ",
+  "title": "من هو لاعب ماميلودي صنداونز الذي فارق الحياة بعد إصابة في ملعب التدريب؟",
+  "source": "CNN عربية",
+  "date": "2027-01-01T19:30:38.000Z",
   "images": {},
   "pin": false
  },
@@ -150,10 +174,10 @@
   "pin": false
  },
  {
-  "id": "guardian-Ff291FsxyX6JLUld",
-  "title": "Leeds United v Everton: Premier League – live",
-  "source": "The Guardian",
-  "date": "2027-01-01T19:24:10.000Z",
+  "id": "sky-arabic-sport-XmdHN1k9E4gopT3a",
+  "title": "مأساة جديدة في صن داونز.. وفاة مهاجم بعد إصابة في التدريبات",
+  "source": "سكاي نيوز عربية",
+  "date": "2027-01-01T19:23:22.000Z",
   "images": {},
   "pin": false
  },
@@ -170,6 +194,14 @@
   "title": "Julián Alvarez vuelve a la convocatoria del Atlético para iniciar 2027",
   "source": "Mundo Deportivo",
   "date": "2027-01-01T19:21:15.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sky-pi-8adEUrn1_VafJ",
+  "title": "Burnley match 2026 home win total with New Year's Day fightback",
+  "source": "Sky Sports",
+  "date": "2027-01-01T19:20:00.000Z",
   "images": {},
   "pin": false
  },
@@ -383,7 +415,7 @@
  },
  {
   "id": "sky-I_4lZr1_4HaFbK8Q",
-  "title": "Grealish, Barry and George on Everton bench at Leeds LIVE!",
+  "title": "Leeds vs Everton LIVE on Sky!",
   "source": "Sky Sports",
   "date": "2027-01-01T18:28:00.000Z",
   "images": {},
@@ -7278,38 +7310,6 @@
   "pin": false
  },
  {
-  "id": "f365-kMY-3-Bhra34utUz",
-  "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
-  "source": "Football365",
-  "date": "2026-12-31T07:58:44.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-7S3AehKWp1-3iN7S",
-  "title": "El Valencia rescinde el contrato de Canós y hace hueco al delantero",
-  "source": "Marca",
-  "date": "2026-12-31T07:58:25.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-kCPXgQUrff809Ivo",
-  "title": "Gianluigi Buffon, légende du foot italien, raconte se remettre à l’école pour obtenir un diplôme de comptabilité",
-  "source": "So Foot",
-  "date": "2026-12-31T07:56:42.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-H6sYhf8Z-91ZSErw",
-  "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-  "source": "BBC Sport",
-  "date": "2026-12-31T07:56:20.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-vywawU_3FgHud6ZF",
   "title": "In defence of Harry Brook: a wild, luminous talent trapped in cricket’s identity crisis | Barney Ronay",
   "source": "The Guardian",
@@ -9726,26 +9726,10 @@
   "pin": false
  },
  {
-  "id": "cnn-arabic-sport-D8zJQTik7Htd-WxJ",
-  "title": "من هو لاعب ماميلودي صنداونز الذي فارق الحياة بعد إصابة في ملعب التدريب؟",
-  "source": "CNN عربية",
-  "date": "2027-01-01T19:30:38.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "cnn-arabic-sport-zh2Mj2pzE9I2LYUH",
-  "title": "تقرير المؤشر العالمي للمدن الرياضية.. ما مراكز دبي والدوحة والرياض؟",
-  "source": "CNN عربية",
-  "date": "2026-12-28T22:29:19.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "cnn-arabic-sport-fFG68SolcoS-pW6u",
-  "title": "إثارة حتى الدقيقة الأخيرة.. إليك أروع 5 مباريات شهدها عام 2026",
-  "source": "CNN عربية",
-  "date": "2026-12-28T15:52:09.000Z",
+  "id": "ennahar-sport-eC2uotVz55axG0vc",
+  "title": "اتحاد البليدة يتعاقد مع زواري إلى نهاية الموسم",
+  "source": "النهار",
+  "date": "2027-01-01T19:37:58.000Z",
   "images": {},
   "pin": false
  },
@@ -10046,14 +10030,6 @@
   "pin": false
  },
  {
-  "id": "ennahar-sport-MVUHYbaWvZ4VKVKZ",
-  "title": "والي وهران يشرف على اختتام البطولة الشتوية للسباحة",
-  "source": "النهار",
-  "date": "2026-12-31T22:43:47.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "hespress-sport-hqlyVz_LdEVpNJah",
   "title": "نادي ريال مايوركا يتعاقد مع أوحدادي",
   "source": "هسبريس",
@@ -10066,6 +10042,30 @@
   "title": "حمد الله ينفرد بعرش هدافي السعودية",
   "source": "هسبريس",
   "date": "2026-12-31T21:31:01.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "cnn-arabic-sport-D8zJQTik7Htd-WxJ",
+  "title": "من هو لاعب ماميلودي صنداونز الذي فارق الحياة بعد إصابة في ملعب التدريب؟",
+  "source": "CNN عربية",
+  "date": "2027-01-01T19:30:38.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "cnn-arabic-sport-zh2Mj2pzE9I2LYUH",
+  "title": "تقرير المؤشر العالمي للمدن الرياضية.. ما مراكز دبي والدوحة والرياض؟",
+  "source": "CNN عربية",
+  "date": "2026-12-28T22:29:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "cnn-arabic-sport-fFG68SolcoS-pW6u",
+  "title": "إثارة حتى الدقيقة الأخيرة.. إليك أروع 5 مباريات شهدها عام 2026",
+  "source": "CNN عربية",
+  "date": "2026-12-28T15:52:09.000Z",
   "images": {},
   "pin": false
  }
