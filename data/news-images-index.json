@@ -110,10 +110,50 @@
   "pin": false
  },
  {
+  "id": "marca-es-_EtTDY_J7nQOcUYj",
+  "title": "La delicada situación de Ramón: capitán, lesionado y una posible salida",
+  "source": "Marca",
+  "date": "2027-01-01T10:23:54.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "spiegel-de-myPiilHG8Z97Xw8T",
+  "title": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+  "source": "Der Spiegel",
+  "date": "2027-01-01T10:20:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-L2Pw7fNOztZd0sqv",
+  "title": "Cambia l'arbitro di Roma-Frosinone: all'Olimpico non fischierà Fabbri, ecco chi ci sarà al suo posto",
+  "source": "Corriere dello Sport",
+  "date": "2027-01-01T10:19:07.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "f365-ittxQ6O2UJL5Kqfb",
+  "title": "Romano predicts GIANT Arsenal signing after deal agreed – ‘it will be different’",
+  "source": "Football365",
+  "date": "2027-01-01T10:18:37.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-6_56LLJaoKImeqta",
   "title": "El agente de Lukaku desmiente que haya un acuerdo con el Celta",
   "source": "Marca",
   "date": "2027-01-01T10:10:27.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ennahar-sport-8j9HgSbqZUqW7jPh",
+  "title": "مازة ضمن التشكيلة المثالية للدوريات الخمسة الكبرى لسنة 2026",
+  "source": "النهار",
+  "date": "2027-01-01T10:07:53.000Z",
   "images": {},
   "pin": false
  },
@@ -199,7 +239,7 @@
  },
  {
   "id": "bbc-OgiRh7g-8TJhnqd4",
-  "title": "Europe's overperformers - who will last the pace?",
+  "title": "The surprise contenders in Europe's top leagues",
   "source": "BBC Sport",
   "date": "2027-01-01T09:50:10.000Z",
   "images": {},
@@ -7270,46 +7310,6 @@
   "pin": false
  },
  {
-  "id": "sky-7geADC9WDaG04nv3",
-  "title": "Brentford beat 10-man Coventry LIVE!",
-  "source": "Sky Sports",
-  "date": "2026-12-30T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-dryYCk5SwFrAa6Rv",
-  "title": "Man Utd beat Sunderland to move further clear of relegation zone LIVE!",
-  "source": "Sky Sports",
-  "date": "2026-12-30T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-2-RWF7Gi-FGtbv1m",
-  "title": "Chelsea cruise to win at bottom side Ipswich LIVE!",
-  "source": "Sky Sports",
-  "date": "2026-12-30T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-gwKHaRilYZCJbEzt",
-  "title": "Fulham - Arsenal en directo | Última hora de Premier League en vivo hoy",
-  "source": "Marca",
-  "date": "2026-12-30T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-HT-kN2lPSCcBmZSk",
-  "title": "M. United - Sunderland en directo | Última hora de Premier League en vivo hoy",
-  "source": "Marca",
-  "date": "2026-12-30T18:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-basketball-icgKFiVLs5-2X9SF",
   "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
   "source": "BBC Sport",
@@ -8255,7 +8255,7 @@
  },
  {
   "id": "bbc-athletics-_DMTc2sb7FdsLHHM",
-  "title": "The rising cost of running - are marathons worth it?",
+  "title": "The rising cost of running a marathon",
   "source": "BBC Sport",
   "date": "2027-01-01T08:45:41.000Z",
   "images": {},
