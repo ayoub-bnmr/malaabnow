@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T17:01:12.589Z",
- "ok": 131,
- "bad": 19,
+ "at": "2027-01-01T17:07:17.028Z",
+ "ok": 138,
+ "bad": 21,
  "matches": {
   "401874777": {
    "ok": true,
@@ -307,7 +307,49 @@
    "ok": true,
    "problems": []
   },
+  "401879657": {
+   "ok": true,
+   "problems": []
+  },
+  "401879658": {
+   "ok": true,
+   "problems": []
+  },
+  "401879659": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Robert Street appears for Norwich City and Lincoln City"
+    },
+    {
+     "rule": 5,
+     "detail": "Robert Street not in the Norwich City squad"
+    }
+   ]
+  },
   "401879660": {
+   "ok": true,
+   "problems": []
+  },
+  "401879661": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 3,
+     "detail": "Alfie Jones appears for Preston North End and Middlesbrough"
+    },
+    {
+     "rule": 5,
+     "detail": "Alfie Jones not in the Preston North End squad"
+    }
+   ]
+  },
+  "401879662": {
+   "ok": true,
+   "problems": []
+  },
+  "401879664": {
    "ok": true,
    "problems": []
   },
@@ -419,6 +461,18 @@
    "problems": []
   },
   "401880076": {
+   "ok": true,
+   "problems": []
+  },
+  "401880562": {
+   "ok": true,
+   "problems": []
+  },
+  "401880563": {
+   "ok": true,
+   "problems": []
+  },
+  "401880564": {
    "ok": true,
    "problems": []
   },
