@@ -35,7 +35,9 @@
    "ar": "شائعات انتقالات كرة القدم: هل سينتقل مانشستر يونايتد من أجل كوانساه أو ستونز؟",
    "fr": "Rumeurs de transferts de football : Manchester United va-t-il tenter de recruter Quansah ou Stones ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<p>Les rumeurs d'aujourd'hui vont encore bénéficier d'un peu de bienveillance </p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\"><strong>Mercato&nbsp;: tous les transferts des cinq plus grands championnats d'Europe</strong></a></p></li></ul><p>Adieu 2026, bonjour 2027 – et quelle année s'annonce&nbsp;! Tempêtes de neige, &lt;a href="
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -48,9 +50,9 @@
   "feed": "hespress-sport",
   "source": "هسبريس",
   "weight": 4,
-  "title": "الزابيري يصاب في تدريب سانتاندير",
+  "title": "الزابيري يصاب في تدريب \"سانتاندير\"",
   "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d9%8a%d8%b5%d8%a7%d8%a8-%d9%81%d9%8a-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%b3%d8%a7%d9%86%d8%aa%d8%a7%d9%86%d8%af%d9%8a%d8%b1-1864948.html",
-  "desc": "أثار الدولي المغربي ياسر الزابيري بعض القلق خلال الحصة التدريبية المفتوحة التي خاضها راسينغ سانتاندير لكرة القدم، اليوم الخميس، بملعب “إلساردينيرو”، بعدما اضطر إلى مغادرة التدريبات قبل نهايتها بسبب انزعاجات بدنية، قبل أن يطمئن المدرب خوسيه ألبرتو بشأن جاهزيته للمباراة المقبلة أمام أتلتيك بلباو. وأوضح مدرب راسينغ سانتاندير أن ما يعاني منه المهاجم المغربي لا […] The post الزابيري يصاب في تدريب سانتا",
+  "desc": "أثار الدولي المغربي ياسر الزابيري بعض القلق خلال الحصة التدريبية المفتوحة التي خاضها راسينغ سانتاندير لكرة القدم، اليوم الخميس، بملعب “إلساردينيرو”، بعدما اضطر إلى مغادرة التدريبات قبل نهايتها بسبب انزعاجات بدنية، قبل أن يطمئن المدرب خوسيه ألبرتو بشأن جاهزيته للمباراة المقبلة أمام أتلتيك بلباو. وأوضح مدرب راسينغ سانتاندير أن ما يعاني منه المهاجم المغربي لا […] The post الزابيري يصاب في تدريب \"سانت",
   "date": "2026-12-31T23:07:43.000Z",
   "tr": {},
   "trDesc": {},
@@ -223,7 +225,7 @@
   "desc": "<ul><li><p>Popovic is the first foreign manager to take charge of Ulsan HD FC</p></li><li><p>He announced his exit following the postponement of the Asian Cup</p></li></ul><p>Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team.</p><p>Popovic led the Australians to ⁠the knockout ⁠round",
   "date": "2026-12-31T21:28:55.000Z",
   "tr": {
-   "ar": null,
+   "ar": "تم تعيين توني بوبوفيتش مدربًا رئيسيًا لنادي كوري جنوبي بعد خروج السوكيروس",
    "fr": "Tony Popovic nommé entraîneur principal d'un club sud-coréen après son départ des Socceroos"
   },
   "trDesc": {},
@@ -434,7 +436,7 @@
   "date": "2026-12-31T20:03:49.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton va entamer des discussions avec l’attaquant de l’Espanyol, Fernandez"
   },
   "trDesc": {},
   "sport": null,
@@ -491,7 +493,7 @@
   "date": "2026-12-31T19:48:17.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Stacey, pionnier du football noir, décède à l'âge de 82 ans"
   },
   "trDesc": {},
   "sport": null,
@@ -548,7 +550,7 @@
   "date": "2026-12-31T19:37:47.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le verdict privé de Myles Lewis-Skelly sur son départ d'Arsenal a été révélé alors que Manchester United a expliqué comment conclure son transfert."
   },
   "trDesc": {},
   "sport": null,
@@ -587,7 +589,7 @@
   "date": "2026-12-31T19:12:31.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton propose de payer la clause libératoire de Roberto Fernandez, tandis que les chances de Manchester United et d'Arsenal de lui ravir le joueur sont révélées"
   },
   "trDesc": {},
   "sport": null,
