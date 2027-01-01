@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T00:04:35.751Z",
- "ok": 161,
- "bad": 25,
+ "at": "2027-01-01T00:15:00.799Z",
+ "ok": 127,
+ "bad": 18,
  "matches": {
   "401874777": {
    "ok": true,
@@ -11,32 +11,7 @@
    "ok": true,
    "problems": []
   },
-  "401874813": {
-   "ok": true,
-   "problems": []
-  },
   "401874836": {
-   "ok": true,
-   "problems": []
-  },
-  "401874973": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 3,
-     "detail": "Emanuele Valeri appears for Parma and Sassuolo"
-    },
-    {
-     "rule": 2,
-     "detail": "Adrián Bernabé yellow at 72' after going off at 59'"
-    },
-    {
-     "rule": 5,
-     "detail": "Emanuele Valeri not in the Sassuolo squad"
-    }
-   ]
-  },
-  "401875044": {
    "ok": true,
    "problems": []
   },
@@ -64,19 +39,7 @@
    "ok": true,
    "problems": []
   },
-  "401875508": {
-   "ok": true,
-   "problems": []
-  },
   "401875509": {
-   "ok": true,
-   "problems": []
-  },
-  "401875510": {
-   "ok": true,
-   "problems": []
-  },
-  "401875511": {
    "ok": true,
    "problems": []
   },
@@ -151,10 +114,6 @@
    "ok": true,
    "problems": []
   },
-  "401878303": {
-   "ok": true,
-   "problems": []
-  },
   "401878304": {
    "ok": false,
    "problems": [
@@ -167,32 +126,6 @@
      "detail": "Malachi Walcott not in the Rangers squad"
     }
    ]
-  },
-  "401878305": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 5,
-     "detail": "Owen Goodman not in the Motherwell squad"
-    }
-   ]
-  },
-  "401878306": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 3,
-     "detail": "Grant Hanley appears for St Johnstone and Hibernian"
-    },
-    {
-     "rule": 5,
-     "detail": "Grant Hanley not in the St Johnstone squad"
-    }
-   ]
-  },
-  "401878307": {
-   "ok": true,
-   "problems": []
   },
   "401878308": {
    "ok": true,
@@ -244,10 +177,6 @@
    "problems": []
   },
   "401878739": {
-   "ok": true,
-   "problems": []
-  },
-  "401878740": {
    "ok": true,
    "problems": []
   },
@@ -318,22 +247,6 @@
    "ok": true,
    "problems": []
   },
-  "401878911": {
-   "ok": true,
-   "problems": []
-  },
-  "401878912": {
-   "ok": true,
-   "problems": []
-  },
-  "401878913": {
-   "ok": true,
-   "problems": []
-  },
-  "401878915": {
-   "ok": true,
-   "problems": []
-  },
   "401879186": {
    "ok": true,
    "problems": []
@@ -386,23 +299,7 @@
    "ok": true,
    "problems": []
   },
-  "401879199": {
-   "ok": true,
-   "problems": []
-  },
-  "401879200": {
-   "ok": true,
-   "problems": []
-  },
-  "401879201": {
-   "ok": true,
-   "problems": []
-  },
   "401879202": {
-   "ok": true,
-   "problems": []
-  },
-  "401879203": {
    "ok": true,
    "problems": []
   },
@@ -521,23 +418,6 @@
    "ok": true,
    "problems": []
   },
-  "401882757": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 3,
-     "detail": "Copete appears for Espanyol and Valencia"
-    },
-    {
-     "rule": 5,
-     "detail": "Copete not in the Espanyol squad"
-    }
-   ]
-  },
-  "401882758": {
-   "ok": true,
-   "problems": []
-  },
   "401882759": {
    "ok": false,
    "problems": [
@@ -547,26 +427,9 @@
     }
    ]
   },
-  "401882760": {
-   "ok": true,
-   "problems": []
-  },
   "401882761": {
    "ok": true,
    "problems": []
-  },
-  "401882762": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 6,
-     "detail": "Barcelona made 6 substitutions, limit is 5"
-    },
-    {
-     "rule": 6,
-     "detail": "Real Sociedad made 6 substitutions, limit is 5"
-    }
-   ]
   },
   "401882763": {
    "ok": true,
@@ -588,10 +451,6 @@
    "ok": true,
    "problems": []
   },
-  "401884692": {
-   "ok": true,
-   "problems": []
-  },
   "401884693": {
    "ok": true,
    "problems": []
@@ -600,32 +459,7 @@
    "ok": true,
    "problems": []
   },
-  "401884695": {
-   "ok": true,
-   "problems": []
-  },
-  "401884696": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 2,
-     "detail": "Stefano Marino red at 85' after going off at 62'"
-    },
-    {
-     "rule": 5,
-     "detail": "Jano Ter Horst not in the FC Augsburg squad"
-    }
-   ]
-  },
   "401884697": {
-   "ok": true,
-   "problems": []
-  },
-  "401884698": {
-   "ok": true,
-   "problems": []
-  },
-  "401884699": {
    "ok": true,
    "problems": []
   },
@@ -691,15 +525,7 @@
    "ok": true,
    "problems": []
   },
-  "401885364": {
-   "ok": true,
-   "problems": []
-  },
   "401885365": {
-   "ok": true,
-   "problems": []
-  },
-  "401885366": {
    "ok": true,
    "problems": []
   },
@@ -708,18 +534,6 @@
    "problems": []
   },
   "401888215": {
-   "ok": true,
-   "problems": []
-  },
-  "401888216": {
-   "ok": true,
-   "problems": []
-  },
-  "401888217": {
-   "ok": true,
-   "problems": []
-  },
-  "401888218": {
    "ok": true,
    "problems": []
   },
@@ -782,19 +596,7 @@
    "ok": true,
    "problems": []
   },
-  "401896705": {
-   "ok": true,
-   "problems": []
-  },
-  "401896706": {
-   "ok": true,
-   "problems": []
-  },
   "401896707": {
-   "ok": true,
-   "problems": []
-  },
-  "401896708": {
    "ok": true,
    "problems": []
   },
@@ -879,36 +681,11 @@
    "ok": true,
    "problems": []
   },
-  "401932149": {
-   "ok": true,
-   "problems": []
-  },
-  "401932150": {
-   "ok": true,
-   "problems": []
-  },
   "401932151": {
    "ok": true,
    "problems": []
   },
-  "401932152": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 2,
-     "detail": "Mohamed Shehata yellow at 68' after going off at 65'"
-    }
-   ]
-  },
-  "401932153": {
-   "ok": true,
-   "problems": []
-  },
   "401932155": {
-   "ok": true,
-   "problems": []
-  },
-  "401938809": {
    "ok": true,
    "problems": []
   }

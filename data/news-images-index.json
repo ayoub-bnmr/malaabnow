@@ -110,6 +110,22 @@
   "pin": false
  },
  {
+  "id": "guardian-3SGz4fT1C0mgacmF",
+  "title": "Premier League: 10 things to look out for this weekend",
+  "source": "The Guardian",
+  "date": "2027-01-01T00:00:05.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-yvUEh5OVlO6sZHO-",
+  "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+  "source": "The Guardian",
+  "date": "2027-01-01T00:00:05.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-z0LA5Sr4YcwCWL31",
   "title": "الزابيري يصاب في تدريب سانتاندير",
   "source": "هسبريس",
@@ -7294,22 +7310,6 @@
   "pin": false
  },
  {
-  "id": "hurriyet-tr-jSqS1p7PH0lPy5Rr",
-  "title": "Matteo Guendouzi'den Trabzonspor açıklaması: 'Maçı kazanmak, adımızı finale yazdırmak istiyoruz'",
-  "source": "Hürriyet",
-  "date": "2026-12-30T15:54:43.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-G3sfpYGV7lBRr_rn",
-  "title": "Sporting regressa a Alcochete e já aponta ao Santa Clara",
-  "source": "Maisfutebol",
-  "date": "2026-12-30T15:54:10.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "gdn-cricket-tDeHSCfGUSoF3STp",
   "title": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
   "source": "The Guardian",
@@ -9727,7 +9727,7 @@
  },
  {
   "id": "hespress-sport-z0LA5Sr4YcwCWL31",
-  "title": "الزابيري يصاب في تدريب سانتاندير",
+  "title": "الزابيري يصاب في تدريب \"سانتاندير\"",
   "source": "هسبريس",
   "date": "2026-12-31T23:07:43.000Z",
   "images": {},
