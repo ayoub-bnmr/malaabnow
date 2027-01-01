@@ -2051,3 +2051,4 @@
 {"key":"2027-01-01|Blackpool|Doncaster Rovers","date":"2027-01-01T15:00Z","home":"Blackpool","away":"Doncaster Rovers","hs":"2","as":"2","competition":"","source":"match-archive","fetchedAt":"2027-01-01T17:07:49.085Z","id":"401880023"}
 {"key":"2027-01-01|Al Nassr|Al Hilal","date":"2027-01-01T16:30Z","home":"Al Nassr","away":"Al Hilal","hs":"0","as":"1","competition":"ksa.1","source":"match-archive","fetchedAt":"2027-01-01T18:35:09.253Z","id":"401900840"}
 {"key":"2027-01-01|Burnley|Sheffield United","date":"2027-01-01T17:30Z","home":"Burnley","away":"Sheffield United","hs":"4","as":"2","competition":"eng.2","source":"match-archive","fetchedAt":"2027-01-01T19:37:25.822Z","id":"401879663"}
+{"key":"2027-01-01|Leeds United|Everton","date":"2027-01-01T20:00Z","home":"Leeds United","away":"Everton","hs":"3","as":"1","competition":"eng.1","source":"match-archive","fetchedAt":"2027-01-01T22:02:43.237Z","id":"401879182"}

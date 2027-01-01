@@ -8414,8 +8414,16 @@
   "357": {
    "name": "Leeds United",
    "league": "eng.1",
-   "fetchedAt": "2026-12-29T21:42:53.394Z",
+   "fetchedAt": "2027-01-01T22:08:41.732Z",
    "matches": [
+    {
+     "date": "2027-01-01T20:00Z",
+     "opponent": "Everton",
+     "home": true,
+     "gf": 3,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-29T19:30Z",
      "opponent": "Hull City",
@@ -9749,8 +9757,16 @@
   "368": {
    "name": "Everton",
    "league": "eng.1",
-   "fetchedAt": "2026-12-29T22:24:27.771Z",
+   "fetchedAt": "2027-01-01T22:08:42.286Z",
    "matches": [
+    {
+     "date": "2027-01-01T20:00Z",
+     "opponent": "Leeds United",
+     "home": false,
+     "gf": 1,
+     "ga": 3,
+     "competition": ""
+    },
     {
      "date": "2026-12-29T20:15Z",
      "opponent": "Manchester City",
@@ -24567,5 +24583,5 @@
    ]
   }
  },
- "updatedAt": "2027-01-01T22:02:00.869Z"
+ "updatedAt": "2027-01-01T22:08:42.636Z"
 }
