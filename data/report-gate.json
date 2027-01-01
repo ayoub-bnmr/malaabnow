@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T15:58:52.653Z",
+ "at": "2027-01-01T16:09:01.221Z",
  "ok": 131,
- "bad": 18,
+ "bad": 19,
  "matches": {
   "401874777": {
    "ok": true,
@@ -663,6 +663,15 @@
   "401899479": {
    "ok": true,
    "problems": []
+  },
+  "401900838": {
+   "ok": false,
+   "problems": [
+    {
+     "rule": 5,
+     "detail": "Abubacarr Kinteh not in the Neom SC squad"
+    }
+   ]
   },
   "401900842": {
    "ok": false,
