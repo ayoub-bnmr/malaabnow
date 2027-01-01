@@ -45,10 +45,12 @@
   "desc": "<ul><li><p>Midfielder released ‘on grounds of gross misconduct’</p></li><li><p>Neal had been suspended since the start of December</p></li></ul><p>Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”.</p><p>The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the te",
   "date": "2026-12-31T22:14:30.000Z",
   "tr": {
-   "ar": null,
-   "fr": null
+   "ar": "نادي فليتوود تاون ينهي عقد هاريسون نيل بسبب \"حادث غير متعلق بكرة القدم\"",
+   "fr": "Fleetwood Town résilie le contrat d'Harrison Neal en raison d'un « incident non lié au football »"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Le milieu de terrain a été licencié «&nbsp;pour faute grave&nbsp;»</p></li><li><p>Neal était suspendu depuis début décembre.</p></li></ul><p>Fleetwood Town a annoncé la résiliation du contrat d'Harrison Neal «&nbsp;à la suite d'un incident non lié au football&nbsp;».</p><p>Le milieu de terrain n'a plus joué pour Fleetwood depuis leur victoire 1-0 en League Two à Northampton le 1er&nbsp;décembre, et a manqué le match."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -139,7 +141,7 @@
   "date": "2026-12-31T21:32:17.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Actualités des transferts EN DIRECT : Arsenal veut la cible de Chelsea à 100 millions de livres sterling ; double transfert pour Manchester United ; dernières nouvelles de Liverpool et de Tottenham"
   },
   "trDesc": {},
   "sport": null,
@@ -178,7 +180,7 @@
   "date": "2026-12-31T21:28:55.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Tony Popovic nommé entraîneur principal d'un club sud-coréen après son départ des Socceroos"
   },
   "trDesc": {},
   "sport": null,
@@ -253,7 +255,7 @@
   "date": "2026-12-31T21:00:19.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton propose 29 millions de livres sterling pour activer la clause de rachat de Roberto Fernández à l'Espanyol"
   },
   "trDesc": {},
   "sport": null,
