@@ -2797,12 +2797,11 @@ ${newsUrls.map((u2) => `<url><loc>${u2.url}</loc><lastmod>${u2.date.slice(0, 10)
     console.log('news sitemap:', newsUrls.length, 'urls');
   }
 
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${chunks.map(({ i }) => `<sitemap><loc>${SITE}${BASE}/sitemap-${i + 1}.xml</loc><lastmod>${now.toISOString().slice(0, 10)}</lastmod></sitemap>`).join('\n')}
-</sitemapindex>`;
-  write('sitemap.xml', sitemap);
-  console.log('sitemap: index of', chunks.length, 'files for', urls.length, 'urls');
+  // The submitted sitemap is one flat file of the pages we want in the index: the
+  // language hubs and every league page. It used to be an index over 32 match files
+  // carrying ~12,500 URLs, most of them near-identical match pages that were rebuilt
+  // every ten minutes; Search Console read none of them. The match files are still
+  // written below for crawlers that already know them, but nothing submits them.
 
   // A small, stable sitemap for the pages that have to be found first. The full
   // index is 25 files that are rewritten on every build (every 10 minutes), and
@@ -2817,7 +2816,7 @@ ${chunks.map(({ i }) => `<sitemap><loc>${SITE}${BASE}/sitemap-${i + 1}.xml</loc>
       const c = L.code;
       corePaths.push(u.home(c), u.news(c), u.live(c), u.reels(c), u.about(c), u.privacy(c));
       corePaths.push(`${BASE}/${c}/league/`);
-      for (const LG of LEAGUES.slice(0, 8)) corePaths.push(u.league(c, LG.slug));
+      for (const LG of LEAGUES) corePaths.push(u.league(c, LG.slug));
       if (TEAM_LANGS.has(c)) corePaths.push(`${BASE}/${c}/teams/`);
       if (pageExists(`/${c}/world-cup-2030/`)) corePaths.push(u.worldCup(c));
       if (pageExists(`/${c}/afcon-2027/`)) corePaths.push(u.afcon(c));
@@ -2827,8 +2826,9 @@ ${chunks.map(({ i }) => `<sitemap><loc>${SITE}${BASE}/sitemap-${i + 1}.xml</loc>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${core.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD.get(`${p.replace(/^\//, '')}index.html`) || now.toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
 </urlset>`;
+    write('sitemap.xml', coreBody);
     write('sitemap-core.xml', coreBody);
-    console.log('core sitemap:', core.length, 'urls');
+    console.log('sitemap: flat', core.length, 'urls (plus', chunks.length, 'match files not submitted)');
   }
   if (GSC_TOKEN) write(`google${GSC_TOKEN}.html`, `google-site-verification: google${GSC_TOKEN}.html`);
   // ownership-verification files for ad networks and search consoles
@@ -2842,7 +2842,7 @@ ${core.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD.get(`${p.replac
   } catch { /* no key configured */ }
   // Both sitemaps are declared: the index for the whole site, and the news one that
   // Google News reads for the last two days.
-  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}${BASE}/sitemap-core.xml\nSitemap: ${SITE}${BASE}/sitemap.xml\nSitemap: ${SITE}${BASE}/news-sitemap.xml\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}${BASE}/sitemap.xml\nSitemap: ${SITE}${BASE}/news-sitemap.xml\n`);
   write('.nojekyll', '');
 
   // share-card manifest for tools/og.py
