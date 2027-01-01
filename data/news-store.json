@@ -1,5 +1,119 @@
 [
  {
+  "id": "maisfutebol-pt-9TdYX2f4Xl9mWANW",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Afonso Figueiredo volta a casa dez dias depois de ter sofrido um ataque cardíaco",
+  "link": "https://maisfutebol.iol.pt/futebol/afonso-figueiredo/afonso-figueiredo-volta-a-casa-dez-dias-depois-de-ter-sofrido-um-ataque-cardiaco",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b2bd153d34e08e17ee2e7b3/250\"/> Antigo futebolista, agora treinador no FC Foz, estava internado no hospital desde o passado dia 22 de dezembro",
+  "date": "2027-01-01T15:44:49.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "bbc-UFSS3I6M_5rpPlwr",
+  "feed": "bbc",
+  "source": "BBC Sport",
+  "weight": 5,
+  "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+  "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+  "date": "2027-01-01T15:44:39.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "rmc-fr-sCpZgbBaAgA05ik4",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "Bientôt aussi fort qu'un joueur de top niveau mondial? Les images du robot Optimus d'Elon Musk, capable de jouer au foot",
+  "link": "https://rmcsport.bfmtv.com/football/bientot-aussi-fort-qu-un-joueur-de-top-niveau-mondial-les-images-du-robot-optimus-d-elon-musk-capable-de-jouer-au-foot_AV-202701010271.html",
+  "desc": "Tesla a présenté ce jeudi son nouvel \"Optimus Gen 3\", un robot humanoïde autonome et capable de jouer au football. Entraîné grâce à l'IA, il pourrait jouer au plus haut niveau mondial d'ici un an, selon Elon Musk.",
+  "date": "2027-01-01T15:41:16.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "guardian-CzmkwlQHaeidKyy1",
+  "feed": "guardian",
+  "source": "The Guardian",
+  "weight": 4,
+  "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+  "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+  "desc": "<p>⚽ Happy new year! Get all the latest news and updates<br>⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | And <a href=\"mailto:Michael.Butler@theguardian.com\">you can email Michael</a></p><p><strong>January is an expensive time to buy</strong>, unless you’re shopping at Debenhams, and these 10 players ",
+  "date": "2027-01-01T15:39:43.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "rmc-fr-0wrMvZnJxRs9rQoP",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "Luis Enrique entraîneur du PSG",
+  "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/luis-enrique_DN-202308300457.html",
+  "desc": "Luis Enrique Martínez García, dit Luis Enrique, est un ancien footballeur international espagnol reconverti en entraîneur, né le 8 mai 1970 à Gijón. Ex-sélectionneur de l'équipe d'Espagne, il entraîne actuellement le Paris Saint-Germain. Il fait partie des rares joueurs à avoir joué à la fois pour le Real Madrid et pour le FC Barcelone, qu'il a également entraîné pendant trois saisons et avec qui ",
+  "date": "2027-01-01T15:39:19.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "rmc-fr-7M2CjtyDd8I1Gv1V",
+  "feed": "rmc-fr",
+  "source": "RMC Sport",
+  "weight": 3,
+  "title": "\"Des choses que nous n'avions même pas imaginé\": Causeries, repos, gestion des émotions... Luis Enrique dévoile l'importance de son psychologue Joaquin Valdes pour le vestiaire du PSG",
+  "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/des-choses-que-nous-n-avions-meme-pas-imagine-causeries-repos-gestion-des-emotions-luis-enrique-devoile-l-importance-de-son-psychologue-joaquin-valdes-pour-le-vestiaire-du-psg_AV-202701010270.html",
+  "desc": "Dans un podcast long d'une heure, l'entraîneur du PSG Luis Enrique a dévoilé en détail cette semaine l'un des grands secrets de sa gestion de vestiaire... le travail d'un homme de l'ombre, celui du psychologue Joaquin Valdes.",
+  "date": "2027-01-01T15:39:18.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "marca-es-AyaF3h4URRwSk93u",
   "feed": "marca-es",
   "source": "Marca",
@@ -33,6 +147,27 @@
   "nativeLang": "fr",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-BRZWHR6bQk6CA4aN",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed",
+  "link": "https://www.standard.co.uk/sport/football/chelsea-fc-fofana-transfer-latest-alonso-b1310867.html",
+  "desc": "Frenchman has fallen out with fans in recent weeks",
+  "date": "2027-01-01T15:34:46.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
   "status": null
  },
  {
@@ -85,6 +220,27 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "standard-8n8B2lEFBnR24ly8",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Manchester United XI vs Brighton: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "link": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-brighton-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2027-b1310754.html",
+  "desc": "Manchester United ended 2026 on a high note with back-to-back 2-0 wins",
+  "date": "2027-01-01T15:30:29.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -144,6 +300,24 @@
   "nativeLang": "es",
   "arOwnSport": false,
   "kind": "general",
+  "status": null
+ },
+ {
+  "id": "hespress-sport-27FdVIbfQZB348lb",
+  "feed": "hespress-sport",
+  "source": "هسبريس",
+  "weight": 4,
+  "title": "الركراكي يفتح المنافسة أمام آيت بودلال",
+  "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b1%d9%83%d8%b1%d8%a7%d9%83%d9%8a-%d9%8a%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d9%81%d8%b3%d8%a9-%d8%a3%d9%85%d8%a7%d9%85-%d8%a2%d9%8a%d8%aa-%d8%a8%d9%88%d8%af%d9%84%d8%a7-1865248.html",
+  "desc": "فتح الإطار المغربي وليد الركراكي، مدرب نادي رين الفرنسي لكرة القدم، باب المنافسة أمام مواطنه عبد الحميد آيت بودلال لاستعادة مكانه في محور الدفاع، بعد غياب الدولي المغربي عن مباريات فريقه في الدوري الفرنسي طيلة شهر دجنبر المنقضي. وقال الركراكي، في الندوة الصحافية التي تسبق انتقال فريقه لمواجهة تروا، السبت، في التاسعة مساء بالتوقيت المحلي، […] The post الركراكي يفتح المنافسة أمام آيت بودلال appeared",
+  "date": "2027-01-01T15:20:30.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
   "status": null
  },
  {
@@ -258,27 +432,6 @@
   "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "guardian-CzmkwlQHaeidKyy1",
-  "feed": "guardian",
-  "source": "The Guardian",
-  "weight": 4,
-  "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-  "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-  "desc": "<p>⚽ Happy new year! Get all the latest news and updates<br>⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | And <a href=\"mailto:Michael.Butler@theguardian.com\">you can email Michael</a></p><p><strong>January is an expensive time to buy</strong>, unless you’re shopping at Debenhams, and these 10 players ",
-  "date": "2027-01-01T15:16:53.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "transfer",
   "status": null
  },
  {
@@ -424,24 +577,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "it",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-0wrMvZnJxRs9rQoP",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "Luis Enrique entraîneur du PSG",
-  "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/luis-enrique_DN-202308300457.html",
-  "desc": "Luis Enrique Martínez García, dit Luis Enrique, est un ancien footballeur international espagnol reconverti en entraîneur, né le 8 mai 1970 à Gijón. Ex-sélectionneur de l'équipe d'Espagne, il entraîne actuellement le Paris Saint-Germain. Il fait partie des rares joueurs à avoir joué à la fois pour le Real Madrid et pour le FC Barcelone, qu'il a également entraîné pendant trois saisons et avec qui ",
-  "date": "2027-01-01T15:07:37.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
   "arOwnSport": false,
   "kind": "general",
   "status": null
@@ -1173,27 +1308,6 @@
   "status": null
  },
  {
-  "id": "bbc-UFSS3I6M_5rpPlwr",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-  "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-  "date": "2027-01-01T14:09:28.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "f365-U6bEmodbcE0DCpjp",
   "feed": "f365",
   "source": "Football365",
@@ -1902,7 +2016,7 @@
   "weight": 4,
   "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
   "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-  "desc": "<p>Manchester City’s head coach claims he will decide whether to recall Donnarumma after Saturday’s training</p> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea\">Continue reading...</a>",
+  "desc": "<ul><li><p>Manchester City’s to decide on Donnarumma on Saturday</p></li><li><p>Alonso backs FPL ban over risks of team-news leaks</p></li></ul> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea\">Continue reading...</a>",
   "date": "2027-01-01T13:00:19.000Z",
   "tr": {
    "ar": null,
@@ -3051,7 +3165,7 @@
   "weight": 4,
   "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
   "link": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-  "desc": "<ul><li><p>The son of a black GI soldier was born in Bristol</p></li><li><p>Defender played 119 times for Wrexham in the 1960s</p></li></ul><p>Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82.</p><p>Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs",
+  "desc": "<ul><li><p>The son of a black GI soldier was born in Bristol</p></li><li><p>Defender played 119 times for Wrexham in the 1960s</p></li></ul><p>Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82.</p><p>Stacey, the son of a black GI soldier, was born in Bristol and played for a number of c",
   "date": "2027-01-01T11:33:45.000Z",
   "tr": {
    "ar": null,
@@ -12503,27 +12617,6 @@
   "status": null
  },
  {
-  "id": "standard-8n8B2lEFBnR24ly8",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Manchester United XI vs Brighton: Confirmed team news, predicted lineup, injury latest for Premier League",
-  "link": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-brighton-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2027-b1310754.html",
-  "desc": "Manchester United ended 2026 on a high note with back-to-back 2-0 wins",
-  "date": "2026-12-31T10:40:12.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "f365-oDXEtPDkTVRvrFxk",
   "feed": "f365",
   "source": "Football365",
@@ -16962,108 +17055,6 @@
   "nativeLang": null,
   "arOwnSport": true,
   "kind": null,
-  "status": null
- },
- {
-  "id": "sofoot-fr-usg8h7s8R3-iUyDN",
-  "feed": "sofoot-fr",
-  "source": "So Foot",
-  "weight": 3,
-  "title": "Liverpool : De retour comme titulaire, Bradley Barcola est sorti blessé à Villa",
-  "link": "https://www.sofoot.com/breves/liverpool-de-retour-comme-titulaire-bradley-barcola-est-sorti-blesse-a-villa",
-  "desc": "",
-  "date": "2026-12-30T22:36:21.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-KPMhrilmZgyJsI0y",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Brentford breeze by ten-man Coventry to continue European charge",
-  "link": "https://www.standard.co.uk/sport/football/brentford-coventry-result-thiago-carvalho-b1310717.html",
-  "desc": "Frank Lampard’s men will be in the drop zone on January 1 as Keith Andrews’ push for Europe",
-  "date": "2026-12-30T22:35:38.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Brentford s'impose facilement face à Coventry réduit à dix pour poursuivre sa course vers l'Europe"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "bbc-Xd7faF1-uwSfels_",
-  "feed": "bbc",
-  "source": "BBC Sport",
-  "weight": 5,
-  "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-  "desc": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
-  "date": "2026-12-30T22:33:08.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Brooks aide Bournemouth à battre Crystal Palace et à mettre fin à sa série de matchs sans victoire"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-oMaNbUOEl-560k32",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Crystal Palace relegation fears grow as Bournemouth snatch late victory",
-  "link": "https://www.standard.co.uk/sport/football/crystal-palace-bournemouth-premier-league-b1310705.html",
-  "desc": "Eagles back in bottom three after latest defeat",
-  "date": "2026-12-30T22:32:39.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "Les craintes de relégation de Crystal Palace s'accentuent alors que Bournemouth arrache une victoire tardive"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-YXktzNnS1ortTlqc",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Former Arsenal star Aaron Ramsey named in New Year’s Honours",
-  "link": "https://www.standard.co.uk/sport/football/sport-new-years-honours-2027-b1310630.html",
-  "desc": "Aaron Ramsey is included, along with the likes of Lando Norris and Jonny Bairstow",
-  "date": "2026-12-30T22:30:09.000Z",
-  "tr": {
-   "ar": null,
-   "fr": "L'ancienne star d'Arsenal, Aaron Ramsey, figure parmi les récipiendaires des distinctions du Nouvel An"
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
   "status": null
  },
  {
