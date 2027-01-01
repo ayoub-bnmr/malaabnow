@@ -110,10 +110,18 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-1bPMiiKlQsE55WRH",
-  "title": "Rúben Rodrigues e Larrazabal dão triunfo ao Bolton no Championship",
-  "source": "Maisfutebol",
-  "date": "2027-01-01T20:45:00.000Z",
+  "id": "sofoot-fr-MR8OIgXGG-h8j4OU",
+  "title": "Liga : Lamine Yamal de retour pour le derby entre le FC Barcelone et l’Espanyol",
+  "source": "So Foot",
+  "date": "2027-01-01T20:55:43.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-o8jLnej5LGDg12yy",
+  "title": "\"Il n’a pas quatre niveaux au-dessus de tout le monde?\": Abdelli, Gouiri, Aguerd, De Lange... Benatia revendique l'effectif de l'OM qui tourne bien",
+  "source": "RMC Sport",
+  "date": "2027-01-01T20:52:28.000Z",
   "images": {},
   "pin": false
  },
@@ -121,7 +129,23 @@
   "id": "guardian-Ff291FsxyX6JLUld",
   "title": "Leeds United v Everton: Premier League – live",
   "source": "The Guardian",
-  "date": "2027-01-01T20:39:46.000Z",
+  "date": "2027-01-01T20:51:53.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-1bPMiiKlQsE55WRH",
+  "title": "VÍDEO: Rúben Rodrigues e Larrazabal marcam no triunfo do Bolton no Championship",
+  "source": "Maisfutebol",
+  "date": "2027-01-01T20:45:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "standard-XHD8Nb_6ifyn0NP2",
+  "title": "Manchester United star ‘in transfer U-turn’ amid Mauricio Pochettino demand",
+  "source": "The Standard",
+  "date": "2027-01-01T20:42:07.000Z",
   "images": {},
   "pin": false
  },
@@ -679,7 +703,7 @@
  },
  {
   "id": "sky-I_4lZr1_4HaFbK8Q",
-  "title": "Leeds rampant against Everton as Longstaff doubles lead with beauty LIVE!",
+  "title": "Leeds 3-0 up at half-time AGAIN vs sorry Everton LIVE!",
   "source": "Sky Sports",
   "date": "2027-01-01T18:28:00.000Z",
   "images": {},
@@ -7282,30 +7306,6 @@
   "title": "Laporta: \"Ojalá el 2027 sea un año en el que el Barça gane, como mínimo, LaLiga y la Champions League\"",
   "source": "Marca",
   "date": "2026-12-31T09:17:23.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-fA6hZg6zUYSjBulQ",
-  "title": "Raphinha meilleur buteur de 2026, Mbappé sur le podium, 2 autres Français dans le Top 10",
-  "source": "RMC Sport",
-  "date": "2026-12-31T09:16:31.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "ennahar-sport-MzedUlyLe8xKbmOn",
-  "title": "طبيب وفاق سطيف يكشف الوضع الصحي للاعبين المصابين",
-  "source": "النهار",
-  "date": "2026-12-31T09:14:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-MDhG6dIU-Ck-GVvM",
-  "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-  "source": "Sky Sports",
-  "date": "2026-12-31T09:10:00.000Z",
   "images": {},
   "pin": false
  },
