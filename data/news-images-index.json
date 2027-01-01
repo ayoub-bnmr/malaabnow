@@ -118,6 +118,46 @@
   "pin": false
  },
  {
+  "id": "md-es-k0VZF3miVAs7Nlf1",
+  "title": "Van de Ven, en el radar del Barça",
+  "source": "Mundo Deportivo",
+  "date": "2027-01-01T22:00:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-zFglP71soaVDVNzK",
+  "title": "Premier League : Leeds repasse devant Liverpool en battant Everton",
+  "source": "So Foot",
+  "date": "2027-01-01T21:58:19.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-EWBeR1s5aYY7JC2q",
+  "title": "El Leeds continúa de fiesta",
+  "source": "Marca",
+  "date": "2027-01-01T21:55:35.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "guardian-Ff291FsxyX6JLUld",
+  "title": "Leeds United 3-1 Everton: Premier League – live",
+  "source": "The Guardian",
+  "date": "2027-01-01T21:53:47.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "rmc-fr-sMirw8Lp1J-W-1hB",
+  "title": "Un but contre son camp complètement gag en Championship: le gardien de Lincoln City offre un troisième but improbable à Norwich",
+  "source": "RMC Sport",
+  "date": "2027-01-01T21:50:54.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "maisfutebol-pt-hkZD-yMZ-r5kfZOL",
   "title": "Futsal: Arthur junta-se a Diogo Santos na corrida a melhor do Mundo",
   "source": "Maisfutebol",
@@ -126,18 +166,18 @@
   "pin": false
  },
  {
-  "id": "rmc-fr-cN4vtBeKZaiVW8tZ",
-  "title": "Mercato Football : Fernandes, Evra, Suarez... le top 5 des transferts hivernaux",
-  "source": "RMC Sport",
-  "date": "2027-01-01T21:41:22.000Z",
+  "id": "sky-arabic-sport-zSWx3HnM-HeNiGBo",
+  "title": "بالفيديو.. مباراة تتحول إلى \"نزال مصارعة\" ليلة رأس السنة",
+  "source": "سكاي نيوز عربية",
+  "date": "2027-01-01T21:44:58.000Z",
   "images": {},
   "pin": false
  },
  {
-  "id": "guardian-Ff291FsxyX6JLUld",
-  "title": "Leeds United v Everton: Premier League – live",
-  "source": "The Guardian",
-  "date": "2027-01-01T21:38:25.000Z",
+  "id": "rmc-fr-cN4vtBeKZaiVW8tZ",
+  "title": "Mercato Football : Fernandes, Evra, Suarez... le top 5 des transferts hivernaux",
+  "source": "RMC Sport",
+  "date": "2027-01-01T21:41:22.000Z",
   "images": {},
   "pin": false
  },
@@ -879,7 +919,7 @@
  },
  {
   "id": "sky-I_4lZr1_4HaFbK8Q",
-  "title": "Sorry Everton pull one back at Leeds LIVE!",
+  "title": "Leeds up to fourth after sweeping Everton aside LIVE!",
   "source": "Sky Sports",
   "date": "2027-01-01T18:28:00.000Z",
   "images": {},
@@ -7270,46 +7310,6 @@
   "pin": false
  },
  {
-  "id": "maisfutebol-pt-kZHGUDlYMBOBg8Qq",
-  "title": "\"Passar um jogo no banco em traquinas é um crime!\" Em Aveiro, há diretores pedagógicos a combatê-lo",
-  "source": "Maisfutebol",
-  "date": "2026-12-31T09:40:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-tJoLvSv8eGbJIQ0-",
-  "title": "Oxford appoint Appleton as interim head coach",
-  "source": "BBC Sport",
-  "date": "2026-12-31T09:37:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-e8uVA1ZbkezNs_w_",
-  "title": "Flick acorta la distancia entre el filial y el primer equipo",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-31T09:36:32.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-3sMNEaatkjf3lbbM",
-  "title": "La viuda de Diógenes rompe su silencio acusando al capitán: \"Arrancó la lancha y no regresó\"",
-  "source": "Marca",
-  "date": "2026-12-31T09:36:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-3M4zCzR7dZKXCNzi",
-  "title": "La nueva normativa FIFA incluye sanciones para clubes que induzcan a incumplir contratos",
-  "source": "Marca",
-  "date": "2026-12-31T09:33:08.000Z",
-  "images": {},
-  "pin": false
- },
- {
   "id": "bbc-tennis-KZoVWsNc-DDH2n7z",
   "title": "Meet the 14-year-old, trailblazing tennis player",
   "source": "BBC Sport",
@@ -9727,7 +9727,7 @@
  },
  {
   "id": "sky-arabic-sport-zSWx3HnM-HeNiGBo",
-  "title": "بالفيديو.. مباراة تتحول إلى \"نزال مصارعة\" ليلة رأس السنة",
+  "title": "فيديو.. مباراة تتحول إلى \"نزال مصارعة\" ليلة رأس السنة",
   "source": "سكاي نيوز عربية",
   "date": "2027-01-01T21:44:58.000Z",
   "images": {},
