@@ -346,7 +346,9 @@
    "ar": "أرسنال ينافس تشيلسي على التعاقد مع سكوت - شائعات الجمعة",
    "fr": "Arsenal va rivaliser avec Chelsea pour Scott - Les rumeurs du vendredi"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Arsenal va rivaliser avec Chelsea pour Alex Scott, le RB Leipzig augmente son prix demandé pour Antonio Nusa et le Bayern Munich informe officiellement Liverpool de son intérêt pour Rio Ngumoha, et plus encore."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -418,7 +420,7 @@
   "desc": "Andoni Iraola will hope to begin 2027 with key Reds stars back in action",
   "date": "2026-12-31T20:09:57.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ليفربول يحصل على دفعة قوية بسبب إصابة برادلي باركولا مع تلميح فيرجيل فان ديك بعودته الجديدة",
    "fr": "Liverpool reçoit une bonne nouvelle concernant la blessure de Bradley Barcola, alors que Virgil van Dijk laisse entendre qu'il pourrait bientôt revenir"
   },
   "trDesc": {},
@@ -442,7 +444,9 @@
    "ar": null,
    "fr": "Everton va entamer des discussions avec l’attaquant de l’Espanyol, Fernandez"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'Espanyol a autorisé Everton à discuter avec l'attaquant Roberto Fernández d'un transfert en janvier."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -499,7 +503,9 @@
    "ar": null,
    "fr": "Stacey, pionnier du football noir, décède à l'âge de 82 ans"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Steve Stacey est devenu le premier footballeur d'origine afro-américaine à jouer dans le championnat anglais de football lorsqu'il a fait son apparition sous les couleurs de Wrexham en 1966."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -1106,7 +1112,7 @@
   "date": "2026-12-31T17:44:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de l'Euro : « Endrick du Real se blesse, mettant fin aux espoirs d'un transfert en janvier »"
   },
   "trDesc": {},
   "sport": null,
@@ -1127,7 +1133,7 @@
   "date": "2026-12-31T17:43:10.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "JJ Gabriel conclut son transfert au Real Madrid, Manchester United obtenant une indemnité de transfert et une clause de revente"
   },
   "trDesc": {},
   "sport": null,
@@ -1256,7 +1262,7 @@
   "date": "2026-12-31T17:33:46.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "JJ Gabriel : Manchester United va percevoir une indemnité de transfert « conséquente » grâce à l'accord conclu avec le Real Madrid"
   },
   "trDesc": {},
   "sport": null,
@@ -1385,7 +1391,7 @@
   "date": "2026-12-31T17:18:00.000Z",
   "tr": {
    "ar": null,
-   "fr": "Dernières nouvelles de Manchester United : Mainoo figure parmi les meilleurs milieux de terrain du monde – Pochettino"
+   "fr": "Dernières nouvelles de Manchester United : « D'excellentes relations » ont contribué à conclure le transfert de JJ Gabriel au Real"
   },
   "trDesc": {},
   "sport": null,
