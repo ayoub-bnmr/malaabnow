@@ -1,5 +1,26 @@
 [
  {
+  "id": "f365-TeSQhW4oKiIYbB0N",
+  "feed": "f365",
+  "source": "Football365",
+  "weight": 3,
+  "title": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
+  "link": "https://www.football365.com/news/jeremie-frimpong-borussia-dortmund-liverpool-january-transfer-latest",
+  "desc": "Liverpool have made up their mind on selling Jeremie Frimpong to Borussia Dortmund in the January transfer window.",
+  "date": "2027-01-01T07:52:45.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
   "id": "rmc-fr-FKux2Z82s-fKNVHE",
   "feed": "rmc-fr",
   "source": "RMC Sport",
@@ -17047,27 +17068,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "football-italia-FKH5fJdGISbs61p8",
-  "feed": "football-italia",
-  "source": "Football Italia",
-  "weight": 2,
-  "title": "Palmeiras want Napoli’s David Neres to replace former Lazio and West Ham winger",
-  "link": "https://football-italia.net/palmeiras-want-napolis-david-neres-anderson/",
-  "desc": "Palmeiras have turned to Napoli’s David Neres as they prepare for the possible departure of...",
-  "date": "2026-12-30T16:40:09.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
