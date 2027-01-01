@@ -1,5 +1,44 @@
 [
  {
+  "id": "standard-0MDInUA0PAtN2cq4",
+  "feed": "standard",
+  "source": "The Standard",
+  "weight": 3,
+  "title": "Alvaro Arbeloa issues Fulham relegation verdict ahead of six-pointer: ‘I believe’",
+  "link": "https://www.standard.co.uk/sport/football/arbeloa-fulham-sack-decision-relegation-verdict-b1310859.html",
+  "desc": "Spaniard believes he saw signs of progress in defeat by Arsenal last time out",
+  "date": "2027-01-01T14:15:24.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "transfer",
+  "status": null
+ },
+ {
+  "id": "almountakhab-FwdE1dtlD8nxUhll",
+  "feed": "almountakhab",
+  "source": "المنتخب",
+  "weight": 4,
+  "title": "مدرب مغربي وازن على أعتاب العارضة التقنية للجيش الملكي",
+  "link": "https://www.almountakhab.com/node/16234712",
+  "desc": "تتجه إدارة نادي الجيش الملكي نحو التعاقد مع مدرب مغربي وازن، لقيادة العارضة التقنية للفريق خلال المرحلة المقبلة، خلفاً للمدرب البرتغالي بيدرو غونسالفيس، الذي غادر أسوار القلعة العسكرية بعد فسخ عقده بالتراضي.",
+  "date": "2027-01-01T14:10:21.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": true,
+  "nativeLang": null,
+  "arOwnSport": true,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "f365-phsftQligF7S4PXd",
   "feed": "f365",
   "source": "Football365",
@@ -17066,45 +17105,6 @@
   "link": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
   "desc": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
   "date": "2026-12-30T21:35:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "rmc-fr-KUZqFIuWE_veJkDw",
-  "feed": "rmc-fr",
-  "source": "RMC Sport",
-  "weight": 3,
-  "title": "Manchester United-Sunderland: une belle opération au classement et une grande première cette saison pour les Red Devils",
-  "link": "https://rmcsport.bfmtv.com/football/premier-league/direct-manchester-united-sunderland-suivez-le-match-de-la-18e-journee-de-premier-league-en-live_LS-202612300461.html",
-  "desc": "Relancé par sa victoire contre Nottingham Forest, dimanche (2-0), Manchester United a enchaîné avec un deuxième succès consécutif ce mercredi face à Sunderland (2-0). C'est la première fois de la saison que les Red Devils enchaînent deux victoires de suite.",
-  "date": "2026-12-30T21:34:13.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "standard-ncdygameE3NUgHGQ",
-  "feed": "standard",
-  "source": "The Standard",
-  "weight": 3,
-  "title": "Fulham vs Arsenal LIVE: Premier League result, latest updates and fan reaction",
-  "link": "https://www.standard.co.uk/sport/football/fulham-vs-arsenal-fc-live-stream-latest-score-updates-result-premier-league-2026-b1310676.html",
-  "desc": "Patchy Gunners secure first away win in five games across all competitions",
-  "date": "2026-12-30T21:34:04.000Z",
   "tr": {
    "ar": null,
    "fr": null
