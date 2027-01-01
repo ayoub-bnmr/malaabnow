@@ -228,7 +228,9 @@
    "ar": "تم تعيين توني بوبوفيتش مدربًا رئيسيًا لنادي كوري جنوبي بعد خروج السوكيروس",
    "fr": "Tony Popovic nommé entraîneur principal d'un club sud-coréen après son départ des Socceroos"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Popovic est le premier entraîneur étranger à prendre la tête de l'Ulsan HD FC</p></li><li><p>Il a annoncé son départ après le report de la Coupe d'Asie</p></li></ul><p>L'ancien entraîneur des Socceroos, Tony Popovic, a été nommé entraîneur principal ⁠du club sud-coréen Ulsan HD, moins d'une semaine après avoir confirmé son départ de l'équipe nationale.</p><p>Popovic a mené les Australiens jusqu'aux ⁠phases éliminatoires"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -300,7 +302,7 @@
   "desc": "<ul><li><p>Blues given permission to talk to Spain striker</p></li><li><p>Everton hope to have new owners for 2027-28 season</p></li></ul><p>Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs.</p><p>However, the clause incre",
   "date": "2026-12-31T21:00:19.000Z",
   "tr": {
-   "ar": null,
+   "ar": "قدم إيفرتون عرضًا بقيمة 29 مليون جنيه إسترليني لتفعيل بند شراء روبرتو فرنانديز من إسبانيول",
    "fr": "Everton propose 29 millions de livres sterling pour activer la clause de rachat de Roberto Fernández à l'Espanyol"
   },
   "trDesc": {},
@@ -610,7 +612,7 @@
   "date": "2026-12-31T19:07:30.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Les footballeurs qui pourraient changer de club en janvier"
   },
   "trDesc": {},
   "sport": null,
@@ -667,7 +669,7 @@
   "date": "2026-12-31T19:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le Como exclut la vente de Ramón à Arsenal ou à Chelsea, tandis que le Real Madrid attend"
   },
   "trDesc": {},
   "sport": null,
@@ -706,7 +708,7 @@
   "date": "2026-12-31T18:45:14.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Liverpool prend une décision concernant la vente de Rio Ngumoha au Bayern Munich en janvier, alors qu'il est affirmé qu'un « accord est conclu »"
   },
   "trDesc": {},
   "sport": null,
@@ -817,7 +819,7 @@
   "date": "2026-12-31T18:33:08.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Tottenham obtient un nouvel examen de la décision controversée qui a mis Roberto De Zerbi dans une colère noire"
   },
   "trDesc": {},
   "sport": null,
