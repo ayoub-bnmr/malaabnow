@@ -110,10 +110,50 @@
   "pin": false
  },
  {
+  "id": "marca-es-lE7-tWPgvyXY7yiL",
+  "title": "La reacción de Cristiano al ser sustituido cuando Al-Nassr perdía ante su máximo rival",
+  "source": "Marca",
+  "date": "2027-01-01T19:14:01.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "bbc-vUKdCU0g24YcEhrM",
+  "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+  "source": "BBC Sport",
+  "date": "2027-01-01T19:08:26.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sofoot-fr-3CXIg6vNKl6JnW87",
+  "title": "Arabie saoudite : Michy Batshuayi en feu pour lancer l’année 2027, Cristiano Ronaldo et Al-Nassr battus par Al-Hilal",
+  "source": "So Foot",
+  "date": "2027-01-01T19:08:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-VBxz5LIG8ALZMyoz",
+  "title": "OFICIAL: E. Amadora e Estugarda antecipam fim do empréstimo de Jeremy Arévalo",
+  "source": "Maisfutebol",
+  "date": "2027-01-01T19:05:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "football-italia-7167faxnaWpWMD03",
   "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
   "source": "Football Italia",
   "date": "2027-01-01T19:00:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "corrieresport-it-2iJmTsC3AulDsJLk",
+  "title": "Simone Inzaghi torna in panchina e batte Cristiano Ronaldo: l'Al Hilal vince la sfida scudetto",
+  "source": "Corriere dello Sport",
+  "date": "2027-01-01T18:59:19.000Z",
   "images": {},
   "pin": false
  },
@@ -234,6 +274,14 @@
   "title": "Transfer Centre LIVE! 'AC Milan and Man Utd begin Amad talks'",
   "source": "Sky Sports",
   "date": "2027-01-01T18:30:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "sport1-de-jBorQt3gWrfbHFki",
+  "title": "Medien: Selke vor Winter-Wechsel zu Union",
+  "source": "SPORT1",
+  "date": "2027-01-01T18:28:53.000Z",
   "images": {},
   "pin": false
  },
@@ -538,14 +586,6 @@
   "title": "DIRECT. Mercato: Cherki n'a pas demandé à quitter Manchester City cet hiver",
   "source": "RMC Sport",
   "date": "2027-01-01T17:31:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-vUKdCU0g24YcEhrM",
-  "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-  "source": "BBC Sport",
-  "date": "2027-01-01T17:25:08.000Z",
   "images": {},
   "pin": false
  },
@@ -2247,7 +2287,7 @@
  },
  {
   "id": "sky-PROpCF89ew7Yotx2",
-  "title": "Burnley come from two down to lead Sheffield United LIVE!",
+  "title": "Burnley come from two down to now lead Sheffield United LIVE!",
   "source": "Sky Sports",
   "date": "2027-01-01T12:00:00.000Z",
   "images": {},
@@ -7266,46 +7306,6 @@
   "title": "Chelsea sign superstar midfielder and more 2027 predictions",
   "source": "The Standard",
   "date": "2026-12-31T07:30:05.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es--SADekV13BITBnmN",
-  "title": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
-  "source": "Marca",
-  "date": "2026-12-31T07:30:05.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-X_gMVqEhgfR-wo8e",
-  "title": "2026, el año de la resurrección de Bellingham",
-  "source": "Marca",
-  "date": "2026-12-31T07:29:21.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "marca-es-kluNJw-uG9isuiSM",
-  "title": "Trent cambia de oficio",
-  "source": "Marca",
-  "date": "2026-12-31T07:28:31.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "md-es-wTGwD7dsPL09hWTf",
-  "title": "Estremecedor relato de la mujer de Diógenes: \"No saltamos, nos arrojaron al mar\"",
-  "source": "Mundo Deportivo",
-  "date": "2026-12-31T07:26:54.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "corrieresport-it-qnlEYgKjVB_j5bHb",
-  "title": "Mastantuono e la bellissima suggestione Napoli: tutto dipende da un’altra cessione. Ma prima Esposito o Varela",
-  "source": "Corriere dello Sport",
-  "date": "2026-12-31T07:10:07.000Z",
   "images": {},
   "pin": false
  },
