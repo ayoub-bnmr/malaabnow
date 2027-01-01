@@ -12168,8 +12168,16 @@
   "817": {
    "name": "Al Nassr",
    "league": "ksa.1",
-   "fetchedAt": "2026-12-28T00:30:09.936Z",
+   "fetchedAt": "2027-01-01T18:44:55.390Z",
    "matches": [
+    {
+     "date": "2027-01-01T16:30Z",
+     "opponent": "Al Hilal",
+     "home": true,
+     "gf": 0,
+     "ga": 1,
+     "competition": ""
+    },
     {
      "date": "2026-12-16T16:00Z",
      "opponent": "Al Fayha",
@@ -12358,8 +12366,16 @@
   "929": {
    "name": "Al Hilal",
    "league": "ksa.1",
-   "fetchedAt": "2026-12-21T17:17:34.896Z",
+   "fetchedAt": "2027-01-01T18:44:54.952Z",
    "matches": [
+    {
+     "date": "2027-01-01T16:30Z",
+     "opponent": "Al Nassr",
+     "home": false,
+     "gf": 1,
+     "ga": 0,
+     "competition": ""
+    },
     {
      "date": "2026-12-21T14:45Z",
      "opponent": "Al Riyadh",
@@ -24551,5 +24567,5 @@
    ]
   }
  },
- "updatedAt": "2027-01-01T18:34:25.882Z"
+ "updatedAt": "2027-01-01T18:44:55.741Z"
 }
