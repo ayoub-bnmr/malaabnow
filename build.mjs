@@ -38,6 +38,13 @@ const ASSET_V = (() => {
 })();
 const P = (p) => `${BASE}${p.startsWith('/') ? p : `/${p}`}`;                       // '' on a domain, '/kooranow' on a project page
 const SITE = process.env.SITE_ORIGIN || 'https://kooranow.surge.sh';   // origin only; BASE is part of every path
+// The address Google is meant to index. The site is published twice: the canonical
+// copy on Cloudflare Pages (a domain Googlebot can read sitemaps from) and the
+// github.io copy that stays up as a backup. CANONICAL_ORIGIN is set for the backup
+// build so its canonicals and hreflang links point at the canonical copy, and every
+// path loses BASE on the way (the Pages build is rooted at the domain).
+const CANON = process.env.CANONICAL_ORIGIN || SITE;
+const canonOf = (p) => CANON + String(p).split(BASE || '\u0000').join('');
 const BRAND = process.env.BRAND || 'MalaabNow';
 // Checkout stays off until the exact PayPal destination is configured.
 let COURSE_CFG = { checkout: { enabled: false, paypal: '' }, marketplaces: [], pricesChecked: '' };
@@ -229,8 +236,8 @@ function write(rel, html, lm) {
 function alternates(relPathFor, codes) {
   const list = codes ? LANGS.filter((L) => codes.includes(L.code)) : LANGS;
   const def = !codes || codes.includes(DEFAULT_LANG) ? DEFAULT_LANG : list[0].code;
-  return list.map((L) => `<link rel="alternate" hreflang="${L.code}" href="${SITE}${relPathFor(L.code)}">`).join('\n') +
-    `\n<link rel="alternate" hreflang="x-default" href="${SITE}${relPathFor(def)}">`;
+  return list.map((L) => `<link rel="alternate" hreflang="${L.code}" href="${canonOf(relPathFor(L.code))}">`).join('\n') +
+    `\n<link rel="alternate" hreflang="x-default" href="${canonOf(relPathFor(def))}">`;
 }
 
 // AdSense is switched on by an environment variable, not by a code edit: set
@@ -266,13 +273,13 @@ function layout({ lang, title, desc, canonical, altFor, altCodes, body, jsonld =
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE}${canonical}">
+<link rel="canonical" href="${canonOf(canonical)}">
 ${altFor ? alternates(altFor, altCodes) : ''}
 <meta property="og:site_name" content="${BRAND}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${SITE}${canonical}">
+<meta property="og:url" content="${canonOf(canonical)}">
 <meta property="og:locale" content="${L.locale}">
 <meta property="og:image" content="${SITE}${BASE}${ogImage}">
 <meta property="og:image:width" content="1200">
@@ -2690,7 +2697,7 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
     let html = fs.readFileSync(src, 'utf8');
     html = html
       .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${SITE}${canonicalPath}">`)
-      .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${SITE}${canonicalPath}">`)
+      .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${canonOf(canonicalPath)}">`)
       .replace('</head>', `${head}</head>`);
     write(suffix ? `${suffix}/index.html` : 'index.html', html);
   }
@@ -2724,7 +2731,7 @@ ${newsFor(lang, news).slice(0, 25).map((n) => `<item><title>${esc(n.titleTr || n
   // is the pre-rename address. GitHub Pages cannot answer with a 301 for a path that
   // has no file, so the 404 page itself puts the visitor (and Google's renderer) on
   // the page that path names today instead of leaving them on a dead end.
-  const legacyHop = `<script>(function(){try{var p=location.pathname||'',b=${JSON.stringify(BASE || '')};var m=p.match(/\\/kooranow(\\/.*)?$/i);if(!m)return;var rest=(m[1]||'/').replace(/\\/{2,}/g,'/');if(rest.charAt(0)!=='/')rest='/'+rest;var t=b+rest;if(t.slice(-1)!=='/')t+='/';if(t!==p)location.replace(t);}catch(e){}})();</script>`;
+  const legacyHop = `<script>(function(){try{var p=location.pathname||'',b=${JSON.stringify(BASE || '')};if(b&&(p===b||p===b+'/index.html')){location.replace(b+'/');return;}var m=p.match(/\\/kooranow(\\/.*)?$/i);if(!m)return;var rest=(m[1]||'/').replace(/\\/{2,}/g,'/');if(rest.charAt(0)!=='/')rest='/'+rest;var t=b+rest;if(t.slice(-1)!=='/')t+='/';if(t!==p)location.replace(t);}catch(e){}})();</script>`;
   write('404.html', layout({
     lang: 'ar',
     title: `404 · ${BRAND}`,
@@ -2925,7 +2932,7 @@ main().catch((e) => { console.error(e); process.exit(1); });
   let html = fs.readFileSync(src, 'utf8');
   html = html
     .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${SITE}${P('/en/links/')}">`)
-    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${SITE}${P('/en/links/')}">`)
+    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${canonOf(P('/en/links/'))}">`)
     .replace('</head>', `<meta name="robots" content="noindex,follow"><script>${GEO_ENHANCE('en', 'links/')}</script></head>`);
   fs.mkdirSync(path.join(DIST, 'links'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'links/index.html'), html);

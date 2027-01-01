@@ -39,6 +39,10 @@ jobs:
         env:
           BASE_PATH: /malaabnow
           SITE_ORIGIN: https://ayoub-bnmr.github.io
+          # Google cannot fetch a sitemap from *.github.io, so the canonical copy of
+          # this site lives on Cloudflare Pages. This build keeps github.io live as a
+          # backup and points every canonical and hreflang link at pages.dev.
+          CANONICAL_ORIGIN: https://malaabnow.pages.dev
           BRAND: MalaabNow
         run: |
           set -e
@@ -170,6 +174,37 @@ jobs:
             fi
             echo "push to main failed (attempt $i), retrying"; sleep $((i*10))
             [ "$i" = "3" ] && { echo "push to main failed three times"; exit 1; }
+          done
+      # Cloudflare Pages is the address Google is meant to index: github.io's edge
+      # refuses Googlebot's sitemap fetches, while pages.dev answers them. The free
+      # plan allows 500 builds a month and this clock runs every ten minutes, so the
+      # mirror is published about every two hours and github.io keeps its rhythm.
+      - name: publish the Pages mirror
+        working-directory: src
+        continue-on-error: true
+        run: |
+          set -e
+          cd dist
+          REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git remote add mirror "$REMOTE" || true
+          AGE=999999
+          if git fetch -q --depth=1 mirror pages 2>/dev/null; then
+            AGE=$(( $(date -u +%s) - $(git log -1 --format=%ct FETCH_HEAD 2>/dev/null || echo 0) ))
+          fi
+          echo "pages mirror last published ${AGE}s ago"
+          if [ "$AGE" -lt 6600 ]; then echo "mirror: not this run"; exit 0; fi
+          cd "$GITHUB_WORKSPACE/src"
+          node tools/pages-mirror.mjs
+          cd dist-pages
+          git init -q
+          git config user.email "ayoubbnmrtech@gmail.com"
+          git config user.name "Ayoub Bnmr"
+          git add -A
+          git commit -qm "MalaabNow pages.dev $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git push --force "$REMOTE" HEAD:pages; then echo "mirror pushed"; break; fi
+            echo "mirror push failed (attempt $i), retrying"; sleep $((i*10))
+            [ "$i" = "3" ] && { echo "mirror push failed three times"; exit 1; }
           done
       # IndexNow tells Bing, Yandex, Naver and Seznam about the pages this build added,
       # within minutes instead of whenever they next crawl. Only URLs not submitted
