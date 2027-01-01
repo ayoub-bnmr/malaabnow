@@ -385,6 +385,27 @@
   "status": null
  },
  {
+  "id": "bbc-cricket-3JrMvQoI5Hff2_6u",
+  "feed": "bbc-cricket",
+  "source": "BBC Sport",
+  "weight": 4,
+  "title": "Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+  "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
+  "desc": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
+  "date": "2027-01-01T00:00:00.000Z",
+  "tr": {
+   "ar": null,
+   "fr": null
+  },
+  "trDesc": {},
+  "sport": "cricket",
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": null,
+  "status": null
+ },
+ {
   "id": "hespress-sport-z0LA5Sr4YcwCWL31",
   "feed": "hespress-sport",
   "source": "هسبريس",
@@ -2019,7 +2040,7 @@
   "feed": "sky-transfers",
   "source": "Sky Sports",
   "weight": 3,
-  "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+  "title": "Transfer Centre LIVE! English window is now open",
   "link": "https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
   "desc": "",
   "date": "2026-12-31T17:00:00.000Z",
@@ -17047,24 +17068,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "fr",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "maisfutebol-pt-a6RsPcNSqRZ8Xjfz",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "Sporting não vence um jogo grande na Liga desde a estreia de Rui Borges",
-  "link": "https://maisfutebol.iol.pt/liga/analise/sporting-nao-vence-um-jogo-grande-na-liga-desde-a-estreia-de-rui-borges",
-  "desc": "<img src=\"https://img.iol.pt/image/id/6771bf6fd34ea1acf272504a/250\"/> Leões estão numa série de oito jogos sem ganhar aos principais rivais. Ainda assim, ficam distantes do pior registo do clube neste sentido",
-  "date": "2026-12-30T16:34:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
   "status": null

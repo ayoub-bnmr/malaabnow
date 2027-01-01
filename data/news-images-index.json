@@ -270,6 +270,14 @@
   "pin": false
  },
  {
+  "id": "bbc-cricket-3JrMvQoI5Hff2_6u",
+  "title": "Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+  "source": "BBC Sport",
+  "date": "2027-01-01T00:00:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "hespress-sport-z0LA5Sr4YcwCWL31",
   "title": "الزابيري يصاب في تدريب \"سانتاندير\"",
   "source": "هسبريس",
@@ -951,7 +959,7 @@
  },
  {
   "id": "sky-transfers-s9J-YJynFOvZ_Xbx",
-  "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+  "title": "Transfer Centre LIVE! English window is now open",
   "source": "Sky Sports",
   "date": "2026-12-31T17:00:00.000Z",
   "images": {},
@@ -7298,14 +7306,6 @@
   "title": "Le derby Nîmes-Montpellier en 16es de finale de la Coupe de France se jouera sans supporters visiteurs à cause d’un arrêté préfectoral",
   "source": "So Foot",
   "date": "2026-12-30T16:34:32.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "maisfutebol-pt-a6RsPcNSqRZ8Xjfz",
-  "title": "Sporting não vence um jogo grande na Liga desde a estreia de Rui Borges",
-  "source": "Maisfutebol",
-  "date": "2026-12-30T16:34:00.000Z",
   "images": {},
   "pin": false
  },
