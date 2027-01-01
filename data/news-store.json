@@ -305,7 +305,9 @@
    "ar": "قدم إيفرتون عرضًا بقيمة 29 مليون جنيه إسترليني لتفعيل بند شراء روبرتو فرنانديز من إسبانيول",
    "fr": "Everton propose 29 millions de livres sterling pour activer la clause de rachat de Roberto Fernández à l'Espanyol"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Les Blues ont été autorisés à discuter avec l'attaquant espagnol</p></li><li><p>Everton espère avoir de nouveaux propriétaires pour la saison&nbsp;2027-2028</p></li></ul><p>Everton a été autorisé à s'entretenir avec Roberto Fernández, l'attaquant de l'Espanyol, après avoir activé la clause de rachat de l'attaquant. Le joueur de 24&nbsp;ans a une clause libératoire de 35&nbsp;millions d'euros (29&nbsp;millions de livres sterling) qui ne s'applique qu'au FC Barcelone et aux clubs anglais.</p><p>Cependant, le montant de la clause augmente"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -341,7 +343,7 @@
   "desc": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
   "date": "2026-12-31T20:39:11.000Z",
   "tr": {
-   "ar": null,
+   "ar": "أرسنال ينافس تشيلسي على التعاقد مع سكوت - شائعات الجمعة",
    "fr": "Arsenal va rivaliser avec Chelsea pour Scott - Les rumeurs du vendredi"
   },
   "trDesc": {},
@@ -876,7 +878,7 @@
   "date": "2026-12-31T18:24:38.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Pronostic Leeds - Everton : Moyes peut contenir les hôtes en pleine forme lors du premier match de 2027"
   },
   "trDesc": {},
   "sport": null,
@@ -969,7 +971,7 @@
   "date": "2026-12-31T18:05:55.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "La cible de transfert de Manchester United « visite » Old Trafford avant l'ouverture du mercato de janvier"
   },
   "trDesc": {},
   "sport": null,
@@ -990,7 +992,7 @@
   "date": "2026-12-31T18:00:02.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Cinq grands transferts gratuits en Premier League, de Gullit à Okocha"
   },
   "trDesc": {},
   "sport": null,
@@ -1065,7 +1067,7 @@
   "date": "2026-12-31T17:48:36.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal accélère désormais le transfert « prioritaire » après le feu vert de Manchester United, cible de Liverpool"
   },
   "trDesc": {},
   "sport": null,
