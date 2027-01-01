@@ -110,6 +110,54 @@
   "pin": false
  },
  {
+  "id": "ansa-it-mOhZtALLB8iEP0dI",
+  "title": "Il Real Madrid prende il 16enne Gabriel. 'Realizzo un sogno'",
+  "source": "ANSA",
+  "date": "2027-01-01T16:36:31.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-kFmrrY33PKCCdHN-",
+  "title": "Serie A: Udinese-Atalanta in campo il 3 gennaio alle 15 DIRETTA",
+  "source": "ANSA",
+  "date": "2027-01-01T16:33:17.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-RP6E_vHOxX8bOSPy",
+  "title": "Kvaratskhelia, 'motivato a tornare piu' forte'",
+  "source": "ANSA",
+  "date": "2027-01-01T16:33:00.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "marca-es-FXQ28XnUE5u4Tpcb",
+  "title": "Alberola pitará el derbi catalán",
+  "source": "Marca",
+  "date": "2027-01-01T16:32:31.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "ansa-it-wUqc1z7ZMrztWW8s",
+  "title": "Calcio: Zanetti, \"mancanza continuità è stato brutto fantasma\"",
+  "source": "ANSA",
+  "date": "2027-01-01T16:31:17.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "md-es-_yfXOLvLNH7Ri9BM",
+  "title": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+  "source": "Mundo Deportivo",
+  "date": "2027-01-01T16:28:03.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
   "id": "marca-es-1AOoIo1R8_F1JNpv",
   "title": "Mamelodi confirma la muerte de Arthur Sales",
   "source": "Marca",
@@ -122,6 +170,14 @@
   "title": "Serie A: Cagliari-Genoa in campo il 2 gennaio alle 12.30 DIRETTA",
   "source": "ANSA",
   "date": "2027-01-01T16:27:11.000Z",
+  "images": {},
+  "pin": false
+ },
+ {
+  "id": "maisfutebol-pt-3s6TeLgjLzyU6hGd",
+  "title": "Arthur Sales, jogador de Miguel Cardoso, morre aos 24 anos",
+  "source": "Maisfutebol",
+  "date": "2027-01-01T16:26:00.000Z",
   "images": {},
   "pin": false
  },
@@ -166,10 +222,10 @@
   "pin": false
  },
  {
-  "id": "ansa-it-mOhZtALLB8iEP0dI",
-  "title": "Il Real Madrid prende il 16enne Gabriel, 'realizzo un sogno'",
-  "source": "ANSA",
-  "date": "2027-01-01T16:15:40.000Z",
+  "id": "md-es-XU29KKn-3twM2zHj",
+  "title": "Arbeloa, tras 10 jornadas sin ganar: \"En el fútbol todo puede cambiar\"",
+  "source": "Mundo Deportivo",
+  "date": "2027-01-01T16:13:37.000Z",
   "images": {},
   "pin": false
  },
@@ -7250,62 +7306,6 @@
   "title": "Arbeloa sem medo de ser despedido: \"Sou um lutador\"",
   "source": "Maisfutebol",
   "date": "2026-12-30T23:04:39.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sky-4xYuoZIc0f0sCoCI",
-  "title": "Hits and misses: Rashford emerges as Poch's main man",
-  "source": "Sky Sports",
-  "date": "2026-12-30T23:00:00.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "sofoot-fr-owq1DRn4E01hrDWS",
-  "title": "Premier League : Manchester United est le seul club à ne pas avoir encaissé de but depuis Noël",
-  "source": "So Foot",
-  "date": "2026-12-30T22:56:37.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "rmc-fr-zLW_JgYZ48bzknqx",
-  "title": "\"J’ai demandé, j’ai supplié\": rescapée du drame, la veuve de Diógenes accable le capitaine du bateau dans un témoignage poignant",
-  "source": "RMC Sport",
-  "date": "2026-12-30T22:54:10.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-HbT16utl24C18koD",
-  "title": "VAR is being ruined by the 'human' element - Lampard",
-  "source": "BBC Sport",
-  "date": "2026-12-30T22:54:06.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "almountakhab-Klg1Zy69iBUv7iR8",
-  "title": "ثاني هدف على التوالي لبكرا وي",
-  "source": "المنتخب",
-  "date": "2026-12-30T22:52:48.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "standard-vazjQbK3MNJBOp8d",
-  "title": "New Year looking bright for Chelsea as Xabi Alonso succeeds in two key missions",
-  "source": "The Standard",
-  "date": "2026-12-30T22:52:41.000Z",
-  "images": {},
-  "pin": false
- },
- {
-  "id": "bbc-tennis-hq285nWOHAB_v5T2",
-  "title": "Musetti beats Djokovic for £5.7m Six Kings win",
-  "source": "BBC Sport",
-  "date": "2026-12-30T22:49:42.000Z",
   "images": {},
   "pin": false
  },
