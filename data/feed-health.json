@@ -467,6 +467,7 @@
   "sky-arabic-sport": 10,
   "f24-arabic-sport": 21,
   "cnn-arabic-sport": 6,
+  "gdn-rugby": 20,
   "gdn-tennis": 20,
   "gdn-cricket": 20,
   "bbc-cricket": 20,
@@ -478,7 +479,6 @@
   "bbc-golf": 25,
   "gdn-golf": 20,
   "bbc-athletics": 24,
-  "gdn-rugby": 20,
   "bbc-f1": 24,
   "bbc-boxing": 22,
   "bbc-basketball": 18
