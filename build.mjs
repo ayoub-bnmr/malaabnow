@@ -2804,38 +2804,56 @@ ${newsUrls.map((u2) => `<url><loc>${u2.url}</loc><lastmod>${u2.date.slice(0, 10)
     console.log('news sitemap:', newsUrls.length, 'urls');
   }
 
-  // The submitted sitemap is one flat file of the pages we want in the index: the
-  // language hubs and every league page. It used to be an index over 32 match files
-  // carrying ~12,500 URLs, most of them near-identical match pages that were rebuilt
-  // every ten minutes; Search Console read none of them. The match files are still
-  // written below for crawlers that already know them, but nothing submits them.
-
-  // A small, stable sitemap for the pages that have to be found first. The full
-  // index is 25 files that are rewritten on every build (every 10 minutes), and
-  // Search Console has reported "Impossible de recuperer le sitemap" on it since
-  // 20 Dec while every one of those files answers 200 application/xml to a
-  // Googlebot request from outside. A short list in a single file is a fetch Google
-  // can finish, and its bytes change only when one of these pages changes, so a
-  // crawler that comes back gets a 304 instead of a new document.
+  // The submitted sitemap is a small index over three child files: the language hubs,
+  // the league pages, and the few special pages. Search Console has answered
+  // "Impossible de recuperer le sitemap" on the single flat file since 20 Dec while
+  // every byte of it serves 200 application/xml to a Googlebot request from outside,
+  // and a 48 KB document is the hardest thing for it to finish. A few KB per child,
+  // each one stable between builds, gives Google something it can fetch and keep.
   {
-    const corePaths = [];
+    const hubs = [];
+    const specials = [];
+    const leagueByLang = new Map();
     for (const L of LANGS) {
       const c = L.code;
-      corePaths.push(u.home(c), u.news(c), u.live(c), u.reels(c), u.about(c), u.privacy(c));
-      corePaths.push(`${BASE}/${c}/league/`);
-      for (const LG of LEAGUES) corePaths.push(u.league(c, LG.slug));
-      if (TEAM_LANGS.has(c)) corePaths.push(`${BASE}/${c}/teams/`);
-      if (pageExists(`/${c}/world-cup-2030/`)) corePaths.push(u.worldCup(c));
-      if (pageExists(`/${c}/afcon-2027/`)) corePaths.push(u.afcon(c));
+      hubs.push(u.home(c), u.news(c), u.live(c), u.reels(c), u.about(c), u.privacy(c));
+      const lp = [`${BASE}/${c}/league/`];
+      for (const LG of LEAGUES) lp.push(u.league(c, LG.slug));
+      leagueByLang.set(c, lp);
+      if (TEAM_LANGS.has(c)) specials.push(`${BASE}/${c}/teams/`);
+      if (pageExists(`/${c}/world-cup-2030/`)) specials.push(u.worldCup(c));
+      if (pageExists(`/${c}/afcon-2027/`)) specials.push(u.afcon(c));
     }
-    const core = [...new Set(corePaths)].filter((p) => pageExists(p.replace(BASE, '')));
-    const coreBody = `<?xml version="1.0" encoding="UTF-8"?>
+    const clean = (paths) => [...new Set(paths)].filter((p) => pageExists(p.replace(BASE, '')));
+    const day = now.toISOString().slice(0, 10);
+    const lastmodOf = (p) => LASTMOD.get(`${p.replace(/^\//, '')}index.html`) || day;
+    const bodyFor = (ps) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${core.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD.get(`${p.replace(/^\//, '')}index.html`) || now.toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
+${ps.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${lastmodOf(p)}</lastmod></url>`).join('\n')}
 </urlset>`;
-    write('sitemap.xml', coreBody);
-    write('sitemap-core.xml', coreBody);
-    console.log('sitemap: flat', core.length, 'urls (plus', chunks.length, 'match files not submitted)');
+    // One child per language for the league pages: 55 URLs, about 5 KB, so a fetch
+    // always finishes, and a crawler that returns sees the same set it left.
+    const parts = [['sitemap-pages.xml', clean(hubs)]];
+    for (const [c, lp] of leagueByLang) parts.push([`sitemap-league-${c}.xml`, clean(lp)]);
+    parts.push(['sitemap-extra.xml', clean(specials)]);
+    const kept = parts.filter(([, ps]) => ps.length);
+    const children = [];
+    let total = 0;
+    for (const [name, ps] of kept) {
+      const body = bodyFor(ps);
+      write(name, body);
+      if (name === 'sitemap-pages.xml') write('sitemap-core.xml', body);
+      const lm = ps.map(lastmodOf).sort().pop() || day;
+      children.push({ name, lastmod: lm, count: ps.length });
+      total += ps.length;
+      console.log('sitemap child:', name, ps.length, 'urls');
+    }
+    const indexBody = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${children.map((c) => `<sitemap><loc>${SITE}${BASE}/${c.name}</loc><lastmod>${c.lastmod}</lastmod></sitemap>`).join('\n')}
+</sitemapindex>`;
+    write('sitemap.xml', indexBody);
+    console.log('sitemap index:', children.length, 'children,', total, 'urls (plus', chunks.length, 'match files not submitted)');
   }
   if (GSC_TOKEN) write(`google${GSC_TOKEN}.html`, `google-site-verification: google${GSC_TOKEN}.html`);
   // ownership-verification files for ad networks and search consoles
