@@ -261,7 +261,7 @@
   "desc": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
   "date": "2027-01-01T23:06:34.000Z",
   "tr": {
-   "ar": null,
+   "ar": "نايت يتألق مع فوز غلوستر على بريستول في الثلج",
    "fr": "Knight brille alors que Gloucester bat Bristol sous la neige"
   },
   "trDesc": {
@@ -410,7 +410,9 @@
    "ar": null,
    "fr": "Leeds bat Everton, en difficulté, et entre dans le top 4"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Dominic Calvert-Lewin marque contre son ancienne équipe alors que Leeds United s'impose facilement face à Everton, en difficulté, pour se hisser à la quatrième place de la Premier League et mettre davantage de pression sur David Moyes."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -666,7 +668,7 @@
   "date": "2027-01-01T22:17:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Calvert-Lewin : Marquer contre Everton, c'était plus qu'une question de football"
   },
   "trDesc": {},
   "sport": null,
@@ -687,7 +689,7 @@
   "date": "2027-01-01T22:15:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Presse : Manchester United entame des négociations pour un défenseur alors que le PSG est également intéressé"
   },
   "trDesc": {},
   "sport": null,
@@ -852,7 +854,7 @@
   "date": "2027-01-01T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Calvert-Lewin brille alors que Leeds bat Everton lors d'une mauvaise soirée pour Pickford"
   },
   "trDesc": {},
   "sport": null,
@@ -873,7 +875,7 @@
   "date": "2027-01-01T22:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de Villa : « L'AS Rome est en pourparlers pour recruter Garnacho, dont le prêt devrait être interrompu »"
   },
   "trDesc": {},
   "sport": null,
