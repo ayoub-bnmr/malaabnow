@@ -18,6 +18,42 @@
   "status": null
  },
  {
+  "id": "maisfutebol-pt-CQeZ6mz9UMwbRqI7",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Está cansado que o Google lhe mostre notícias de fonte duvidosa? Nós temos a solução",
+  "link": "https://maisfutebol.iol.pt/google/google-search/esta-cansado-que-o-google-lhe-mostre-noticias-de-fonte-duvidosa-nos-temos-a-solucao",
+  "desc": "<img src=\"https://img.iol.pt/image/id/69f8adc0d34e28842c83a37c/250\"/> A partir de agora já pode definir o Maisfutebol como fonte preferencial",
+  "date": "2027-01-02T00:29:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
+  "id": "maisfutebol-pt-U6kg2IlHw0HMzDa5",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "MAISFUTEBOL NO WHATSAPP: tudo o que é essencial está aqui",
+  "link": "https://maisfutebol.iol.pt/maisfutebol/whatsapp/maisfutebol-no-whatsapp-tudo-o-que-e-essencial-esta-aqui",
+  "desc": "<img src=\"https://img.iol.pt/image/id/661b1645d34e0498921fb7f8/250\"/> O que de mais importante está a acontecer num único local",
+  "date": "2027-01-02T00:28:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-8MXQQYFtvsYZZU9o",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -86,7 +122,7 @@
   "desc": "All the team news and predictions ahead of the Premier League clash between Chelsea and Newcastle.",
   "date": "2027-01-01T23:44:10.000Z",
   "tr": {
-   "ar": null,
+   "ar": "توقعات مباراة تشيلسي ضد نيوكاسل: جواو بيدرو وبارنز سيسجلان في ملعب ستامفورد بريدج",
    "fr": "Pronostic Chelsea - Newcastle : Joao Pedro et Barnes marqueront à Stamford Bridge"
   },
   "trDesc": {},
@@ -182,7 +218,9 @@
    "ar": null,
    "fr": "Calvert-Lewin hante Everton, permettant à Leeds de se hisser à la quatrième place et de renforcer ses chances de qualification pour les compétitions européennes"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<p>Leeds a connu une année de transformation en 2026, mais à en juger par la soirée d'ouverture de la nouvelle année, 2027 s'annonce comme une année charnière. Il y a 12&nbsp;mois, l’objectif de l’équipe de Daniel Farke était d’éviter la relégation, mais aujourd’hui, les objectifs sont bien plus ambitieux et bien plus passionnants.</p><p>Le glamour du football européen sous les projecteurs de l'un des plus grands amphithéâtres du football anglais n'a pas été vu depuis longtemps."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -222,7 +260,7 @@
   "date": "2027-01-01T23:06:34.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Knight brille alors que Gloucester bat Bristol sous la neige"
   },
   "trDesc": {},
   "sport": "rugby",
@@ -243,7 +281,7 @@
   "date": "2027-01-01T23:00:55.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Ma famille a reçu des menaces de mort - Calvert-Lewin"
   },
   "trDesc": {},
   "sport": null,
@@ -282,7 +320,7 @@
   "date": "2027-01-01T22:55:23.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Everton s'est déjà retrouvé dans des situations plus difficiles - Moyes"
   },
   "trDesc": {},
   "sport": null,
@@ -339,7 +377,7 @@
   "date": "2027-01-01T22:46:49.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Je suis heureux d'avoir Calvert-Lewin - Farke"
   },
   "trDesc": {},
   "sport": null,
@@ -10481,24 +10519,6 @@
   "status": null
  },
  {
-  "id": "maisfutebol-pt-U6kg2IlHw0HMzDa5",
-  "feed": "maisfutebol-pt",
-  "source": "Maisfutebol",
-  "weight": 3,
-  "title": "MAISFUTEBOL NO WHATSAPP: tudo o que é essencial está aqui",
-  "link": "https://maisfutebol.iol.pt/maisfutebol/whatsapp/maisfutebol-no-whatsapp-tudo-o-que-e-essencial-esta-aqui",
-  "desc": "<img src=\"https://img.iol.pt/image/id/661b1645d34e0498921fb7f8/250\"/> O que de mais importante está a acontecer num único local",
-  "date": "2026-12-31T18:40:00.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "pt",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
   "id": "ennahar-sport-zou5I85Pn_MDCK_8",
   "feed": "ennahar-sport",
   "source": "النهار",
@@ -16956,24 +16976,6 @@
   "link": "https://www.mundodeportivo.com/futbol/sevilla/20261231/1004268611/ruben-vargas-no-descarta-quedarse-sevilla.html",
   "desc": "El rendimiento de <b>Rubén Vargas</b> en el último mes ha supuesto un rayo de luz en el <b>Sevilla</b>. Con cuatro goles en cuatro partidos, está dando su mejor nivel desde que llegó a España a pesar de que en agosto estuvo cerca de salir rumbo al Olympiacos.",
   "date": "2026-12-31T10:32:41.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "marca-es-bljtifGI1bh-UIBD",
-  "feed": "marca-es",
-  "source": "Marca",
-  "weight": 3,
-  "title": "Berenguer agrava los problemas en ataque, lesionado del sóleo",
-  "link": "https://www.marca.com/futbol/athletic/2026/12/31/berenguer-agrava-problemas-ataque-lesionado-soleo.html",
-  "desc": "Es, con seis dianas, el máximo goleador rojiblanco en Liga",
-  "date": "2026-12-31T10:31:58.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
