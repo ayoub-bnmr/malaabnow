@@ -238,7 +238,7 @@
   "desc": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
   "date": "2027-01-01T23:17:56.000Z",
   "tr": {
-   "ar": null,
+   "ar": "يقول أرتيتا إن اللاعب الرئيسي رايس هو \"منظم الحرارة\" في أرسنال",
    "fr": "Rice, joueur clé, est le « thermostat » d'Arsenal, selon Arteta"
   },
   "trDesc": {
@@ -328,7 +328,9 @@
    "ar": null,
    "fr": "Everton s'est déjà retrouvé dans des situations plus difficiles - Moyes"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur d'Everton, David Moyes, affirme que son club a de bonnes chances de se maintenir en Premier League, estimant que lui-même et Everton ont déjà surmonté des situations plus difficiles par le passé."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -385,7 +387,9 @@
    "ar": null,
    "fr": "Je suis heureux d'avoir Calvert-Lewin - Farke"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L'entraîneur de Leeds United, Daniel Farke, salue la performance de Dominic Calvert-Lewin, qui a marqué et délivré une passe décisive lors de la victoire contre son ancien club, Everton."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -506,7 +510,7 @@
   "date": "2027-01-01T22:30:23.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arsenal : Mikel Arteta met en garde Declan Rice au sujet de son langage corporel après que le milieu de terrain a suscité des inquiétudes quant à sa condition physique"
   },
   "trDesc": {},
   "sport": null,
@@ -527,7 +531,7 @@
   "date": "2027-01-01T22:30:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Arteta : Saka se rapproche d'un retour avec Arsenal contre Ipswich"
   },
   "trDesc": {},
   "sport": null,
@@ -548,7 +552,7 @@
   "date": "2027-01-01T22:30:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de Leeds : les espoirs de Ligue des champions sont « une réalité », mais quelle sera la place finale de Leeds ?"
   },
   "trDesc": {},
   "sport": null,
@@ -623,7 +627,7 @@
   "date": "2027-01-01T22:20:00.000Z",
   "tr": {
    "ar": null,
-   "fr": "Dernières nouvelles d'Everton : une offre a été faite pour l'attaquant de l'Espanyol"
+   "fr": "Dernières nouvelles d'Everton : Redknapp s'inquiète après une performance « catastrophique » à Leeds"
   },
   "trDesc": {},
   "sport": null,
