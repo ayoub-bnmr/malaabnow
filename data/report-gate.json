@@ -1,48 +1,8 @@
 {
- "at": "2027-01-02T00:06:37.945Z",
- "ok": 141,
- "bad": 22,
+ "at": "2027-01-02T00:27:26.830Z",
+ "ok": 105,
+ "bad": 18,
  "matches": {
-  "401874777": {
-   "ok": true,
-   "problems": []
-  },
-  "401874785": {
-   "ok": true,
-   "problems": []
-  },
-  "401874836": {
-   "ok": true,
-   "problems": []
-  },
-  "401875045": {
-   "ok": true,
-   "problems": []
-  },
-  "401875118": {
-   "ok": true,
-   "problems": []
-  },
-  "401875504": {
-   "ok": true,
-   "problems": []
-  },
-  "401875505": {
-   "ok": true,
-   "problems": []
-  },
-  "401875506": {
-   "ok": true,
-   "problems": []
-  },
-  "401875507": {
-   "ok": true,
-   "problems": []
-  },
-  "401875509": {
-   "ok": true,
-   "problems": []
-  },
   "401878291": {
    "ok": true,
    "problems": []
@@ -114,23 +74,6 @@
    "ok": true,
    "problems": []
   },
-  "401878304": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 3,
-     "detail": "Malachi Walcott appears for Rangers and Heart of Midlothian"
-    },
-    {
-     "rule": 5,
-     "detail": "Malachi Walcott not in the Rangers squad"
-    }
-   ]
-  },
-  "401878308": {
-   "ok": true,
-   "problems": []
-  },
   "401878730": {
    "ok": true,
    "problems": []
@@ -172,14 +115,6 @@
     }
    ]
   },
-  "401878738": {
-   "ok": true,
-   "problems": []
-  },
-  "401878739": {
-   "ok": true,
-   "problems": []
-  },
   "401878898": {
    "ok": true,
    "problems": []
@@ -218,32 +153,6 @@
    "problems": []
   },
   "401878906": {
-   "ok": true,
-   "problems": []
-  },
-  "401878907": {
-   "ok": true,
-   "problems": []
-  },
-  "401878908": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 5,
-     "detail": "Massiré Sylla not in the Club Brugge squad"
-    }
-   ]
-  },
-  "401878909": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 5,
-     "detail": "Axel Drouhin not in the Sint-Truidense squad"
-    }
-   ]
-  },
-  "401878910": {
    "ok": true,
    "problems": []
   },
@@ -299,15 +208,7 @@
    "ok": true,
    "problems": []
   },
-  "401879198": {
-   "ok": true,
-   "problems": []
-  },
   "401879202": {
-   "ok": true,
-   "problems": []
-  },
-  "401879204": {
    "ok": true,
    "problems": []
   },
@@ -497,48 +398,11 @@
    "ok": true,
    "problems": []
   },
-  "401882759": {
-   "ok": false,
-   "problems": [
-    {
-     "rule": 5,
-     "detail": "Alfonso Herrero not in the Rayo Vallecano squad"
-    }
-   ]
-  },
-  "401882761": {
-   "ok": true,
-   "problems": []
-  },
-  "401882763": {
-   "ok": true,
-   "problems": []
-  },
-  "401882764": {
-   "ok": true,
-   "problems": []
-  },
   "401882765": {
    "ok": true,
    "problems": []
   },
-  "401882766": {
-   "ok": true,
-   "problems": []
-  },
   "401883300": {
-   "ok": true,
-   "problems": []
-  },
-  "401884693": {
-   "ok": true,
-   "problems": []
-  },
-  "401884694": {
-   "ok": true,
-   "problems": []
-  },
-  "401884697": {
    "ok": true,
    "problems": []
   },
@@ -584,15 +448,7 @@
    "ok": true,
    "problems": []
   },
-  "401885359": {
-   "ok": true,
-   "problems": []
-  },
   "401885360": {
-   "ok": true,
-   "problems": []
-  },
-  "401885361": {
    "ok": true,
    "problems": []
   },
@@ -604,23 +460,7 @@
    "ok": true,
    "problems": []
   },
-  "401885365": {
-   "ok": true,
-   "problems": []
-  },
-  "401888214": {
-   "ok": true,
-   "problems": []
-  },
-  "401888215": {
-   "ok": true,
-   "problems": []
-  },
   "401888220": {
-   "ok": true,
-   "problems": []
-  },
-  "401888362": {
    "ok": true,
    "problems": []
   },
@@ -679,23 +519,7 @@
    "ok": true,
    "problems": []
   },
-  "401896704": {
-   "ok": true,
-   "problems": []
-  },
-  "401896707": {
-   "ok": true,
-   "problems": []
-  },
   "401896717": {
-   "ok": true,
-   "problems": []
-  },
-  "401896801": {
-   "ok": true,
-   "problems": []
-  },
-  "401896802": {
    "ok": true,
    "problems": []
   },
@@ -782,14 +606,6 @@
    "problems": []
   },
   "401912622": {
-   "ok": true,
-   "problems": []
-  },
-  "401932151": {
-   "ok": true,
-   "problems": []
-  },
-  "401932155": {
    "ok": true,
    "problems": []
   }
