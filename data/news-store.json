@@ -284,7 +284,7 @@
   "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
   "date": "2027-01-01T23:00:55.000Z",
   "tr": {
-   "ar": null,
+   "ar": "تلقت عائلتي تهديدات بالقتل - كالفرت-لوين",
    "fr": "Ma famille a reçu des menaces de mort - Calvert-Lewin"
   },
   "trDesc": {
@@ -472,7 +472,9 @@
    "ar": null,
    "fr": "Actualités de la Premier League : Maresca va prendre une décision tardive concernant le gardien de but, Arteta déclare que Rice est un « thermostat »"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<ul><li><p>Manchester City prendra une décision concernant Donnarumma samedi</p></li><li><p>L'entraîneur d'Arsenal déclare que le milieu de terrain peut «&nbsp;faire monter la température&nbsp;»</p></li></ul> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea\">Continuer à lire...</a>"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -950,7 +952,7 @@
   "date": "2027-01-01T21:53:47.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Leeds United 3-1 Everton : Premier League – en direct"
   },
   "trDesc": {},
   "sport": null,
@@ -1061,7 +1063,7 @@
   "date": "2027-01-01T21:30:45.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Pronostic Bournemouth - Aston Villa : l'équipe d'Unai Emery va se ressaisir avec une victoire"
   },
   "trDesc": {},
   "sport": null,
@@ -1298,7 +1300,7 @@
   "date": "2027-01-01T21:03:10.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Ryan Gravenberch proposé au Bayern Munich alors que deux voies de sortie s'offrent à lui à Liverpool – article"
   },
   "trDesc": {},
   "sport": null,
@@ -1337,7 +1339,7 @@
   "date": "2027-01-01T20:54:18.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Les transferts de Manchester United sont en cours, une « approche » ayant été faite pour une star"
   },
   "trDesc": {},
   "sport": null,
