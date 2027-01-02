@@ -448,7 +448,7 @@
   "desc": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an ...",
   "date": "2027-01-01T22:33:02.000Z",
   "tr": {
-   "ar": null,
+   "ar": "ريال مدريد يختار بين ماركوس راشفورد ومهاجم ليفربول في قرار مفاجئ بشأن الانتقالات",
    "fr": "Le Real Madrid choisit entre Marcus Rashford et l’attaquant de Liverpool dans une décision de transfert surprenante"
   },
   "trDesc": {},
@@ -962,7 +962,9 @@
    "ar": null,
    "fr": "Leeds United 3-1 Everton : Premier League – en direct"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "<p>⚽ Actualités de la Premier League à partir du coup d'envoi à 20&nbsp;h&nbsp;00&nbsp;GMT<br>⚽ <a href=\"https://www.theguardian.com/football/live\">Scores en direct</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Dernier classement</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Meilleurs buteurs</a> | <a href=\"mailto:barry.glendenning@theguardian.com\">E"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -2364,7 +2366,7 @@
   "date": "2027-01-01T19:00:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Lazio : bilan de l'année 2026 – Gattuso transforme la crise en course au titre"
   },
   "trDesc": {},
   "sport": null,
@@ -2439,7 +2441,7 @@
   "date": "2027-01-01T18:53:34.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Manchester United reçoit une bonne nouvelle concernant les blessures avec le retour de sa star pour le match contre Brighton"
   },
   "trDesc": {},
   "sport": null,
@@ -2532,7 +2534,7 @@
   "date": "2027-01-01T18:42:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de Nottingham Forest : « Offre rejetée pour un défenseur de Premier League »"
   },
   "trDesc": {},
   "sport": null,
@@ -2589,7 +2591,7 @@
   "date": "2027-01-01T18:40:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles de West Ham : « Cardiff rejette la proposition des Hammers concernant Moylan »"
   },
   "trDesc": {},
   "sport": null,
