@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://malaabnow.pages.dev/sitemap.xml
+Sitemap: https://malaabnow.pages.dev/news-sitemap.xml
