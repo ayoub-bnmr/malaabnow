@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/golbrasil/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/golbrasil/news-sitemap.xml

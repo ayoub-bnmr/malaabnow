@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/canchalibre/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/malaabnow/canchalibre/news-sitemap.xml
