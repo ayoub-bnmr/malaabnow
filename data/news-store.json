@@ -18,19 +18,39 @@
   "status": null
  },
  {
+  "id": "maisfutebol-pt-BObkOyO45Ly4pGvi",
+  "feed": "maisfutebol-pt",
+  "source": "Maisfutebol",
+  "weight": 3,
+  "title": "Mercado: Pérez regressa ao FC Porto, Moura interessa à Fiorentina e Ivanovic no Benfica",
+  "link": "https://maisfutebol.iol.pt/mercado-de-transferencias/mercado/tomas-perez-regressa-ao-fc-porto-moura-interessa-a-fiorentina-e-ivanovic-volta-ao-benfica",
+  "desc": "<img src=\"https://img.iol.pt/image/id/6b383c87d34e825221a135d6/250\"/> Diallo e Garnacho também agitaram o primeiro dia de 2027 no mercado internacional",
+  "date": "2027-01-01T23:59:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "pt",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "bbc-X4qKUMUIcxWnUJdY",
   "feed": "bbc",
   "source": "BBC Sport",
   "weight": 5,
   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-  "desc": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form – what is certain is that none of them wishing for the sort of performance produced at Elland Road on Friday.",
+  "desc": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
   "date": "2027-01-01T23:51:39.000Z",
   "tr": {
-   "ar": null,
-   "fr": null
+   "ar": "مويز \"يعرف هوية إيفرتون\" - ولكن هل يمكنه وقف تراجعه؟",
+   "fr": "Moyes « connaît l'ADN d'Everton » – mais peut-il mettre fin à leur déclin ?"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Après sa défaite contre Leeds United vendredi, Everton n'a toujours pas remporté de match depuis neuf rencontres, et les supporters expriment leur colère. L'entraîneur David Moyes parviendra-t-il à redresser la barre ?"
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -49,7 +69,7 @@
   "date": "2027-01-01T23:44:10.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Pronostic Chelsea - Newcastle : Joao Pedro et Barnes marqueront à Stamford Bridge"
   },
   "trDesc": {},
   "sport": null,
@@ -142,7 +162,7 @@
   "date": "2027-01-01T23:20:45.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Calvert-Lewin hante Everton, permettant à Leeds de se hisser à la quatrième place et de renforcer ses chances de qualification pour les compétitions européennes"
   },
   "trDesc": {},
   "sport": null,
@@ -163,7 +183,7 @@
   "date": "2027-01-01T23:17:56.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Rice, joueur clé, est le « thermostat » d'Arsenal, selon Arteta"
   },
   "trDesc": {},
   "sport": null,
@@ -16961,27 +16981,6 @@
   "nativeLang": "pt",
   "arOwnSport": false,
   "kind": "general",
-  "status": null
- },
- {
-  "id": "bbc-cricket-e8EqPeMnFFad9Ni_",
-  "feed": "bbc-cricket",
-  "source": "BBC Sport",
-  "weight": 4,
-  "title": "Dropped spinner Lyon in Australia plans for India",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
-  "desc": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
-  "date": "2026-12-31T10:29:16.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": "cricket",
-  "arNative": false,
-  "nativeLang": null,
-  "arOwnSport": false,
-  "kind": null,
   "status": null
  },
  {
