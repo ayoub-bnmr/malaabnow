@@ -215,7 +215,7 @@
   "desc": "<p>Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting.</p><p>The glamour of European football under the lights at one of English football’s great amphitheatres has not been se",
   "date": "2027-01-01T23:20:45.000Z",
   "tr": {
-   "ar": null,
+   "ar": "كالفرت-لوين يطارد إيفرتون ليرفع ليدز إلى المركز الرابع ويعزز تقدمه نحو المشاركة الأوروبية",
    "fr": "Calvert-Lewin hante Everton, permettant à Leeds de se hisser à la quatrième place et de renforcer ses chances de qualification pour les compétitions européennes"
   },
   "trDesc": {
@@ -241,7 +241,9 @@
    "ar": null,
    "fr": "Rice, joueur clé, est le « thermostat » d'Arsenal, selon Arteta"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Mikel Arteta, l'entraîneur d'Arsenal, déclare que le milieu de terrain Declan Rice est le « thermostat » de l'équipe."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -262,7 +264,9 @@
    "ar": null,
    "fr": "Knight brille alors que Gloucester bat Bristol sous la neige"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "Will Knight poursuit sur sa lancée exceptionnelle en marquant quatre essais pour Gloucester, qui écrase ses rivaux de Bristol 34-5."
+  },
   "sport": "rugby",
   "arNative": false,
   "nativeLang": null,
@@ -283,7 +287,9 @@
    "ar": null,
    "fr": "Ma famille a reçu des menaces de mort - Calvert-Lewin"
   },
-  "trDesc": {},
+  "trDesc": {
+   "fr": "L’attaquant de Leeds United, Dominic Calvert-Lewin, déclare que sa famille a reçu des menaces de mort lorsqu’il a quitté Everton en 2025."
+  },
   "sport": null,
   "arNative": false,
   "nativeLang": null,
@@ -398,7 +404,7 @@
   "date": "2027-01-01T22:39:12.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Leeds bat Everton, en difficulté, et entre dans le top 4"
   },
   "trDesc": {},
   "sport": null,
@@ -437,7 +443,7 @@
   "date": "2027-01-01T22:33:02.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le Real Madrid choisit entre Marcus Rashford et l’attaquant de Liverpool dans une décision de transfert surprenante"
   },
   "trDesc": {},
   "sport": null,
@@ -458,7 +464,7 @@
   "date": "2027-01-01T22:30:46.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Actualités de la Premier League : Maresca va prendre une décision tardive concernant le gardien de but, Arteta déclare que Rice est un « thermostat »"
   },
   "trDesc": {},
   "sport": null,
@@ -479,7 +485,7 @@
   "date": "2027-01-01T22:30:39.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Dernières nouvelles sur la blessure de Bukayo Saka : Arsenal s'apprête à recevoir un coup de pouce majeur alors que Mikel Arteta donne de nouvelles informations"
   },
   "trDesc": {},
   "sport": null,
