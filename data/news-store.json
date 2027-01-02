@@ -18,6 +18,24 @@
   "status": null
  },
  {
+  "id": "corrieresport-it-BWTiFGsEzXpizH8q",
+  "feed": "corrieresport-it",
+  "source": "Corriere dello Sport",
+  "weight": 3,
+  "title": "Serie D: le serie positive di Alessandria, Vibonese e Gavorrano",
+  "link": "https://www.corrieredellosport.it/news/calcio/serie-d/2027/01/02-153619929/serie_d_le_serie_positive_di_alessandria_vibonese_e_gavorrano/",
+  "desc": "Il club toscano ha inanellato sedici risultati utili consecutivi: è caduto nell'ultima giornata del girone di andata contro in Siena in un rocambolesco 5-4. Le dieci vittorie di fila dei grigi piemontesi. La formazione calabrese leader del gruppo I è imbattuta da quattordici turni",
+  "date": "2027-01-02T05:46:00.000Z",
+  "tr": {},
+  "trDesc": {},
+  "sport": "football",
+  "arNative": false,
+  "nativeLang": "it",
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "md-es-chcbHlXCVmwWXI6_",
   "feed": "md-es",
   "source": "Mundo Deportivo",
@@ -16978,27 +16996,6 @@
   "sport": "football",
   "arNative": false,
   "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "fourfourtwo-Vd4uNJdND4yTEISZ",
-  "feed": "fourfourtwo",
-  "source": "FourFourTwo",
-  "weight": 3,
-  "title": "\"We’re six months into the project now\" Harvey Barnes keeping faith despite Newcastle United home slump",
-  "link": "https://www.fourfourtwo.com/person/player/were-six-months-into-the-project-now-harvey-barnes-keeping-faith-despite-newcastle-united-home-slump",
-  "desc": "After stepping out of Anthony Gordon’s shadow, Harvey Barnes is thriving under Matthias Jaissle - even if Newcastle’s home form remains a mystery.",
-  "date": "2026-12-31T11:00:00.000Z",
-  "tr": {
-   "ar": null,
-   "fr": null
-  },
-  "trDesc": {},
-  "sport": null,
-  "arNative": false,
-  "nativeLang": null,
   "arOwnSport": false,
   "kind": "general",
   "status": null
