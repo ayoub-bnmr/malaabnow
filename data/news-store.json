@@ -18,6 +18,27 @@
   "status": null
  },
  {
+  "id": "marca-AQfI9MEJ2uJUWLxA",
+  "feed": "marca",
+  "source": "Marca",
+  "weight": 2,
+  "title": "Santos FC's incredible gesture for Diogenes Vinicius' wife after tragic family situation",
+  "link": "https://www.marca.com/en/football/2027/01/02/santos-fc-s-incredible-gesture-for-diogenes-vinicius-wife-after-tragic-family-situation.html",
+  "desc": "Diogenes Vinicius da Silva died alongside his mother, his 11-month-old son, and the child's nanny in a boating accident in Brazil this week.",
+  "date": "2027-01-02T02:24:03.000Z",
+  "tr": {
+   "ar": "لفتة رائعة من نادي سانتوس لكرة القدم لزوجة ديوجينيس فينيسيوس بعد الوضع العائلي المأساوي",
+   "fr": "Le geste incroyable du Santos FC envers l'épouse de Diogenes Vinicius après une tragédie familiale"
+  },
+  "trDesc": {},
+  "sport": null,
+  "arNative": false,
+  "nativeLang": null,
+  "arOwnSport": false,
+  "kind": "general",
+  "status": null
+ },
+ {
   "id": "maisfutebol-pt-CQeZ6mz9UMwbRqI7",
   "feed": "maisfutebol-pt",
   "source": "Maisfutebol",
@@ -2666,7 +2687,7 @@
   "date": "2027-01-01T18:30:00.000Z",
   "tr": {
    "ar": null,
-   "fr": "Centre des transferts EN DIRECT ! Le mercato anglais ouvre le jour de l'An"
+   "fr": "Centre des transferts EN DIRECT ! L'AC Milan contacte Manchester United au sujet d'Amad"
   },
   "trDesc": {},
   "sport": null,
@@ -2741,7 +2762,7 @@
   "date": "2027-01-01T18:28:00.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Leeds remonte à la quatrième place après avoir balayé Everton EN DIRECT !"
   },
   "trDesc": {},
   "sport": null,
@@ -2762,7 +2783,7 @@
   "date": "2027-01-01T18:27:59.000Z",
   "tr": {
    "ar": null,
-   "fr": null
+   "fr": "Le conducteur du bateau dans lequel Diogénes est décédé contredit la version de l'épouse du gardien de but de Santos et l'accuse d'être responsable de leur chavirement."
   },
   "trDesc": {},
   "sport": null,
@@ -16982,24 +17003,6 @@
   "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261231/1004268608/contratiempo-terzic-berenguer-cae-lesionado.html",
   "desc": "Más problemas para <b>Edin Terzic</b>. <b>Alex Berenguer</b> causa baja para visitar el domingo al Racing por una dolencia muscular. El navarro se ejercitó sin problemas aparentes ayer en San Mamés pero el club rojiblanco acaba de comunicar que sufre una \"lesión moderada en el sóleo de su pierna izquierda\".",
   "date": "2026-12-31T10:35:19.000Z",
-  "tr": {},
-  "trDesc": {},
-  "sport": "football",
-  "arNative": false,
-  "nativeLang": "es",
-  "arOwnSport": false,
-  "kind": "general",
-  "status": null
- },
- {
-  "id": "md-es-2Wdew5kdVQxv4ose",
-  "feed": "md-es",
-  "source": "Mundo Deportivo",
-  "weight": 3,
-  "title": "Rubén Vargas no descarta quedarse en el Sevilla",
-  "link": "https://www.mundodeportivo.com/futbol/sevilla/20261231/1004268611/ruben-vargas-no-descarta-quedarse-sevilla.html",
-  "desc": "El rendimiento de <b>Rubén Vargas</b> en el último mes ha supuesto un rayo de luz en el <b>Sevilla</b>. Con cuatro goles en cuatro partidos, está dando su mejor nivel desde que llegó a España a pesar de que en agosto estuvo cerca de salir rumbo al Olympiacos.",
-  "date": "2026-12-31T10:32:41.000Z",
   "tr": {},
   "trDesc": {},
   "sport": "football",
